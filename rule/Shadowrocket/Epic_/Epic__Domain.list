@@ -1,0 +1,13 @@
+# NAME: Epic_Domain
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+DOMAIN-SUFFIX,easyanticheat.net
+DOMAIN-SUFFIX,epicgames.com
+DOMAIN-SUFFIX,epicgames.dev
+DOMAIN-SUFFIX,fallguys.com
+DOMAIN-SUFFIX,fortnite.com
+DOMAIN-SUFFIX,rocketleague.com
+DOMAIN-SUFFIX,unrealengine.com

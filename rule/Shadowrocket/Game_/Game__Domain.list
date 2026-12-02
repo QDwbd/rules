@@ -1,0 +1,29 @@
+# NAME: Game_Domain
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+# DOMAIN-SUFFIX: 23
+# TOTAL: 23
+DOMAIN-SUFFIX,2k.com
+DOMAIN-SUFFIX,activision.com
+DOMAIN-SUFFIX,battle.net
+DOMAIN-SUFFIX,bethesda.net
+DOMAIN-SUFFIX,blizzard.com
+DOMAIN-SUFFIX,bungie.net
+DOMAIN-SUFFIX,callofduty.com
+DOMAIN-SUFFIX,ea.com
+DOMAIN-SUFFIX,gog.com
+DOMAIN-SUFFIX,leagueoflegends.com
+DOMAIN-SUFFIX,minecraft.net
+DOMAIN-SUFFIX,mojang.com
+DOMAIN-SUFFIX,origin.com
+DOMAIN-SUFFIX,playvalorant.com
+DOMAIN-SUFFIX,riotcdn.net
+DOMAIN-SUFFIX,riotgames.com
+DOMAIN-SUFFIX,roblox.com
+DOMAIN-SUFFIX,rockstargames.com
+DOMAIN-SUFFIX,ubi.com
+DOMAIN-SUFFIX,ubisoft.com
+DOMAIN-SUFFIX,uplay.com
+DOMAIN-SUFFIX,xbox.com
+DOMAIN-SUFFIX,xboxlive.com

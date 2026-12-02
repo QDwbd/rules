@@ -1,0 +1,14 @@
+# NAME: Instagram
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+# DOMAIN-SUFFIX: 4
+# DOMAIN-KEYWORD: 1
+# USER-AGENT: 1
+# TOTAL: 6
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,ig.me
+DOMAIN-SUFFIX,instagr.am
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-KEYWORD,instagram
+USER-AGENT,Instagram*
