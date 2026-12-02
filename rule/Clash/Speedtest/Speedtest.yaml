@@ -1,0 +1,9 @@
+# NAME: Speedtest
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+payload:
+  - DOMAIN-SUFFIX,ookla.com
+  - DOMAIN-SUFFIX,speedtest.com
+  - DOMAIN-SUFFIX,speedtest.net
+  - DOMAIN-SUFFIX,speedtestcustom.com

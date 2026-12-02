@@ -1,0 +1,11 @@
+# NAME: Airbnb
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+payload:
+  - DOMAIN-SUFFIX,airbnb.cn
+  - DOMAIN-SUFFIX,airbnb.co.uk
+  - DOMAIN-SUFFIX,airbnb.com
+  - DOMAIN-SUFFIX,airbnb.com.au
+  - DOMAIN-SUFFIX,airbnb.io
+  - DOMAIN-SUFFIX,muscache.com

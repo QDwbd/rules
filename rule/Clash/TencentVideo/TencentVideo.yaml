@@ -1,0 +1,9 @@
+# NAME: TencentVideo
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+payload:
+  - DOMAIN,v.qq.com
+  - DOMAIN,video.qq.com
+  - DOMAIN-SUFFIX,tencentvideo.com
+  - DOMAIN-SUFFIX,tenvideo.com

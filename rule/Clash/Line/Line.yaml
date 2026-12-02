@@ -1,0 +1,9 @@
+# NAME: Line
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+payload:
+  - DOMAIN-SUFFIX,line-scdn.net
+  - DOMAIN-SUFFIX,line.me
+  - DOMAIN-SUFFIX,lineblog.me
+  - DOMAIN-SUFFIX,linecorp.com

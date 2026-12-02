@@ -1,0 +1,9 @@
+# NAME: iQIYI
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+payload:
+  - DOMAIN-SUFFIX,iq.com
+  - DOMAIN-SUFFIX,iqiyi.com
+  - DOMAIN-SUFFIX,pps.tv
+  - DOMAIN-SUFFIX,qiyi.com

@@ -1,0 +1,12 @@
+# NAME: AliExpress
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+payload:
+  - DOMAIN-SUFFIX,alicdn.com
+  - DOMAIN-SUFFIX,aliexpress.com
+  - DOMAIN-SUFFIX,aliexpress.ru
+  - DOMAIN-SUFFIX,aliexpress.us
+  - DOMAIN-SUFFIX,aliimg.com
+  - DOMAIN-SUFFIX,alipay.com
+  - DOMAIN-SUFFIX,alipayobjects.com

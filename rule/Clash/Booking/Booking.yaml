@@ -1,0 +1,12 @@
+# NAME: Booking
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+payload:
+  - DOMAIN-SUFFIX,agoda.com
+  - DOMAIN-SUFFIX,booking.com
+  - DOMAIN-SUFFIX,bstatic.com
+  - DOMAIN-SUFFIX,kayak.com
+  - DOMAIN-SUFFIX,opentable.com
+  - DOMAIN-SUFFIX,priceline.com
+  - DOMAIN-SUFFIX,rentalcars.com

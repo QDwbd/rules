@@ -1,0 +1,15 @@
+# NAME: GitHub
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+payload:
+  - DOMAIN-SUFFIX,github.com
+  - DOMAIN-SUFFIX,github.dev
+  - DOMAIN-SUFFIX,github.io
+  - DOMAIN-SUFFIX,githubassets.com
+  - DOMAIN-SUFFIX,githubcopilot.com
+  - DOMAIN-SUFFIX,githubstatus.com
+  - DOMAIN-SUFFIX,githubusercontent.com
+  - IP-CIDR,140.82.112.0/20,no-resolve
+  - IP-CIDR,185.199.108.0/22,no-resolve
+  - IP-CIDR,192.30.252.0/22,no-resolve

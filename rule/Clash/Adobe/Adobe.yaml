@@ -1,0 +1,13 @@
+# NAME: Adobe
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+payload:
+  - DOMAIN-SUFFIX,adobe.com
+  - DOMAIN-SUFFIX,adobe.io
+  - DOMAIN-SUFFIX,adobe.net
+  - DOMAIN-SUFFIX,adobecc.com
+  - DOMAIN-SUFFIX,adobelogin.com
+  - DOMAIN-SUFFIX,creativecloud.com
+  - DOMAIN-SUFFIX,typekit.com
+  - DOMAIN-SUFFIX,typekit.net
