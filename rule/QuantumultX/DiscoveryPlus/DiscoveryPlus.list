@@ -1,0 +1,13 @@
+# NAME: DiscoveryPlus
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+DOMAIN-SUFFIX,animalplanet.com
+DOMAIN-SUFFIX,discovery.com
+DOMAIN-SUFFIX,discoveryplus.com
+DOMAIN-SUFFIX,dsc.tv
+DOMAIN-SUFFIX,foodnetwork.com
+DOMAIN-SUFFIX,hgtv.com
+DOMAIN-SUFFIX,tlc.com
