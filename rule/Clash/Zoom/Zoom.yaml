@@ -7,3 +7,4 @@ payload:
   - DOMAIN-SUFFIX,zoom.us
   - DOMAIN-SUFFIX,zoomcrc.com
   - DOMAIN-SUFFIX,zoomgov.com
+  - DOMAIN-SUFFIX,zoomonprem.com

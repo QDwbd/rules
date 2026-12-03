@@ -5,7 +5,14 @@
 # NOTE: USER-AGENT rules are not supported by Clash and were dropped (1).
 payload:
   - DOMAIN-SUFFIX,cdninstagram.com
+  - DOMAIN-SUFFIX,cdninstagram.net
   - DOMAIN-SUFFIX,ig.me
+  - DOMAIN-SUFFIX,igcdn.com
+  - DOMAIN-SUFFIX,igtv.com
   - DOMAIN-SUFFIX,instagr.am
+  - DOMAIN-SUFFIX,instagram-brand.com
+  - DOMAIN-SUFFIX,instagram-engineering.com
   - DOMAIN-SUFFIX,instagram.com
+  - DOMAIN-SUFFIX,instagram.net
+  - DOMAIN-SUFFIX,instagram.org
   - DOMAIN-KEYWORD,instagram

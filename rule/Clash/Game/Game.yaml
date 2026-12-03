@@ -10,11 +10,19 @@ payload:
   - DOMAIN-SUFFIX,blizzard.com
   - DOMAIN-SUFFIX,bungie.net
   - DOMAIN-SUFFIX,callofduty.com
+  - DOMAIN-SUFFIX,curseforge.com
   - DOMAIN-SUFFIX,ea.com
+  - DOMAIN-SUFFIX,gamebanana.com
   - DOMAIN-SUFFIX,gog.com
+  - DOMAIN-SUFFIX,hoyoverse.com
+  - DOMAIN-SUFFIX,humblebundle.com
+  - DOMAIN-SUFFIX,itch.io
   - DOMAIN-SUFFIX,leagueoflegends.com
   - DOMAIN-SUFFIX,minecraft.net
+  - DOMAIN-SUFFIX,moddb.com
   - DOMAIN-SUFFIX,mojang.com
+  - DOMAIN-SUFFIX,nexon.com
+  - DOMAIN-SUFFIX,nexusmods.com
   - DOMAIN-SUFFIX,origin.com
   - DOMAIN-SUFFIX,playvalorant.com
   - DOMAIN-SUFFIX,riotcdn.net
@@ -24,5 +32,7 @@ payload:
   - DOMAIN-SUFFIX,ubi.com
   - DOMAIN-SUFFIX,ubisoft.com
   - DOMAIN-SUFFIX,uplay.com
+  - DOMAIN-SUFFIX,warframe.com
+  - DOMAIN-SUFFIX,wargaming.net
   - DOMAIN-SUFFIX,xbox.com
   - DOMAIN-SUFFIX,xboxlive.com

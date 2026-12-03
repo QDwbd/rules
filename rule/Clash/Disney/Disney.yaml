@@ -5,7 +5,11 @@
 payload:
   - DOMAIN-SUFFIX,bamgrid.com
   - DOMAIN-SUFFIX,disney-plus.net
+  - DOMAIN-SUFFIX,disney.asia
   - DOMAIN-SUFFIX,disney.com
+  - DOMAIN-SUFFIX,disneynow.com
   - DOMAIN-SUFFIX,disneyplus.com
+  - DOMAIN-SUFFIX,disneystreaming.com
   - DOMAIN-SUFFIX,dssott.com
+  - DOMAIN-SUFFIX,go.com
   - DOMAIN-SUFFIX,starplus.com

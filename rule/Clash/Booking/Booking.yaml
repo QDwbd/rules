@@ -4,9 +4,13 @@
 # UPDATED: 2026-12-03
 payload:
   - DOMAIN-SUFFIX,agoda.com
+  - DOMAIN-SUFFIX,agoda.net
   - DOMAIN-SUFFIX,booking.com
   - DOMAIN-SUFFIX,bstatic.com
+  - DOMAIN-SUFFIX,cheapflights.com
+  - DOMAIN-SUFFIX,hotelscombined.com
   - DOMAIN-SUFFIX,kayak.com
+  - DOMAIN-SUFFIX,momondo.com
   - DOMAIN-SUFFIX,opentable.com
   - DOMAIN-SUFFIX,priceline.com
   - DOMAIN-SUFFIX,rentalcars.com

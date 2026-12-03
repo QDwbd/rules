@@ -8,4 +8,10 @@ payload:
   - DOMAIN-SUFFIX,slack-files.com
   - DOMAIN-SUFFIX,slack-imgs.com
   - DOMAIN-SUFFIX,slack-msgs.com
+  - DOMAIN-SUFFIX,slack-redir.net
+  - DOMAIN-SUFFIX,slack-status.com
   - DOMAIN-SUFFIX,slack.com
+  - DOMAIN-SUFFIX,slackatwork.com
+  - DOMAIN-SUFFIX,slackb.com
+  - DOMAIN-SUFFIX,slackcertified.com
+  - DOMAIN-SUFFIX,slackhq.com

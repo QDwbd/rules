@@ -3,9 +3,20 @@
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
 payload:
+  - DOMAIN-SUFFIX,airbnb.ca
   - DOMAIN-SUFFIX,airbnb.cn
   - DOMAIN-SUFFIX,airbnb.co.uk
   - DOMAIN-SUFFIX,airbnb.com
   - DOMAIN-SUFFIX,airbnb.com.au
+  - DOMAIN-SUFFIX,airbnb.com.br
+  - DOMAIN-SUFFIX,airbnb.de
+  - DOMAIN-SUFFIX,airbnb.es
+  - DOMAIN-SUFFIX,airbnb.fr
+  - DOMAIN-SUFFIX,airbnb.in
   - DOMAIN-SUFFIX,airbnb.io
+  - DOMAIN-SUFFIX,airbnb.it
+  - DOMAIN-SUFFIX,airbnb.jp
+  - DOMAIN-SUFFIX,airbnb.kr
+  - DOMAIN-SUFFIX,airbnb.mx
+  - DOMAIN-SUFFIX,airbnb.nl
   - DOMAIN-SUFFIX,muscache.com

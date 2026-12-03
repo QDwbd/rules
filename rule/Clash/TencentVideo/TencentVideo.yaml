@@ -7,3 +7,6 @@ payload:
   - DOMAIN,video.qq.com
   - DOMAIN-SUFFIX,tencentvideo.com
   - DOMAIN-SUFFIX,tenvideo.com
+  - DOMAIN-SUFFIX,v.qq.com
+  - DOMAIN-SUFFIX,video.qq.com
+  - DOMAIN-SUFFIX,wetv.vip

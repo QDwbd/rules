@@ -4,9 +4,11 @@
 # UPDATED: 2026-12-03
 payload:
   - DOMAIN-SUFFIX,3.cn
+  - DOMAIN-SUFFIX,360buy.com
   - DOMAIN-SUFFIX,360buyimg.com
   - DOMAIN-SUFFIX,jd.com
   - DOMAIN-SUFFIX,jd.hk
   - DOMAIN-SUFFIX,jdcdn.com
   - DOMAIN-SUFFIX,jdcloud.com
+  - DOMAIN-SUFFIX,jdfinance.com
   - DOMAIN-SUFFIX,jdpay.com

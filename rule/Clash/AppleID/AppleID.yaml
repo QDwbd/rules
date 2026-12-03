@@ -3,6 +3,7 @@
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
 payload:
+  - DOMAIN,account.apple.com
   - DOMAIN,albert.apple.com
   - DOMAIN,appleid.apple.com
   - DOMAIN,appleid.cdn-apple.com

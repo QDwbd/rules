@@ -4,5 +4,11 @@
 # UPDATED: 2026-12-03
 payload:
   - DOMAIN-SUFFIX,tmblr.co
+  - DOMAIN-SUFFIX,tumblr.ae
+  - DOMAIN-SUFFIX,tumblr.co
   - DOMAIN-SUFFIX,tumblr.com
+  - DOMAIN-SUFFIX,tumblr.de
+  - DOMAIN-SUFFIX,tumblr.fr
+  - DOMAIN-SUFFIX,tumblr.gr
   - DOMAIN-SUFFIX,tumblr.net
+  - DOMAIN-SUFFIX,tumblr.org
