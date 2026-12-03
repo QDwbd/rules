@@ -1,6 +1,6 @@
 import re, os, sys
 from collections import Counter
-ROOT = os.path.expanduser('~/workspace/rules-build')
+ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'rule', 'Shadowrocket')
 ORDER = ['DOMAIN','DOMAIN-SUFFIX','DOMAIN-KEYWORD','IP-CIDR','USER-AGENT']
 LINE_RE = re.compile(r'^(DOMAIN|DOMAIN-SUFFIX|DOMAIN-KEYWORD|IP-CIDR|USER-AGENT),(\S+?)(,no-resolve)?$')
 errors, total_rules, files = [], 0, 0
@@ -26,7 +26,13 @@ for group in sorted(os.listdir(ROOT)):
         total_rules += len(rules)
         app = fn[:-5]
         if header.get('NAME') != app: errors.append(f'{fn}: NAME={header.get("NAME")}')
-        if header.get('UPDATED') != '2026-12-03': errors.append(f'{fn}: UPDATED={header.get("UPDATED")}')
+        import datetime as _dt
+        _u = header.get('UPDATED')
+        try:
+            _d = _dt.date.fromisoformat(_u or '')
+            if _d > _dt.date.today(): errors.append(f'{fn}: UPDATED in future: {_u}')
+        except ValueError:
+            errors.append(f'{fn}: UPDATED bad date: {_u}')
         if header.get('REPO') != 'https://github.com/QDwbd/rules': errors.append(f'{fn}: REPO wrong')
         counts = Counter()
         seen, prev_type_idx, prev_line = set(), -1, ''
