@@ -2,7 +2,7 @@
 
 代理规则集：按软件分文件夹，Shadowrocket / Surge / Quantumult X / Clash / Egern 通用，每天维护。
 
-每个软件一个文件夹，每个文件夹里一份规则文件。规则按 blackmatrix7 的 `.list` 写法：
+每个软件一个文件夹，每个文件夹里一份规则文件。规则文件为 `.list` 格式，写法如下：
 
 ```
 DOMAIN,example.com
@@ -88,5 +88,5 @@ rules:
 ## 📝 说明
 
 - 本仓库是精选版：只收录有把握的官方域名（官网、API、CDN、认证、播放域名），不确定的子域名不写。个别文件偏短，后续维护会继续扩。
-- `IP-CIDR` 统一带 `no-resolve`，与 blackmatrix7 的写法一致。
+- `IP-CIDR` 统一带 `no-resolve`。
 - Clash 版去掉了 `USER-AGENT` 规则（Clash 不支持该类型）。
