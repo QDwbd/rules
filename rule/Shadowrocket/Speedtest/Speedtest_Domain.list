@@ -1,0 +1,11 @@
+# NAME: Speedtest_Domain
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+DOMAIN-SUFFIX,downdetector.com
+DOMAIN-SUFFIX,ookla.com
+DOMAIN-SUFFIX,speedtest.com
+DOMAIN-SUFFIX,speedtest.net
+DOMAIN-SUFFIX,speedtestcustom.com

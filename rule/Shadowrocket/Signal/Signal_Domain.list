@@ -1,0 +1,11 @@
+# NAME: Signal_Domain
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+DOMAIN-SUFFIX,signal.me
+DOMAIN-SUFFIX,signal.org
+DOMAIN-SUFFIX,signalcdn.org
+DOMAIN-SUFFIX,signalfoundation.org
+DOMAIN-SUFFIX,whispersystems.org

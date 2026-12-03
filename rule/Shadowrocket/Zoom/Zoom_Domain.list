@@ -1,0 +1,11 @@
+# NAME: Zoom_Domain
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+DOMAIN-SUFFIX,zoom.com
+DOMAIN-SUFFIX,zoom.us
+DOMAIN-SUFFIX,zoomcrc.com
+DOMAIN-SUFFIX,zoomgov.com
+DOMAIN-SUFFIX,zoomonprem.com

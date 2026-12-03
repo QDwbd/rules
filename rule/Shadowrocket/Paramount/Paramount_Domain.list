@@ -1,0 +1,22 @@
+# NAME: Paramount_Domain
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
+DOMAIN-SUFFIX,bet.com
+DOMAIN-SUFFIX,cbs.com
+DOMAIN-SUFFIX,cbsaavideo.com
+DOMAIN-SUFFIX,cbsi.com
+DOMAIN-SUFFIX,cbsi.video
+DOMAIN-SUFFIX,cbsivideo.com
+DOMAIN-SUFFIX,cbsnews.com
+DOMAIN-SUFFIX,comedycentral.com
+DOMAIN-SUFFIX,mtv.com
+DOMAIN-SUFFIX,nick.com
+DOMAIN-SUFFIX,paramount.com
+DOMAIN-SUFFIX,paramountnetwork.com
+DOMAIN-SUFFIX,paramountplus.com
+DOMAIN-SUFFIX,pluto.tv
+DOMAIN-SUFFIX,showtime.com
+DOMAIN-SUFFIX,smithsonianchannel.com

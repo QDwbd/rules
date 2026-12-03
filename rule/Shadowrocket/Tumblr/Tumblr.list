@@ -2,8 +2,14 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 3
-# TOTAL: 3
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
 DOMAIN-SUFFIX,tmblr.co
+DOMAIN-SUFFIX,tumblr.ae
+DOMAIN-SUFFIX,tumblr.co
 DOMAIN-SUFFIX,tumblr.com
+DOMAIN-SUFFIX,tumblr.de
+DOMAIN-SUFFIX,tumblr.fr
+DOMAIN-SUFFIX,tumblr.gr
 DOMAIN-SUFFIX,tumblr.net
+DOMAIN-SUFFIX,tumblr.org

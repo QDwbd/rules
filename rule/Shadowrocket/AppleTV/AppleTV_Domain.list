@@ -1,0 +1,20 @@
+# NAME: AppleTV_Domain
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+# DOMAIN: 11
+# DOMAIN-SUFFIX: 2
+# TOTAL: 13
+DOMAIN,hls-amt.itunes.apple.com
+DOMAIN,hls-svod-aoc-ve.itunes.g.aaplimg.com
+DOMAIN,hls-svod-ve.itunes.g.aaplimg.com
+DOMAIN,hls-svod.itunes.apple.com
+DOMAIN,hls.itunes.apple.com
+DOMAIN,linear.tv.apple.com
+DOMAIN,np-edge.itunes.apple.com
+DOMAIN,play-edge.itunes.apple.com
+DOMAIN,play.itunes.apple.com
+DOMAIN,tv.v.aaplimg.com
+DOMAIN,uts-api.itunes.apple.com
+DOMAIN-SUFFIX,apple.tv
+DOMAIN-SUFFIX,tv.apple.com

@@ -1,0 +1,15 @@
+# NAME: Snapchat_Domain
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+DOMAIN-SUFFIX,bitmoji.com
+DOMAIN-SUFFIX,sc-cdn.net
+DOMAIN-SUFFIX,snap.com
+DOMAIN-SUFFIX,snapads.com
+DOMAIN-SUFFIX,snapcdn.net
+DOMAIN-SUFFIX,snapchat.com
+DOMAIN-SUFFIX,snapkit.com
+DOMAIN-SUFFIX,specs.com
+DOMAIN-SUFFIX,spectacles.com

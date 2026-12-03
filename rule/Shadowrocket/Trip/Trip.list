@@ -2,11 +2,15 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 6
-# TOTAL: 6
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+DOMAIN-SUFFIX,c-ctrip.com
 DOMAIN-SUFFIX,ctrip.com
 DOMAIN-SUFFIX,elong.com
 DOMAIN-SUFFIX,qunar.com
+DOMAIN-SUFFIX,qunarzz.com
 DOMAIN-SUFFIX,skyscanner.com
 DOMAIN-SUFFIX,skyscanner.net
 DOMAIN-SUFFIX,trip.com
+DOMAIN-SUFFIX,tripcdn.cn
+DOMAIN-SUFFIX,tripcdn.com
