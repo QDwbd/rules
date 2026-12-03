@@ -3,10 +3,10 @@
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
 # DOMAIN: 46
-# DOMAIN-SUFFIX: 173
+# DOMAIN-SUFFIX: 174
 # DOMAIN-KEYWORD: 8
 # IP-CIDR: 2
-# TOTAL: 229
+# TOTAL: 230
 DOMAIN,ai.google.dev
 DOMAIN,aip.baidubce.com
 DOMAIN,aiplatform.googleapis.com
@@ -159,6 +159,7 @@ DOMAIN-SUFFIX,monica.im
 DOMAIN-SUFFIX,moonshot.ai
 DOMAIN-SUFFIX,moonshot.cn
 DOMAIN-SUFFIX,murf.ai
+DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,observeit.net
