@@ -2,15 +2,26 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 10
-# TOTAL: 10
+# DOMAIN-SUFFIX: 21
+# TOTAL: 21
+DOMAIN-SUFFIX,ebay.at
+DOMAIN-SUFFIX,ebay.be
 DOMAIN-SUFFIX,ebay.ca
+DOMAIN-SUFFIX,ebay.ch
 DOMAIN-SUFFIX,ebay.co.uk
 DOMAIN-SUFFIX,ebay.com
 DOMAIN-SUFFIX,ebay.com.au
+DOMAIN-SUFFIX,ebay.com.hk
+DOMAIN-SUFFIX,ebay.com.my
+DOMAIN-SUFFIX,ebay.com.sg
 DOMAIN-SUFFIX,ebay.de
 DOMAIN-SUFFIX,ebay.es
 DOMAIN-SUFFIX,ebay.fr
+DOMAIN-SUFFIX,ebay.ie
 DOMAIN-SUFFIX,ebay.it
+DOMAIN-SUFFIX,ebay.nl
+DOMAIN-SUFFIX,ebay.ph
+DOMAIN-SUFFIX,ebay.pl
+DOMAIN-SUFFIX,ebaydesc.com
 DOMAIN-SUFFIX,ebayimg.com
 DOMAIN-SUFFIX,ebaystatic.com

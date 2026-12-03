@@ -2,13 +2,16 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 39
+# DOMAIN-SUFFIX: 44
 # DOMAIN-KEYWORD: 1
 # USER-AGENT: 1
-# TOTAL: 41
+# TOTAL: 46
 DOMAIN-SUFFIX,braintreegateway.com
 DOMAIN-SUFFIX,braintreepayments.com
 DOMAIN-SUFFIX,getbraintree.com
+DOMAIN-SUFFIX,hyperwallet.com
+DOMAIN-SUFFIX,joinhoney.com
+DOMAIN-SUFFIX,paidy.com
 DOMAIN-SUFFIX,paypal-apac.com
 DOMAIN-SUFFIX,paypal-apps.com
 DOMAIN-SUFFIX,paypal-business.com
@@ -44,6 +47,8 @@ DOMAIN-SUFFIX,paypalinc.com
 DOMAIN-SUFFIX,paypalobjects.com
 DOMAIN-SUFFIX,paypalshopping.com
 DOMAIN-SUFFIX,pypl.com
+DOMAIN-SUFFIX,venmo.com
 DOMAIN-SUFFIX,xoom.com
+DOMAIN-SUFFIX,zettle.com
 DOMAIN-KEYWORD,paypal
 USER-AGENT,PayPal*

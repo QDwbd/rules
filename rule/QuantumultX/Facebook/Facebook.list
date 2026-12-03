@@ -2,16 +2,19 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 24
+# DOMAIN-SUFFIX: 34
 # DOMAIN-KEYWORD: 1
 # IP-CIDR: 13
 # USER-AGENT: 1
-# TOTAL: 39
+# TOTAL: 49
+DOMAIN-SUFFIX,facebook.br
 DOMAIN-SUFFIX,facebook.com
 DOMAIN-SUFFIX,facebook.design
+DOMAIN-SUFFIX,facebook.mx
 DOMAIN-SUFFIX,facebook.net
 DOMAIN-SUFFIX,facebook.org
 DOMAIN-SUFFIX,facebook.tv
+DOMAIN-SUFFIX,facebookbrand.com
 DOMAIN-SUFFIX,facebookgames.com
 DOMAIN-SUFFIX,facebooklive.com
 DOMAIN-SUFFIX,facebookmail.com
@@ -20,6 +23,7 @@ DOMAIN-SUFFIX,fb.com
 DOMAIN-SUFFIX,fb.gg
 DOMAIN-SUFFIX,fb.me
 DOMAIN-SUFFIX,fb.watch
+DOMAIN-SUFFIX,fbaddins.com
 DOMAIN-SUFFIX,fbcdn-a.akamaihd.net
 DOMAIN-SUFFIX,fbcdn.com
 DOMAIN-SUFFIX,fbcdn.net
@@ -28,9 +32,15 @@ DOMAIN-SUFFIX,fbsbx.com
 DOMAIN-SUFFIX,fbsbx.net
 DOMAIN-SUFFIX,fbstatic-a.akamaihd.net
 DOMAIN-SUFFIX,fburl.com
+DOMAIN-SUFFIX,fbworkmail.com
+DOMAIN-SUFFIX,m.me
 DOMAIN-SUFFIX,messenger.com
 DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,ocul.us
 DOMAIN-SUFFIX,oculus.com
+DOMAIN-SUFFIX,oculus3d.com
+DOMAIN-SUFFIX,oculuscdn.com
+DOMAIN-SUFFIX,oculusconnect.com
 DOMAIN-KEYWORD,facebook
 IP-CIDR,103.4.96.0/22,no-resolve
 IP-CIDR,157.240.0.0/16,no-resolve

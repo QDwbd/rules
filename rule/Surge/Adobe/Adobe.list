@@ -2,13 +2,55 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 8
-# TOTAL: 8
+# DOMAIN-SUFFIX: 50
+# TOTAL: 50
+DOMAIN-SUFFIX,2o7.net
+DOMAIN-SUFFIX,acrobat.com
+DOMAIN-SUFFIX,adobe-identity.com
+DOMAIN-SUFFIX,adobe-services.com
 DOMAIN-SUFFIX,adobe.com
 DOMAIN-SUFFIX,adobe.io
+DOMAIN-SUFFIX,adobe.ly
 DOMAIN-SUFFIX,adobe.net
+DOMAIN-SUFFIX,adobeaemcloud.com
+DOMAIN-SUFFIX,adobeaemcloud.net
 DOMAIN-SUFFIX,adobecc.com
+DOMAIN-SUFFIX,adobecce.com
+DOMAIN-SUFFIX,adobecces.com
+DOMAIN-SUFFIX,adobeccstatic.com
+DOMAIN-SUFFIX,adobecrsl.com
+DOMAIN-SUFFIX,adobedc.net
+DOMAIN-SUFFIX,adobedtm.com
+DOMAIN-SUFFIX,adobeexchange.com
+DOMAIN-SUFFIX,adobegenuine.com
+DOMAIN-SUFFIX,adobegov.com
+DOMAIN-SUFFIX,adobejanus.com
 DOMAIN-SUFFIX,adobelogin.com
+DOMAIN-SUFFIX,adobeoobe.com
+DOMAIN-SUFFIX,adobeprojectm.com
+DOMAIN-SUFFIX,adobesc.com
+DOMAIN-SUFFIX,adobesign.com
+DOMAIN-SUFFIX,adobesigncdn.com
+DOMAIN-SUFFIX,adobespark.com
+DOMAIN-SUFFIX,adobess.com
+DOMAIN-SUFFIX,adobestock.com
+DOMAIN-SUFFIX,adobesunbreak.com
+DOMAIN-SUFFIX,adobetag.com
+DOMAIN-SUFFIX,behance.net
+DOMAIN-SUFFIX,businesscatalyst.com
 DOMAIN-SUFFIX,creativecloud.com
+DOMAIN-SUFFIX,creativesdk.com
+DOMAIN-SUFFIX,demdex.net
+DOMAIN-SUFFIX,echocdn.com
+DOMAIN-SUFFIX,echosign.com
+DOMAIN-SUFFIX,edgefonts.net
+DOMAIN-SUFFIX,fotolia.com
+DOMAIN-SUFFIX,ftcdn.net
+DOMAIN-SUFFIX,macromedia.com
+DOMAIN-SUFFIX,magento.com
+DOMAIN-SUFFIX,marketo.com
+DOMAIN-SUFFIX,omtrdc.net
+DOMAIN-SUFFIX,photoshop.com
+DOMAIN-SUFFIX,scene7.com
 DOMAIN-SUFFIX,typekit.com
 DOMAIN-SUFFIX,typekit.net
