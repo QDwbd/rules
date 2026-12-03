@@ -1,8 +1,0 @@
-# NAME: Threads_Domain
-# AUTHOR: QDwbd
-# REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 2
-# TOTAL: 2
-DOMAIN-SUFFIX,threads.com
-DOMAIN-SUFFIX,threads.net
