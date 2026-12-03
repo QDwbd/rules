@@ -1,9 +1,0 @@
-# NAME: Nintendo_Domain
-# AUTHOR: QDwbd
-# REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 3
-# TOTAL: 3
-DOMAIN-SUFFIX,nintendo.co.jp
-DOMAIN-SUFFIX,nintendo.com
-DOMAIN-SUFFIX,nintendo.net
