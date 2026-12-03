@@ -2,21 +2,21 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 16
+# HOST-SUFFIX: 16
 # TOTAL: 16
-DOMAIN-SUFFIX,bet.com
-DOMAIN-SUFFIX,cbs.com
-DOMAIN-SUFFIX,cbsaavideo.com
-DOMAIN-SUFFIX,cbsi.com
-DOMAIN-SUFFIX,cbsi.video
-DOMAIN-SUFFIX,cbsivideo.com
-DOMAIN-SUFFIX,cbsnews.com
-DOMAIN-SUFFIX,comedycentral.com
-DOMAIN-SUFFIX,mtv.com
-DOMAIN-SUFFIX,nick.com
-DOMAIN-SUFFIX,paramount.com
-DOMAIN-SUFFIX,paramountnetwork.com
-DOMAIN-SUFFIX,paramountplus.com
-DOMAIN-SUFFIX,pluto.tv
-DOMAIN-SUFFIX,showtime.com
-DOMAIN-SUFFIX,smithsonianchannel.com
+HOST-SUFFIX,bet.com,Paramount
+HOST-SUFFIX,cbs.com,Paramount
+HOST-SUFFIX,cbsaavideo.com,Paramount
+HOST-SUFFIX,cbsi.com,Paramount
+HOST-SUFFIX,cbsi.video,Paramount
+HOST-SUFFIX,cbsivideo.com,Paramount
+HOST-SUFFIX,cbsnews.com,Paramount
+HOST-SUFFIX,comedycentral.com,Paramount
+HOST-SUFFIX,mtv.com,Paramount
+HOST-SUFFIX,nick.com,Paramount
+HOST-SUFFIX,paramount.com,Paramount
+HOST-SUFFIX,paramountnetwork.com,Paramount
+HOST-SUFFIX,paramountplus.com,Paramount
+HOST-SUFFIX,pluto.tv,Paramount
+HOST-SUFFIX,showtime.com,Paramount
+HOST-SUFFIX,smithsonianchannel.com,Paramount

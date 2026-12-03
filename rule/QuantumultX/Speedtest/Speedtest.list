@@ -2,10 +2,10 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 5
+# HOST-SUFFIX: 5
 # TOTAL: 5
-DOMAIN-SUFFIX,downdetector.com
-DOMAIN-SUFFIX,ookla.com
-DOMAIN-SUFFIX,speedtest.com
-DOMAIN-SUFFIX,speedtest.net
-DOMAIN-SUFFIX,speedtestcustom.com
+HOST-SUFFIX,downdetector.com,Speedtest
+HOST-SUFFIX,ookla.com,Speedtest
+HOST-SUFFIX,speedtest.com,Speedtest
+HOST-SUFFIX,speedtest.net,Speedtest
+HOST-SUFFIX,speedtestcustom.com,Speedtest

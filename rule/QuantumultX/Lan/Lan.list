@@ -2,23 +2,23 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 8
+# HOST-SUFFIX: 8
 # IP-CIDR: 9
 # TOTAL: 17
-DOMAIN-SUFFIX,corp
-DOMAIN-SUFFIX,home
-DOMAIN-SUFFIX,home.arpa
-DOMAIN-SUFFIX,internal
-DOMAIN-SUFFIX,intranet
-DOMAIN-SUFFIX,lan
-DOMAIN-SUFFIX,local
-DOMAIN-SUFFIX,localhost
-IP-CIDR,10.0.0.0/8,no-resolve
-IP-CIDR,100.64.0.0/10,no-resolve
-IP-CIDR,127.0.0.0/8,no-resolve
-IP-CIDR,169.254.0.0/16,no-resolve
-IP-CIDR,172.16.0.0/12,no-resolve
-IP-CIDR,192.168.0.0/16,no-resolve
-IP-CIDR,::1/128,no-resolve
-IP-CIDR,fc00::/7,no-resolve
-IP-CIDR,fe80::/10,no-resolve
+HOST-SUFFIX,corp,Lan
+HOST-SUFFIX,home,Lan
+HOST-SUFFIX,home.arpa,Lan
+HOST-SUFFIX,internal,Lan
+HOST-SUFFIX,intranet,Lan
+HOST-SUFFIX,lan,Lan
+HOST-SUFFIX,local,Lan
+HOST-SUFFIX,localhost,Lan
+IP-CIDR,10.0.0.0/8,Lan,no-resolve
+IP-CIDR,100.64.0.0/10,Lan,no-resolve
+IP-CIDR,127.0.0.0/8,Lan,no-resolve
+IP-CIDR,169.254.0.0/16,Lan,no-resolve
+IP-CIDR,172.16.0.0/12,Lan,no-resolve
+IP-CIDR,192.168.0.0/16,Lan,no-resolve
+IP-CIDR,::1/128,Lan,no-resolve
+IP-CIDR,fc00::/7,Lan,no-resolve
+IP-CIDR,fe80::/10,Lan,no-resolve

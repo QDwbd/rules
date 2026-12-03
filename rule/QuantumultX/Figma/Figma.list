@@ -2,7 +2,7 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 2
+# HOST-SUFFIX: 2
 # TOTAL: 2
-DOMAIN-SUFFIX,figma.com
-DOMAIN-SUFFIX,figmausercontent.com
+HOST-SUFFIX,figma.com,Figma
+HOST-SUFFIX,figmausercontent.com,Figma

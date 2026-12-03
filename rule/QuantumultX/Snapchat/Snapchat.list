@@ -2,14 +2,14 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 9
+# HOST-SUFFIX: 9
 # TOTAL: 9
-DOMAIN-SUFFIX,bitmoji.com
-DOMAIN-SUFFIX,sc-cdn.net
-DOMAIN-SUFFIX,snap.com
-DOMAIN-SUFFIX,snapads.com
-DOMAIN-SUFFIX,snapcdn.net
-DOMAIN-SUFFIX,snapchat.com
-DOMAIN-SUFFIX,snapkit.com
-DOMAIN-SUFFIX,specs.com
-DOMAIN-SUFFIX,spectacles.com
+HOST-SUFFIX,bitmoji.com,Snapchat
+HOST-SUFFIX,sc-cdn.net,Snapchat
+HOST-SUFFIX,snap.com,Snapchat
+HOST-SUFFIX,snapads.com,Snapchat
+HOST-SUFFIX,snapcdn.net,Snapchat
+HOST-SUFFIX,snapchat.com,Snapchat
+HOST-SUFFIX,snapkit.com,Snapchat
+HOST-SUFFIX,specs.com,Snapchat
+HOST-SUFFIX,spectacles.com,Snapchat

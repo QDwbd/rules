@@ -2,17 +2,17 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 12
+# HOST-SUFFIX: 12
 # TOTAL: 12
-DOMAIN-SUFFIX,slack-core.com
-DOMAIN-SUFFIX,slack-edge.com
-DOMAIN-SUFFIX,slack-files.com
-DOMAIN-SUFFIX,slack-imgs.com
-DOMAIN-SUFFIX,slack-msgs.com
-DOMAIN-SUFFIX,slack-redir.net
-DOMAIN-SUFFIX,slack-status.com
-DOMAIN-SUFFIX,slack.com
-DOMAIN-SUFFIX,slackatwork.com
-DOMAIN-SUFFIX,slackb.com
-DOMAIN-SUFFIX,slackcertified.com
-DOMAIN-SUFFIX,slackhq.com
+HOST-SUFFIX,slack-core.com,Slack
+HOST-SUFFIX,slack-edge.com,Slack
+HOST-SUFFIX,slack-files.com,Slack
+HOST-SUFFIX,slack-imgs.com,Slack
+HOST-SUFFIX,slack-msgs.com,Slack
+HOST-SUFFIX,slack-redir.net,Slack
+HOST-SUFFIX,slack-status.com,Slack
+HOST-SUFFIX,slack.com,Slack
+HOST-SUFFIX,slackatwork.com,Slack
+HOST-SUFFIX,slackb.com,Slack
+HOST-SUFFIX,slackcertified.com,Slack
+HOST-SUFFIX,slackhq.com,Slack

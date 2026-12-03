@@ -2,53 +2,53 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 44
-# DOMAIN-KEYWORD: 1
+# HOST-SUFFIX: 44
+# HOST-KEYWORD: 1
 # USER-AGENT: 1
 # TOTAL: 46
-DOMAIN-SUFFIX,braintreegateway.com
-DOMAIN-SUFFIX,braintreepayments.com
-DOMAIN-SUFFIX,getbraintree.com
-DOMAIN-SUFFIX,hyperwallet.com
-DOMAIN-SUFFIX,joinhoney.com
-DOMAIN-SUFFIX,paidy.com
-DOMAIN-SUFFIX,paypal-apac.com
-DOMAIN-SUFFIX,paypal-apps.com
-DOMAIN-SUFFIX,paypal-business.com
-DOMAIN-SUFFIX,paypal-community.com
-DOMAIN-SUFFIX,paypal-engineering.com
-DOMAIN-SUFFIX,paypal-europe.com
-DOMAIN-SUFFIX,paypal-here.com
-DOMAIN-SUFFIX,paypal-japan.com
-DOMAIN-SUFFIX,paypal-labs.com
-DOMAIN-SUFFIX,paypal-latam.com
-DOMAIN-SUFFIX,paypal-marketing.com
-DOMAIN-SUFFIX,paypal-media.com
-DOMAIN-SUFFIX,paypal-mktg.com
-DOMAIN-SUFFIX,paypal-status.com
-DOMAIN-SUFFIX,paypal.ca
-DOMAIN-SUFFIX,paypal.com
-DOMAIN-SUFFIX,paypal.com.cn
-DOMAIN-SUFFIX,paypal.com.hk
-DOMAIN-SUFFIX,paypal.com.sg
-DOMAIN-SUFFIX,paypal.hk
-DOMAIN-SUFFIX,paypal.info
-DOMAIN-SUFFIX,paypal.jp
-DOMAIN-SUFFIX,paypal.me
-DOMAIN-SUFFIX,paypal.net.cn
-DOMAIN-SUFFIX,paypal.org.cn
-DOMAIN-SUFFIX,paypal.so
-DOMAIN-SUFFIX,paypal.us
-DOMAIN-SUFFIX,paypalcommunity.com
-DOMAIN-SUFFIX,paypalcorp.com
-DOMAIN-SUFFIX,paypalcredit.com
-DOMAIN-SUFFIX,paypalgivingfund.org
-DOMAIN-SUFFIX,paypalinc.com
-DOMAIN-SUFFIX,paypalobjects.com
-DOMAIN-SUFFIX,paypalshopping.com
-DOMAIN-SUFFIX,pypl.com
-DOMAIN-SUFFIX,venmo.com
-DOMAIN-SUFFIX,xoom.com
-DOMAIN-SUFFIX,zettle.com
-DOMAIN-KEYWORD,paypal
-USER-AGENT,PayPal*
+HOST-SUFFIX,braintreegateway.com,PayPal
+HOST-SUFFIX,braintreepayments.com,PayPal
+HOST-SUFFIX,getbraintree.com,PayPal
+HOST-SUFFIX,hyperwallet.com,PayPal
+HOST-SUFFIX,joinhoney.com,PayPal
+HOST-SUFFIX,paidy.com,PayPal
+HOST-SUFFIX,paypal-apac.com,PayPal
+HOST-SUFFIX,paypal-apps.com,PayPal
+HOST-SUFFIX,paypal-business.com,PayPal
+HOST-SUFFIX,paypal-community.com,PayPal
+HOST-SUFFIX,paypal-engineering.com,PayPal
+HOST-SUFFIX,paypal-europe.com,PayPal
+HOST-SUFFIX,paypal-here.com,PayPal
+HOST-SUFFIX,paypal-japan.com,PayPal
+HOST-SUFFIX,paypal-labs.com,PayPal
+HOST-SUFFIX,paypal-latam.com,PayPal
+HOST-SUFFIX,paypal-marketing.com,PayPal
+HOST-SUFFIX,paypal-media.com,PayPal
+HOST-SUFFIX,paypal-mktg.com,PayPal
+HOST-SUFFIX,paypal-status.com,PayPal
+HOST-SUFFIX,paypal.ca,PayPal
+HOST-SUFFIX,paypal.com,PayPal
+HOST-SUFFIX,paypal.com.cn,PayPal
+HOST-SUFFIX,paypal.com.hk,PayPal
+HOST-SUFFIX,paypal.com.sg,PayPal
+HOST-SUFFIX,paypal.hk,PayPal
+HOST-SUFFIX,paypal.info,PayPal
+HOST-SUFFIX,paypal.jp,PayPal
+HOST-SUFFIX,paypal.me,PayPal
+HOST-SUFFIX,paypal.net.cn,PayPal
+HOST-SUFFIX,paypal.org.cn,PayPal
+HOST-SUFFIX,paypal.so,PayPal
+HOST-SUFFIX,paypal.us,PayPal
+HOST-SUFFIX,paypalcommunity.com,PayPal
+HOST-SUFFIX,paypalcorp.com,PayPal
+HOST-SUFFIX,paypalcredit.com,PayPal
+HOST-SUFFIX,paypalgivingfund.org,PayPal
+HOST-SUFFIX,paypalinc.com,PayPal
+HOST-SUFFIX,paypalobjects.com,PayPal
+HOST-SUFFIX,paypalshopping.com,PayPal
+HOST-SUFFIX,pypl.com,PayPal
+HOST-SUFFIX,venmo.com,PayPal
+HOST-SUFFIX,xoom.com,PayPal
+HOST-SUFFIX,zettle.com,PayPal
+HOST-KEYWORD,paypal,PayPal
+USER-AGENT,PayPal*,PayPal

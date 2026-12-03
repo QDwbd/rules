@@ -2,13 +2,13 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 8
+# HOST-SUFFIX: 8
 # TOTAL: 8
-DOMAIN-SUFFIX,qlogo.cn
-DOMAIN-SUFFIX,servicewechat.com
-DOMAIN-SUFFIX,wechat.com
-DOMAIN-SUFFIX,weixin.qq.com
-DOMAIN-SUFFIX,weixin110.qq.com
-DOMAIN-SUFFIX,wx.qq.com
-DOMAIN-SUFFIX,wx2.qq.com
-DOMAIN-SUFFIX,wxs.qq.com
+HOST-SUFFIX,qlogo.cn,WeChat
+HOST-SUFFIX,servicewechat.com,WeChat
+HOST-SUFFIX,wechat.com,WeChat
+HOST-SUFFIX,weixin.qq.com,WeChat
+HOST-SUFFIX,weixin110.qq.com,WeChat
+HOST-SUFFIX,wx.qq.com,WeChat
+HOST-SUFFIX,wx2.qq.com,WeChat
+HOST-SUFFIX,wxs.qq.com,WeChat

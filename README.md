@@ -21,7 +21,7 @@ rule/
 ├── Shadowrocket/<App>/<App>.list         # Shadowrocket / Surge / Egern 引用这里
 ├── Shadowrocket/<App>/<App>_Domain.list  # 仅 DOMAIN / DOMAIN-SUFFIX 的子集
 ├── Surge/<App>/<App>.list                # 与 Shadowrocket 版内容相同
-├── QuantumultX/<App>/<App>.list          # 与 Shadowrocket 版内容相同
+├── QuantumultX/<App>/<App>.list          # QX 原生格式：HOST/HOST-SUFFIX/HOST-KEYWORD/IP6-CIDR，每行带策略名
 └── Clash/<App>/<App>.yaml                # Clash rule-providers 用（已去掉 Clash 不支持的 USER-AGENT）
 ```
 

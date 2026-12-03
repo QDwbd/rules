@@ -2,14 +2,14 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 9
+# HOST-SUFFIX: 9
 # TOTAL: 9
-DOMAIN-SUFFIX,happyon.jp
-DOMAIN-SUFFIX,hjholdings.jp
-DOMAIN-SUFFIX,hulu.com
-DOMAIN-SUFFIX,hulu.jp
-DOMAIN-SUFFIX,hulu.tv
-DOMAIN-SUFFIX,huluad.com
-DOMAIN-SUFFIX,huluim.com
-DOMAIN-SUFFIX,hulustream.com
-DOMAIN-SUFFIX,prod.hjholdings.tv
+HOST-SUFFIX,happyon.jp,Hulu
+HOST-SUFFIX,hjholdings.jp,Hulu
+HOST-SUFFIX,hulu.com,Hulu
+HOST-SUFFIX,hulu.jp,Hulu
+HOST-SUFFIX,hulu.tv,Hulu
+HOST-SUFFIX,huluad.com,Hulu
+HOST-SUFFIX,huluim.com,Hulu
+HOST-SUFFIX,hulustream.com,Hulu
+HOST-SUFFIX,prod.hjholdings.tv,Hulu

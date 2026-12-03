@@ -2,18 +2,18 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 13
+# HOST-SUFFIX: 13
 # TOTAL: 13
-DOMAIN-SUFFIX,1688.com
-DOMAIN-SUFFIX,alibaba.com
-DOMAIN-SUFFIX,alicdn.com
-DOMAIN-SUFFIX,alimama.com
-DOMAIN-SUFFIX,alipay.com
-DOMAIN-SUFFIX,alipayobjects.com
-DOMAIN-SUFFIX,cainiao.com
-DOMAIN-SUFFIX,mmstat.com
-DOMAIN-SUFFIX,tanx.com
-DOMAIN-SUFFIX,taobao.com
-DOMAIN-SUFFIX,taobaocdn.com
-DOMAIN-SUFFIX,tmall.com
-DOMAIN-SUFFIX,tmall.hk
+HOST-SUFFIX,1688.com,Taobao
+HOST-SUFFIX,alibaba.com,Taobao
+HOST-SUFFIX,alicdn.com,Taobao
+HOST-SUFFIX,alimama.com,Taobao
+HOST-SUFFIX,alipay.com,Taobao
+HOST-SUFFIX,alipayobjects.com,Taobao
+HOST-SUFFIX,cainiao.com,Taobao
+HOST-SUFFIX,mmstat.com,Taobao
+HOST-SUFFIX,tanx.com,Taobao
+HOST-SUFFIX,taobao.com,Taobao
+HOST-SUFFIX,taobaocdn.com,Taobao
+HOST-SUFFIX,tmall.com,Taobao
+HOST-SUFFIX,tmall.hk,Taobao

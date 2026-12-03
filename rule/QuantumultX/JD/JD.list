@@ -2,14 +2,14 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 9
+# HOST-SUFFIX: 9
 # TOTAL: 9
-DOMAIN-SUFFIX,3.cn
-DOMAIN-SUFFIX,360buy.com
-DOMAIN-SUFFIX,360buyimg.com
-DOMAIN-SUFFIX,jd.com
-DOMAIN-SUFFIX,jd.hk
-DOMAIN-SUFFIX,jdcdn.com
-DOMAIN-SUFFIX,jdcloud.com
-DOMAIN-SUFFIX,jdfinance.com
-DOMAIN-SUFFIX,jdpay.com
+HOST-SUFFIX,3.cn,JD
+HOST-SUFFIX,360buy.com,JD
+HOST-SUFFIX,360buyimg.com,JD
+HOST-SUFFIX,jd.com,JD
+HOST-SUFFIX,jd.hk,JD
+HOST-SUFFIX,jdcdn.com,JD
+HOST-SUFFIX,jdcloud.com,JD
+HOST-SUFFIX,jdfinance.com,JD
+HOST-SUFFIX,jdpay.com,JD

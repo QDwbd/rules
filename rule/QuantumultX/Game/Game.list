@@ -2,38 +2,38 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 33
+# HOST-SUFFIX: 33
 # TOTAL: 33
-DOMAIN-SUFFIX,2k.com
-DOMAIN-SUFFIX,activision.com
-DOMAIN-SUFFIX,battle.net
-DOMAIN-SUFFIX,bethesda.net
-DOMAIN-SUFFIX,blizzard.com
-DOMAIN-SUFFIX,bungie.net
-DOMAIN-SUFFIX,callofduty.com
-DOMAIN-SUFFIX,curseforge.com
-DOMAIN-SUFFIX,ea.com
-DOMAIN-SUFFIX,gamebanana.com
-DOMAIN-SUFFIX,gog.com
-DOMAIN-SUFFIX,hoyoverse.com
-DOMAIN-SUFFIX,humblebundle.com
-DOMAIN-SUFFIX,itch.io
-DOMAIN-SUFFIX,leagueoflegends.com
-DOMAIN-SUFFIX,minecraft.net
-DOMAIN-SUFFIX,moddb.com
-DOMAIN-SUFFIX,mojang.com
-DOMAIN-SUFFIX,nexon.com
-DOMAIN-SUFFIX,nexusmods.com
-DOMAIN-SUFFIX,origin.com
-DOMAIN-SUFFIX,playvalorant.com
-DOMAIN-SUFFIX,riotcdn.net
-DOMAIN-SUFFIX,riotgames.com
-DOMAIN-SUFFIX,roblox.com
-DOMAIN-SUFFIX,rockstargames.com
-DOMAIN-SUFFIX,ubi.com
-DOMAIN-SUFFIX,ubisoft.com
-DOMAIN-SUFFIX,uplay.com
-DOMAIN-SUFFIX,warframe.com
-DOMAIN-SUFFIX,wargaming.net
-DOMAIN-SUFFIX,xbox.com
-DOMAIN-SUFFIX,xboxlive.com
+HOST-SUFFIX,2k.com,Game
+HOST-SUFFIX,activision.com,Game
+HOST-SUFFIX,battle.net,Game
+HOST-SUFFIX,bethesda.net,Game
+HOST-SUFFIX,blizzard.com,Game
+HOST-SUFFIX,bungie.net,Game
+HOST-SUFFIX,callofduty.com,Game
+HOST-SUFFIX,curseforge.com,Game
+HOST-SUFFIX,ea.com,Game
+HOST-SUFFIX,gamebanana.com,Game
+HOST-SUFFIX,gog.com,Game
+HOST-SUFFIX,hoyoverse.com,Game
+HOST-SUFFIX,humblebundle.com,Game
+HOST-SUFFIX,itch.io,Game
+HOST-SUFFIX,leagueoflegends.com,Game
+HOST-SUFFIX,minecraft.net,Game
+HOST-SUFFIX,moddb.com,Game
+HOST-SUFFIX,mojang.com,Game
+HOST-SUFFIX,nexon.com,Game
+HOST-SUFFIX,nexusmods.com,Game
+HOST-SUFFIX,origin.com,Game
+HOST-SUFFIX,playvalorant.com,Game
+HOST-SUFFIX,riotcdn.net,Game
+HOST-SUFFIX,riotgames.com,Game
+HOST-SUFFIX,roblox.com,Game
+HOST-SUFFIX,rockstargames.com,Game
+HOST-SUFFIX,ubi.com,Game
+HOST-SUFFIX,ubisoft.com,Game
+HOST-SUFFIX,uplay.com,Game
+HOST-SUFFIX,warframe.com,Game
+HOST-SUFFIX,wargaming.net,Game
+HOST-SUFFIX,xbox.com,Game
+HOST-SUFFIX,xboxlive.com,Game

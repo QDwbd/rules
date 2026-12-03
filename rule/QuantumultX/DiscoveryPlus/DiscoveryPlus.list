@@ -2,19 +2,19 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 14
+# HOST-SUFFIX: 14
 # TOTAL: 14
-DOMAIN-SUFFIX,animalplanet.com
-DOMAIN-SUFFIX,discovery.com
-DOMAIN-SUFFIX,discoveryplus.ca
-DOMAIN-SUFFIX,discoveryplus.co.uk
-DOMAIN-SUFFIX,discoveryplus.com
-DOMAIN-SUFFIX,discoveryplus.in
-DOMAIN-SUFFIX,dsc.tv
-DOMAIN-SUFFIX,foodnetwork.com
-DOMAIN-SUFFIX,hgtv.com
-DOMAIN-SUFFIX,investigationdiscovery.com
-DOMAIN-SUFFIX,motortrend.com
-DOMAIN-SUFFIX,sciencechannel.com
-DOMAIN-SUFFIX,tlc.com
-DOMAIN-SUFFIX,travelchannel.com
+HOST-SUFFIX,animalplanet.com,DiscoveryPlus
+HOST-SUFFIX,discovery.com,DiscoveryPlus
+HOST-SUFFIX,discoveryplus.ca,DiscoveryPlus
+HOST-SUFFIX,discoveryplus.co.uk,DiscoveryPlus
+HOST-SUFFIX,discoveryplus.com,DiscoveryPlus
+HOST-SUFFIX,discoveryplus.in,DiscoveryPlus
+HOST-SUFFIX,dsc.tv,DiscoveryPlus
+HOST-SUFFIX,foodnetwork.com,DiscoveryPlus
+HOST-SUFFIX,hgtv.com,DiscoveryPlus
+HOST-SUFFIX,investigationdiscovery.com,DiscoveryPlus
+HOST-SUFFIX,motortrend.com,DiscoveryPlus
+HOST-SUFFIX,sciencechannel.com,DiscoveryPlus
+HOST-SUFFIX,tlc.com,DiscoveryPlus
+HOST-SUFFIX,travelchannel.com,DiscoveryPlus

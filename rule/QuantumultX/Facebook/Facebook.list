@@ -2,57 +2,57 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 34
-# DOMAIN-KEYWORD: 1
+# HOST-SUFFIX: 34
+# HOST-KEYWORD: 1
 # IP-CIDR: 13
 # USER-AGENT: 1
 # TOTAL: 49
-DOMAIN-SUFFIX,facebook.br
-DOMAIN-SUFFIX,facebook.com
-DOMAIN-SUFFIX,facebook.design
-DOMAIN-SUFFIX,facebook.mx
-DOMAIN-SUFFIX,facebook.net
-DOMAIN-SUFFIX,facebook.org
-DOMAIN-SUFFIX,facebook.tv
-DOMAIN-SUFFIX,facebookbrand.com
-DOMAIN-SUFFIX,facebookgames.com
-DOMAIN-SUFFIX,facebooklive.com
-DOMAIN-SUFFIX,facebookmail.com
-DOMAIN-SUFFIX,facebookpay.com
-DOMAIN-SUFFIX,fb.com
-DOMAIN-SUFFIX,fb.gg
-DOMAIN-SUFFIX,fb.me
-DOMAIN-SUFFIX,fb.watch
-DOMAIN-SUFFIX,fbaddins.com
-DOMAIN-SUFFIX,fbcdn-a.akamaihd.net
-DOMAIN-SUFFIX,fbcdn.com
-DOMAIN-SUFFIX,fbcdn.net
-DOMAIN-SUFFIX,fbmessenger.com
-DOMAIN-SUFFIX,fbsbx.com
-DOMAIN-SUFFIX,fbsbx.net
-DOMAIN-SUFFIX,fbstatic-a.akamaihd.net
-DOMAIN-SUFFIX,fburl.com
-DOMAIN-SUFFIX,fbworkmail.com
-DOMAIN-SUFFIX,m.me
-DOMAIN-SUFFIX,messenger.com
-DOMAIN-SUFFIX,meta.com
-DOMAIN-SUFFIX,ocul.us
-DOMAIN-SUFFIX,oculus.com
-DOMAIN-SUFFIX,oculus3d.com
-DOMAIN-SUFFIX,oculuscdn.com
-DOMAIN-SUFFIX,oculusconnect.com
-DOMAIN-KEYWORD,facebook
-IP-CIDR,103.4.96.0/22,no-resolve
-IP-CIDR,157.240.0.0/16,no-resolve
-IP-CIDR,173.252.64.0/18,no-resolve
-IP-CIDR,179.60.192.0/22,no-resolve
-IP-CIDR,185.60.216.0/22,no-resolve
-IP-CIDR,204.15.20.0/22,no-resolve
-IP-CIDR,31.13.24.0/21,no-resolve
-IP-CIDR,31.13.64.0/18,no-resolve
-IP-CIDR,45.64.40.0/22,no-resolve
-IP-CIDR,66.220.144.0/20,no-resolve
-IP-CIDR,69.171.224.0/19,no-resolve
-IP-CIDR,69.63.176.0/20,no-resolve
-IP-CIDR,74.119.76.0/22,no-resolve
-USER-AGENT,facebookexternalhit*
+HOST-SUFFIX,facebook.br,Facebook
+HOST-SUFFIX,facebook.com,Facebook
+HOST-SUFFIX,facebook.design,Facebook
+HOST-SUFFIX,facebook.mx,Facebook
+HOST-SUFFIX,facebook.net,Facebook
+HOST-SUFFIX,facebook.org,Facebook
+HOST-SUFFIX,facebook.tv,Facebook
+HOST-SUFFIX,facebookbrand.com,Facebook
+HOST-SUFFIX,facebookgames.com,Facebook
+HOST-SUFFIX,facebooklive.com,Facebook
+HOST-SUFFIX,facebookmail.com,Facebook
+HOST-SUFFIX,facebookpay.com,Facebook
+HOST-SUFFIX,fb.com,Facebook
+HOST-SUFFIX,fb.gg,Facebook
+HOST-SUFFIX,fb.me,Facebook
+HOST-SUFFIX,fb.watch,Facebook
+HOST-SUFFIX,fbaddins.com,Facebook
+HOST-SUFFIX,fbcdn-a.akamaihd.net,Facebook
+HOST-SUFFIX,fbcdn.com,Facebook
+HOST-SUFFIX,fbcdn.net,Facebook
+HOST-SUFFIX,fbmessenger.com,Facebook
+HOST-SUFFIX,fbsbx.com,Facebook
+HOST-SUFFIX,fbsbx.net,Facebook
+HOST-SUFFIX,fbstatic-a.akamaihd.net,Facebook
+HOST-SUFFIX,fburl.com,Facebook
+HOST-SUFFIX,fbworkmail.com,Facebook
+HOST-SUFFIX,m.me,Facebook
+HOST-SUFFIX,messenger.com,Facebook
+HOST-SUFFIX,meta.com,Facebook
+HOST-SUFFIX,ocul.us,Facebook
+HOST-SUFFIX,oculus.com,Facebook
+HOST-SUFFIX,oculus3d.com,Facebook
+HOST-SUFFIX,oculuscdn.com,Facebook
+HOST-SUFFIX,oculusconnect.com,Facebook
+HOST-KEYWORD,facebook,Facebook
+IP-CIDR,103.4.96.0/22,Facebook,no-resolve
+IP-CIDR,157.240.0.0/16,Facebook,no-resolve
+IP-CIDR,173.252.64.0/18,Facebook,no-resolve
+IP-CIDR,179.60.192.0/22,Facebook,no-resolve
+IP-CIDR,185.60.216.0/22,Facebook,no-resolve
+IP-CIDR,204.15.20.0/22,Facebook,no-resolve
+IP-CIDR,31.13.24.0/21,Facebook,no-resolve
+IP-CIDR,31.13.64.0/18,Facebook,no-resolve
+IP-CIDR,45.64.40.0/22,Facebook,no-resolve
+IP-CIDR,66.220.144.0/20,Facebook,no-resolve
+IP-CIDR,69.171.224.0/19,Facebook,no-resolve
+IP-CIDR,69.63.176.0/20,Facebook,no-resolve
+IP-CIDR,74.119.76.0/22,Facebook,no-resolve
+USER-AGENT,facebookexternalhit*,Facebook

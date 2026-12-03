@@ -2,25 +2,25 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 20
+# HOST-SUFFIX: 20
 # TOTAL: 20
-DOMAIN-SUFFIX,addtodropbox.com
-DOMAIN-SUFFIX,db.tt
-DOMAIN-SUFFIX,docsend.com
-DOMAIN-SUFFIX,dropbox-dns.com
-DOMAIN-SUFFIX,dropbox.com
-DOMAIN-SUFFIX,dropbox.tech
-DOMAIN-SUFFIX,dropboxapi.com
-DOMAIN-SUFFIX,dropboxbusiness.com
-DOMAIN-SUFFIX,dropboxcaptcha.com
-DOMAIN-SUFFIX,dropboxexperiment.com
-DOMAIN-SUFFIX,dropboxforum.com
-DOMAIN-SUFFIX,dropboxforums.com
-DOMAIN-SUFFIX,dropboxinsiders.com
-DOMAIN-SUFFIX,dropboxlegal.com
-DOMAIN-SUFFIX,dropboxmail.com
-DOMAIN-SUFFIX,dropboxpartners.com
-DOMAIN-SUFFIX,dropboxstatic.com
-DOMAIN-SUFFIX,dropboxteam.com
-DOMAIN-SUFFIX,dropboxusercontent.com
-DOMAIN-SUFFIX,getdropbox.com
+HOST-SUFFIX,addtodropbox.com,Dropbox
+HOST-SUFFIX,db.tt,Dropbox
+HOST-SUFFIX,docsend.com,Dropbox
+HOST-SUFFIX,dropbox-dns.com,Dropbox
+HOST-SUFFIX,dropbox.com,Dropbox
+HOST-SUFFIX,dropbox.tech,Dropbox
+HOST-SUFFIX,dropboxapi.com,Dropbox
+HOST-SUFFIX,dropboxbusiness.com,Dropbox
+HOST-SUFFIX,dropboxcaptcha.com,Dropbox
+HOST-SUFFIX,dropboxexperiment.com,Dropbox
+HOST-SUFFIX,dropboxforum.com,Dropbox
+HOST-SUFFIX,dropboxforums.com,Dropbox
+HOST-SUFFIX,dropboxinsiders.com,Dropbox
+HOST-SUFFIX,dropboxlegal.com,Dropbox
+HOST-SUFFIX,dropboxmail.com,Dropbox
+HOST-SUFFIX,dropboxpartners.com,Dropbox
+HOST-SUFFIX,dropboxstatic.com,Dropbox
+HOST-SUFFIX,dropboxteam.com,Dropbox
+HOST-SUFFIX,dropboxusercontent.com,Dropbox
+HOST-SUFFIX,getdropbox.com,Dropbox

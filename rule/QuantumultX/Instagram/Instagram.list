@@ -2,20 +2,20 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 11
-# DOMAIN-KEYWORD: 1
+# HOST-SUFFIX: 11
+# HOST-KEYWORD: 1
 # USER-AGENT: 1
 # TOTAL: 13
-DOMAIN-SUFFIX,cdninstagram.com
-DOMAIN-SUFFIX,cdninstagram.net
-DOMAIN-SUFFIX,ig.me
-DOMAIN-SUFFIX,igcdn.com
-DOMAIN-SUFFIX,igtv.com
-DOMAIN-SUFFIX,instagr.am
-DOMAIN-SUFFIX,instagram-brand.com
-DOMAIN-SUFFIX,instagram-engineering.com
-DOMAIN-SUFFIX,instagram.com
-DOMAIN-SUFFIX,instagram.net
-DOMAIN-SUFFIX,instagram.org
-DOMAIN-KEYWORD,instagram
-USER-AGENT,Instagram*
+HOST-SUFFIX,cdninstagram.com,Instagram
+HOST-SUFFIX,cdninstagram.net,Instagram
+HOST-SUFFIX,ig.me,Instagram
+HOST-SUFFIX,igcdn.com,Instagram
+HOST-SUFFIX,igtv.com,Instagram
+HOST-SUFFIX,instagr.am,Instagram
+HOST-SUFFIX,instagram-brand.com,Instagram
+HOST-SUFFIX,instagram-engineering.com,Instagram
+HOST-SUFFIX,instagram.com,Instagram
+HOST-SUFFIX,instagram.net,Instagram
+HOST-SUFFIX,instagram.org,Instagram
+HOST-KEYWORD,instagram,Instagram
+USER-AGENT,Instagram*,Instagram

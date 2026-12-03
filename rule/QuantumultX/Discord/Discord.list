@@ -2,23 +2,23 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 18
+# HOST-SUFFIX: 18
 # TOTAL: 18
-DOMAIN-SUFFIX,dis.gd
-DOMAIN-SUFFIX,discord-activities.com
-DOMAIN-SUFFIX,discord.co
-DOMAIN-SUFFIX,discord.com
-DOMAIN-SUFFIX,discord.design
-DOMAIN-SUFFIX,discord.dev
-DOMAIN-SUFFIX,discord.gg
-DOMAIN-SUFFIX,discord.gift
-DOMAIN-SUFFIX,discord.gifts
-DOMAIN-SUFFIX,discord.media
-DOMAIN-SUFFIX,discord.new
-DOMAIN-SUFFIX,discordactivities.com
-DOMAIN-SUFFIX,discordapp.com
-DOMAIN-SUFFIX,discordapp.net
-DOMAIN-SUFFIX,discordcdn.com
-DOMAIN-SUFFIX,discordmerch.com
-DOMAIN-SUFFIX,discordsays.com
-DOMAIN-SUFFIX,discordstatus.com
+HOST-SUFFIX,dis.gd,Discord
+HOST-SUFFIX,discord-activities.com,Discord
+HOST-SUFFIX,discord.co,Discord
+HOST-SUFFIX,discord.com,Discord
+HOST-SUFFIX,discord.design,Discord
+HOST-SUFFIX,discord.dev,Discord
+HOST-SUFFIX,discord.gg,Discord
+HOST-SUFFIX,discord.gift,Discord
+HOST-SUFFIX,discord.gifts,Discord
+HOST-SUFFIX,discord.media,Discord
+HOST-SUFFIX,discord.new,Discord
+HOST-SUFFIX,discordactivities.com,Discord
+HOST-SUFFIX,discordapp.com,Discord
+HOST-SUFFIX,discordapp.net,Discord
+HOST-SUFFIX,discordcdn.com,Discord
+HOST-SUFFIX,discordmerch.com,Discord
+HOST-SUFFIX,discordsays.com,Discord
+HOST-SUFFIX,discordstatus.com,Discord

@@ -2,12 +2,12 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 7
+# HOST-SUFFIX: 7
 # TOTAL: 7
-DOMAIN-SUFFIX,ext-twitch.tv
-DOMAIN-SUFFIX,jtvd-cdn.net
-DOMAIN-SUFFIX,live-video.net
-DOMAIN-SUFFIX,ttvnw.net
-DOMAIN-SUFFIX,twitch.tv
-DOMAIN-SUFFIX,twitchcdn.net
-DOMAIN-SUFFIX,twitchsvc.net
+HOST-SUFFIX,ext-twitch.tv,Twitch
+HOST-SUFFIX,jtvd-cdn.net,Twitch
+HOST-SUFFIX,live-video.net,Twitch
+HOST-SUFFIX,ttvnw.net,Twitch
+HOST-SUFFIX,twitch.tv,Twitch
+HOST-SUFFIX,twitchcdn.net,Twitch
+HOST-SUFFIX,twitchsvc.net,Twitch

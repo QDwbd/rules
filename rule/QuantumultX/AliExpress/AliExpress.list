@@ -2,12 +2,12 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 7
+# HOST-SUFFIX: 7
 # TOTAL: 7
-DOMAIN-SUFFIX,alicdn.com
-DOMAIN-SUFFIX,aliexpress.com
-DOMAIN-SUFFIX,aliexpress.ru
-DOMAIN-SUFFIX,aliexpress.us
-DOMAIN-SUFFIX,aliimg.com
-DOMAIN-SUFFIX,alipay.com
-DOMAIN-SUFFIX,alipayobjects.com
+HOST-SUFFIX,alicdn.com,AliExpress
+HOST-SUFFIX,aliexpress.com,AliExpress
+HOST-SUFFIX,aliexpress.ru,AliExpress
+HOST-SUFFIX,aliexpress.us,AliExpress
+HOST-SUFFIX,aliimg.com,AliExpress
+HOST-SUFFIX,alipay.com,AliExpress
+HOST-SUFFIX,alipayobjects.com,AliExpress

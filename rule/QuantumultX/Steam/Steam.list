@@ -2,20 +2,20 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 13
+# HOST-SUFFIX: 13
 # USER-AGENT: 1
 # TOTAL: 14
-DOMAIN-SUFFIX,counter-strike.net
-DOMAIN-SUFFIX,dota2.com
-DOMAIN-SUFFIX,steam.tv
-DOMAIN-SUFFIX,steamcdn-a.akamaihd.net
-DOMAIN-SUFFIX,steamcommunity.com
-DOMAIN-SUFFIX,steamcontent.com
-DOMAIN-SUFFIX,steamgames.com
-DOMAIN-SUFFIX,steampipe.akamaized.net
-DOMAIN-SUFFIX,steampowered.com
-DOMAIN-SUFFIX,steamstatic.com
-DOMAIN-SUFFIX,steamusercontent.com
-DOMAIN-SUFFIX,teamfortress.com
-DOMAIN-SUFFIX,valvesoftware.com
-USER-AGENT,Valve/Steam
+HOST-SUFFIX,counter-strike.net,Steam
+HOST-SUFFIX,dota2.com,Steam
+HOST-SUFFIX,steam.tv,Steam
+HOST-SUFFIX,steamcdn-a.akamaihd.net,Steam
+HOST-SUFFIX,steamcommunity.com,Steam
+HOST-SUFFIX,steamcontent.com,Steam
+HOST-SUFFIX,steamgames.com,Steam
+HOST-SUFFIX,steampipe.akamaized.net,Steam
+HOST-SUFFIX,steampowered.com,Steam
+HOST-SUFFIX,steamstatic.com,Steam
+HOST-SUFFIX,steamusercontent.com,Steam
+HOST-SUFFIX,teamfortress.com,Steam
+HOST-SUFFIX,valvesoftware.com,Steam
+USER-AGENT,Valve/Steam,Steam

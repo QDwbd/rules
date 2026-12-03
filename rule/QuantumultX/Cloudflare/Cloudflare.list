@@ -2,29 +2,29 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 24
+# HOST-SUFFIX: 24
 # TOTAL: 24
-DOMAIN-SUFFIX,cf-ipfs.com
-DOMAIN-SUFFIX,cloudflare-dns.com
-DOMAIN-SUFFIX,cloudflare.com
-DOMAIN-SUFFIX,cloudflare.net
-DOMAIN-SUFFIX,cloudflare.tv
-DOMAIN-SUFFIX,cloudflareaccess.com
-DOMAIN-SUFFIX,cloudflareapi.com
-DOMAIN-SUFFIX,cloudflareapps.com
-DOMAIN-SUFFIX,cloudflareclient.com
-DOMAIN-SUFFIX,cloudflareinsights.com
-DOMAIN-SUFFIX,cloudflareok.com
-DOMAIN-SUFFIX,cloudflareresolve.com
-DOMAIN-SUFFIX,cloudflaressl.com
-DOMAIN-SUFFIX,cloudflarestatus.com
-DOMAIN-SUFFIX,cloudflarestorage.com
-DOMAIN-SUFFIX,cloudflarestream.com
-DOMAIN-SUFFIX,cloudflarewarp.com
-DOMAIN-SUFFIX,one.one.one
-DOMAIN-SUFFIX,pages.dev
-DOMAIN-SUFFIX,r2.dev
-DOMAIN-SUFFIX,trycloudflare.com
-DOMAIN-SUFFIX,videodelivery.net
-DOMAIN-SUFFIX,warp.plus
-DOMAIN-SUFFIX,workers.dev
+HOST-SUFFIX,cf-ipfs.com,Cloudflare
+HOST-SUFFIX,cloudflare-dns.com,Cloudflare
+HOST-SUFFIX,cloudflare.com,Cloudflare
+HOST-SUFFIX,cloudflare.net,Cloudflare
+HOST-SUFFIX,cloudflare.tv,Cloudflare
+HOST-SUFFIX,cloudflareaccess.com,Cloudflare
+HOST-SUFFIX,cloudflareapi.com,Cloudflare
+HOST-SUFFIX,cloudflareapps.com,Cloudflare
+HOST-SUFFIX,cloudflareclient.com,Cloudflare
+HOST-SUFFIX,cloudflareinsights.com,Cloudflare
+HOST-SUFFIX,cloudflareok.com,Cloudflare
+HOST-SUFFIX,cloudflareresolve.com,Cloudflare
+HOST-SUFFIX,cloudflaressl.com,Cloudflare
+HOST-SUFFIX,cloudflarestatus.com,Cloudflare
+HOST-SUFFIX,cloudflarestorage.com,Cloudflare
+HOST-SUFFIX,cloudflarestream.com,Cloudflare
+HOST-SUFFIX,cloudflarewarp.com,Cloudflare
+HOST-SUFFIX,one.one.one,Cloudflare
+HOST-SUFFIX,pages.dev,Cloudflare
+HOST-SUFFIX,r2.dev,Cloudflare
+HOST-SUFFIX,trycloudflare.com,Cloudflare
+HOST-SUFFIX,videodelivery.net,Cloudflare
+HOST-SUFFIX,warp.plus,Cloudflare
+HOST-SUFFIX,workers.dev,Cloudflare

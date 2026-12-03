@@ -2,15 +2,15 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 10
+# HOST-SUFFIX: 10
 # TOTAL: 10
-DOMAIN-SUFFIX,c-ctrip.com
-DOMAIN-SUFFIX,ctrip.com
-DOMAIN-SUFFIX,elong.com
-DOMAIN-SUFFIX,qunar.com
-DOMAIN-SUFFIX,qunarzz.com
-DOMAIN-SUFFIX,skyscanner.com
-DOMAIN-SUFFIX,skyscanner.net
-DOMAIN-SUFFIX,trip.com
-DOMAIN-SUFFIX,tripcdn.cn
-DOMAIN-SUFFIX,tripcdn.com
+HOST-SUFFIX,c-ctrip.com,Trip
+HOST-SUFFIX,ctrip.com,Trip
+HOST-SUFFIX,elong.com,Trip
+HOST-SUFFIX,qunar.com,Trip
+HOST-SUFFIX,qunarzz.com,Trip
+HOST-SUFFIX,skyscanner.com,Trip
+HOST-SUFFIX,skyscanner.net,Trip
+HOST-SUFFIX,trip.com,Trip
+HOST-SUFFIX,tripcdn.cn,Trip
+HOST-SUFFIX,tripcdn.com,Trip

@@ -2,19 +2,19 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 14
+# HOST-SUFFIX: 14
 # TOTAL: 14
-DOMAIN-SUFFIX,askubuntu.com
-DOMAIN-SUFFIX,blogoverflow.com
-DOMAIN-SUFFIX,mathoverflow.net
-DOMAIN-SUFFIX,serverfault.com
-DOMAIN-SUFFIX,sstatic.net
-DOMAIN-SUFFIX,stackapps.com
-DOMAIN-SUFFIX,stackauth.com
-DOMAIN-SUFFIX,stackexchange.com
-DOMAIN-SUFFIX,stackoverflow.blog
-DOMAIN-SUFFIX,stackoverflow.com
-DOMAIN-SUFFIX,stackoverflow.email
-DOMAIN-SUFFIX,stackoverflowteams.com
-DOMAIN-SUFFIX,stacksnippets.net
-DOMAIN-SUFFIX,superuser.com
+HOST-SUFFIX,askubuntu.com,StackOverflow
+HOST-SUFFIX,blogoverflow.com,StackOverflow
+HOST-SUFFIX,mathoverflow.net,StackOverflow
+HOST-SUFFIX,serverfault.com,StackOverflow
+HOST-SUFFIX,sstatic.net,StackOverflow
+HOST-SUFFIX,stackapps.com,StackOverflow
+HOST-SUFFIX,stackauth.com,StackOverflow
+HOST-SUFFIX,stackexchange.com,StackOverflow
+HOST-SUFFIX,stackoverflow.blog,StackOverflow
+HOST-SUFFIX,stackoverflow.com,StackOverflow
+HOST-SUFFIX,stackoverflow.email,StackOverflow
+HOST-SUFFIX,stackoverflowteams.com,StackOverflow
+HOST-SUFFIX,stacksnippets.net,StackOverflow
+HOST-SUFFIX,superuser.com,StackOverflow

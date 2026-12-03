@@ -2,31 +2,31 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 22
+# HOST-SUFFIX: 22
 # IP-CIDR: 3
 # TOTAL: 25
-DOMAIN-SUFFIX,dependabot.com
-DOMAIN-SUFFIX,gh.io
-DOMAIN-SUFFIX,ghcr.io
-DOMAIN-SUFFIX,git.io
-DOMAIN-SUFFIX,github.ai
-DOMAIN-SUFFIX,github.blog
-DOMAIN-SUFFIX,github.career
-DOMAIN-SUFFIX,github.com
-DOMAIN-SUFFIX,github.community
-DOMAIN-SUFFIX,github.dev
-DOMAIN-SUFFIX,github.io
-DOMAIN-SUFFIX,githubapp.com
-DOMAIN-SUFFIX,githubassets.com
-DOMAIN-SUFFIX,githubcopilot.com
-DOMAIN-SUFFIX,githubhackathon.com
-DOMAIN-SUFFIX,githubnext.com
-DOMAIN-SUFFIX,githubpreview.dev
-DOMAIN-SUFFIX,githubstatus.com
-DOMAIN-SUFFIX,githubsupport.com
-DOMAIN-SUFFIX,githubuniverse.com
-DOMAIN-SUFFIX,githubusercontent.com
-DOMAIN-SUFFIX,thegithubshop.com
-IP-CIDR,140.82.112.0/20,no-resolve
-IP-CIDR,185.199.108.0/22,no-resolve
-IP-CIDR,192.30.252.0/22,no-resolve
+HOST-SUFFIX,dependabot.com,GitHub
+HOST-SUFFIX,gh.io,GitHub
+HOST-SUFFIX,ghcr.io,GitHub
+HOST-SUFFIX,git.io,GitHub
+HOST-SUFFIX,github.ai,GitHub
+HOST-SUFFIX,github.blog,GitHub
+HOST-SUFFIX,github.career,GitHub
+HOST-SUFFIX,github.com,GitHub
+HOST-SUFFIX,github.community,GitHub
+HOST-SUFFIX,github.dev,GitHub
+HOST-SUFFIX,github.io,GitHub
+HOST-SUFFIX,githubapp.com,GitHub
+HOST-SUFFIX,githubassets.com,GitHub
+HOST-SUFFIX,githubcopilot.com,GitHub
+HOST-SUFFIX,githubhackathon.com,GitHub
+HOST-SUFFIX,githubnext.com,GitHub
+HOST-SUFFIX,githubpreview.dev,GitHub
+HOST-SUFFIX,githubstatus.com,GitHub
+HOST-SUFFIX,githubsupport.com,GitHub
+HOST-SUFFIX,githubuniverse.com,GitHub
+HOST-SUFFIX,githubusercontent.com,GitHub
+HOST-SUFFIX,thegithubshop.com,GitHub
+IP-CIDR,140.82.112.0/20,GitHub,no-resolve
+IP-CIDR,185.199.108.0/22,GitHub,no-resolve
+IP-CIDR,192.30.252.0/22,GitHub,no-resolve

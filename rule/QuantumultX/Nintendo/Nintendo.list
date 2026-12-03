@@ -2,28 +2,28 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 21
+# HOST-SUFFIX: 21
 # USER-AGENT: 1
 # TOTAL: 22
-DOMAIN-SUFFIX,nintendo-europe.com
-DOMAIN-SUFFIX,nintendo.at
-DOMAIN-SUFFIX,nintendo.be
-DOMAIN-SUFFIX,nintendo.ch
-DOMAIN-SUFFIX,nintendo.co.il
-DOMAIN-SUFFIX,nintendo.co.jp
-DOMAIN-SUFFIX,nintendo.co.uk
-DOMAIN-SUFFIX,nintendo.co.za
-DOMAIN-SUFFIX,nintendo.com
-DOMAIN-SUFFIX,nintendo.com.au
-DOMAIN-SUFFIX,nintendo.com.pt
-DOMAIN-SUFFIX,nintendo.de
-DOMAIN-SUFFIX,nintendo.dk
-DOMAIN-SUFFIX,nintendo.es
-DOMAIN-SUFFIX,nintendo.eu
-DOMAIN-SUFFIX,nintendo.fr
-DOMAIN-SUFFIX,nintendo.it
-DOMAIN-SUFFIX,nintendo.net
-DOMAIN-SUFFIX,nintendo.nl
-DOMAIN-SUFFIX,nintendo.pt
-DOMAIN-SUFFIX,nintendoeurope.com
-USER-AGENT,Nintendo
+HOST-SUFFIX,nintendo-europe.com,Nintendo
+HOST-SUFFIX,nintendo.at,Nintendo
+HOST-SUFFIX,nintendo.be,Nintendo
+HOST-SUFFIX,nintendo.ch,Nintendo
+HOST-SUFFIX,nintendo.co.il,Nintendo
+HOST-SUFFIX,nintendo.co.jp,Nintendo
+HOST-SUFFIX,nintendo.co.uk,Nintendo
+HOST-SUFFIX,nintendo.co.za,Nintendo
+HOST-SUFFIX,nintendo.com,Nintendo
+HOST-SUFFIX,nintendo.com.au,Nintendo
+HOST-SUFFIX,nintendo.com.pt,Nintendo
+HOST-SUFFIX,nintendo.de,Nintendo
+HOST-SUFFIX,nintendo.dk,Nintendo
+HOST-SUFFIX,nintendo.es,Nintendo
+HOST-SUFFIX,nintendo.eu,Nintendo
+HOST-SUFFIX,nintendo.fr,Nintendo
+HOST-SUFFIX,nintendo.it,Nintendo
+HOST-SUFFIX,nintendo.net,Nintendo
+HOST-SUFFIX,nintendo.nl,Nintendo
+HOST-SUFFIX,nintendo.pt,Nintendo
+HOST-SUFFIX,nintendoeurope.com,Nintendo
+USER-AGENT,Nintendo,Nintendo

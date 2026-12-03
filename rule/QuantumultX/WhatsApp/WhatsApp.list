@@ -2,8 +2,8 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 3
+# HOST-SUFFIX: 3
 # TOTAL: 3
-DOMAIN-SUFFIX,wa.me
-DOMAIN-SUFFIX,whatsapp.com
-DOMAIN-SUFFIX,whatsapp.net
+HOST-SUFFIX,wa.me,WhatsApp
+HOST-SUFFIX,whatsapp.com,WhatsApp
+HOST-SUFFIX,whatsapp.net,WhatsApp

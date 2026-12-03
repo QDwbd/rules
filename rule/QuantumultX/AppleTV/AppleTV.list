@@ -2,18 +2,18 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN: 10
-# DOMAIN-SUFFIX: 2
+# HOST: 10
+# HOST-SUFFIX: 2
 # TOTAL: 12
-DOMAIN,hls-amt.itunes.apple.com
-DOMAIN,hls-svod-aoc-ve.itunes.g.aaplimg.com
-DOMAIN,hls-svod-ve.itunes.g.aaplimg.com
-DOMAIN,hls-svod.itunes.apple.com
-DOMAIN,hls.itunes.apple.com
-DOMAIN,np-edge.itunes.apple.com
-DOMAIN,play-edge.itunes.apple.com
-DOMAIN,play.itunes.apple.com
-DOMAIN,tv.v.aaplimg.com
-DOMAIN,uts-api.itunes.apple.com
-DOMAIN-SUFFIX,apple.tv
-DOMAIN-SUFFIX,tv.apple.com
+HOST,hls-amt.itunes.apple.com,AppleTV
+HOST,hls-svod-aoc-ve.itunes.g.aaplimg.com,AppleTV
+HOST,hls-svod-ve.itunes.g.aaplimg.com,AppleTV
+HOST,hls-svod.itunes.apple.com,AppleTV
+HOST,hls.itunes.apple.com,AppleTV
+HOST,np-edge.itunes.apple.com,AppleTV
+HOST,play-edge.itunes.apple.com,AppleTV
+HOST,play.itunes.apple.com,AppleTV
+HOST,tv.v.aaplimg.com,AppleTV
+HOST,uts-api.itunes.apple.com,AppleTV
+HOST-SUFFIX,apple.tv,AppleTV
+HOST-SUFFIX,tv.apple.com,AppleTV

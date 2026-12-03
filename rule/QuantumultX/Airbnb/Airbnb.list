@@ -2,22 +2,22 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 17
+# HOST-SUFFIX: 17
 # TOTAL: 17
-DOMAIN-SUFFIX,airbnb.ca
-DOMAIN-SUFFIX,airbnb.cn
-DOMAIN-SUFFIX,airbnb.co.uk
-DOMAIN-SUFFIX,airbnb.com
-DOMAIN-SUFFIX,airbnb.com.au
-DOMAIN-SUFFIX,airbnb.com.br
-DOMAIN-SUFFIX,airbnb.de
-DOMAIN-SUFFIX,airbnb.es
-DOMAIN-SUFFIX,airbnb.fr
-DOMAIN-SUFFIX,airbnb.in
-DOMAIN-SUFFIX,airbnb.io
-DOMAIN-SUFFIX,airbnb.it
-DOMAIN-SUFFIX,airbnb.jp
-DOMAIN-SUFFIX,airbnb.kr
-DOMAIN-SUFFIX,airbnb.mx
-DOMAIN-SUFFIX,airbnb.nl
-DOMAIN-SUFFIX,muscache.com
+HOST-SUFFIX,airbnb.ca,Airbnb
+HOST-SUFFIX,airbnb.cn,Airbnb
+HOST-SUFFIX,airbnb.co.uk,Airbnb
+HOST-SUFFIX,airbnb.com,Airbnb
+HOST-SUFFIX,airbnb.com.au,Airbnb
+HOST-SUFFIX,airbnb.com.br,Airbnb
+HOST-SUFFIX,airbnb.de,Airbnb
+HOST-SUFFIX,airbnb.es,Airbnb
+HOST-SUFFIX,airbnb.fr,Airbnb
+HOST-SUFFIX,airbnb.in,Airbnb
+HOST-SUFFIX,airbnb.io,Airbnb
+HOST-SUFFIX,airbnb.it,Airbnb
+HOST-SUFFIX,airbnb.jp,Airbnb
+HOST-SUFFIX,airbnb.kr,Airbnb
+HOST-SUFFIX,airbnb.mx,Airbnb
+HOST-SUFFIX,airbnb.nl,Airbnb
+HOST-SUFFIX,muscache.com,Airbnb

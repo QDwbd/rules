@@ -2,9 +2,9 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 4
+# HOST-SUFFIX: 4
 # TOTAL: 4
-DOMAIN-SUFFIX,pddpic.com
-DOMAIN-SUFFIX,pinduoduo.com
-DOMAIN-SUFFIX,pinduoduo.net
-DOMAIN-SUFFIX,yangkeduo.com
+HOST-SUFFIX,pddpic.com,Pinduoduo
+HOST-SUFFIX,pinduoduo.com,Pinduoduo
+HOST-SUFFIX,pinduoduo.net,Pinduoduo
+HOST-SUFFIX,yangkeduo.com,Pinduoduo

@@ -2,23 +2,23 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 18
+# HOST-SUFFIX: 18
 # TOTAL: 18
-DOMAIN-SUFFIX,mediawiki.org
-DOMAIN-SUFFIX,w.wiki
-DOMAIN-SUFFIX,wikibooks.org
-DOMAIN-SUFFIX,wikidata.org
-DOMAIN-SUFFIX,wikifunctions.org
-DOMAIN-SUFFIX,wikimedia.com
-DOMAIN-SUFFIX,wikimedia.org
-DOMAIN-SUFFIX,wikimediafoundation.org
-DOMAIN-SUFFIX,wikinews.org
-DOMAIN-SUFFIX,wikipedia.com
-DOMAIN-SUFFIX,wikipedia.net
-DOMAIN-SUFFIX,wikipedia.org
-DOMAIN-SUFFIX,wikiquote.org
-DOMAIN-SUFFIX,wikisource.org
-DOMAIN-SUFFIX,wikiversity.org
-DOMAIN-SUFFIX,wikivoyage.org
-DOMAIN-SUFFIX,wiktionary.org
-DOMAIN-SUFFIX,wmfusercontent.org
+HOST-SUFFIX,mediawiki.org,Wikipedia
+HOST-SUFFIX,w.wiki,Wikipedia
+HOST-SUFFIX,wikibooks.org,Wikipedia
+HOST-SUFFIX,wikidata.org,Wikipedia
+HOST-SUFFIX,wikifunctions.org,Wikipedia
+HOST-SUFFIX,wikimedia.com,Wikipedia
+HOST-SUFFIX,wikimedia.org,Wikipedia
+HOST-SUFFIX,wikimediafoundation.org,Wikipedia
+HOST-SUFFIX,wikinews.org,Wikipedia
+HOST-SUFFIX,wikipedia.com,Wikipedia
+HOST-SUFFIX,wikipedia.net,Wikipedia
+HOST-SUFFIX,wikipedia.org,Wikipedia
+HOST-SUFFIX,wikiquote.org,Wikipedia
+HOST-SUFFIX,wikisource.org,Wikipedia
+HOST-SUFFIX,wikiversity.org,Wikipedia
+HOST-SUFFIX,wikivoyage.org,Wikipedia
+HOST-SUFFIX,wiktionary.org,Wikipedia
+HOST-SUFFIX,wmfusercontent.org,Wikipedia

@@ -2,11 +2,11 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 6
+# HOST-SUFFIX: 6
 # TOTAL: 6
-DOMAIN-SUFFIX,apple-cloudkit.com
-DOMAIN-SUFFIX,icloud-content.com
-DOMAIN-SUFFIX,icloud.com
-DOMAIN-SUFFIX,icloud.com.cn
-DOMAIN-SUFFIX,mac.com
-DOMAIN-SUFFIX,me.com
+HOST-SUFFIX,apple-cloudkit.com,iCloud
+HOST-SUFFIX,icloud-content.com,iCloud
+HOST-SUFFIX,icloud.com,iCloud
+HOST-SUFFIX,icloud.com.cn,iCloud
+HOST-SUFFIX,mac.com,iCloud
+HOST-SUFFIX,me.com,iCloud

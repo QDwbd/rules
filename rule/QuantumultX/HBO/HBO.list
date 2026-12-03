@@ -2,25 +2,25 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 20
+# HOST-SUFFIX: 20
 # TOTAL: 20
-DOMAIN-SUFFIX,cinemax.com
-DOMAIN-SUFFIX,discomax.com
-DOMAIN-SUFFIX,forthethrone.com
-DOMAIN-SUFFIX,hbo.com
-DOMAIN-SUFFIX,hboasia.com
-DOMAIN-SUFFIX,hbogo.co.th
-DOMAIN-SUFFIX,hbogo.com
-DOMAIN-SUFFIX,hbogo.eu
-DOMAIN-SUFFIX,hbogoasia.com
-DOMAIN-SUFFIX,hbogoasia.hk
-DOMAIN-SUFFIX,hbogoasia.id
-DOMAIN-SUFFIX,hbogoasia.ph
-DOMAIN-SUFFIX,hbogoasia.sg
-DOMAIN-SUFFIX,hbogoasia.tw
-DOMAIN-SUFFIX,hbomax.com
-DOMAIN-SUFFIX,hbomaxcdn.com
-DOMAIN-SUFFIX,hbonow.com
-DOMAIN-SUFFIX,max.com
-DOMAIN-SUFFIX,maxgo.com
-DOMAIN-SUFFIX,warnermediacdn.com
+HOST-SUFFIX,cinemax.com,HBO
+HOST-SUFFIX,discomax.com,HBO
+HOST-SUFFIX,forthethrone.com,HBO
+HOST-SUFFIX,hbo.com,HBO
+HOST-SUFFIX,hboasia.com,HBO
+HOST-SUFFIX,hbogo.co.th,HBO
+HOST-SUFFIX,hbogo.com,HBO
+HOST-SUFFIX,hbogo.eu,HBO
+HOST-SUFFIX,hbogoasia.com,HBO
+HOST-SUFFIX,hbogoasia.hk,HBO
+HOST-SUFFIX,hbogoasia.id,HBO
+HOST-SUFFIX,hbogoasia.ph,HBO
+HOST-SUFFIX,hbogoasia.sg,HBO
+HOST-SUFFIX,hbogoasia.tw,HBO
+HOST-SUFFIX,hbomax.com,HBO
+HOST-SUFFIX,hbomaxcdn.com,HBO
+HOST-SUFFIX,hbonow.com,HBO
+HOST-SUFFIX,max.com,HBO
+HOST-SUFFIX,maxgo.com,HBO
+HOST-SUFFIX,warnermediacdn.com,HBO

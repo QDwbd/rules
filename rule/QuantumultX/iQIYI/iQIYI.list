@@ -2,21 +2,21 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 16
+# HOST-SUFFIX: 16
 # TOTAL: 16
-DOMAIN-SUFFIX,aiqiyi.com
-DOMAIN-SUFFIX,gitv.cn
-DOMAIN-SUFFIX,gitv.tv
-DOMAIN-SUFFIX,iq.com
-DOMAIN-SUFFIX,iqiyi.com
-DOMAIN-SUFFIX,iqiyiedge.com
-DOMAIN-SUFFIX,iqiyiedge.net
-DOMAIN-SUFFIX,iqiyipic.com
-DOMAIN-SUFFIX,pps.tv
-DOMAIN-SUFFIX,ppsimg.com
-DOMAIN-SUFFIX,ppstream.com
-DOMAIN-SUFFIX,qiyi.cn
-DOMAIN-SUFFIX,qiyi.com
-DOMAIN-SUFFIX,qiyipic.com
-DOMAIN-SUFFIX,qy.com
-DOMAIN-SUFFIX,qy.net
+HOST-SUFFIX,aiqiyi.com,iQIYI
+HOST-SUFFIX,gitv.cn,iQIYI
+HOST-SUFFIX,gitv.tv,iQIYI
+HOST-SUFFIX,iq.com,iQIYI
+HOST-SUFFIX,iqiyi.com,iQIYI
+HOST-SUFFIX,iqiyiedge.com,iQIYI
+HOST-SUFFIX,iqiyiedge.net,iQIYI
+HOST-SUFFIX,iqiyipic.com,iQIYI
+HOST-SUFFIX,pps.tv,iQIYI
+HOST-SUFFIX,ppsimg.com,iQIYI
+HOST-SUFFIX,ppstream.com,iQIYI
+HOST-SUFFIX,qiyi.cn,iQIYI
+HOST-SUFFIX,qiyi.com,iQIYI
+HOST-SUFFIX,qiyipic.com,iQIYI
+HOST-SUFFIX,qy.com,iQIYI
+HOST-SUFFIX,qy.net,iQIYI

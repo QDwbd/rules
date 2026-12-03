@@ -2,11 +2,11 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 6
+# HOST-SUFFIX: 6
 # TOTAL: 6
-DOMAIN-SUFFIX,daum.net
-DOMAIN-SUFFIX,daumcdn.net
-DOMAIN-SUFFIX,kakao.co.kr
-DOMAIN-SUFFIX,kakao.com
-DOMAIN-SUFFIX,kakaocdn.net
-DOMAIN-SUFFIX,kakaocorp.com
+HOST-SUFFIX,daum.net,KakaoTalk
+HOST-SUFFIX,daumcdn.net,KakaoTalk
+HOST-SUFFIX,kakao.co.kr,KakaoTalk
+HOST-SUFFIX,kakao.com,KakaoTalk
+HOST-SUFFIX,kakaocdn.net,KakaoTalk
+HOST-SUFFIX,kakaocorp.com,KakaoTalk

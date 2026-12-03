@@ -2,16 +2,16 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN: 11
+# HOST: 11
 # TOTAL: 11
-DOMAIN,account.apple.com
-DOMAIN,albert.apple.com
-DOMAIN,appleid.apple.com
-DOMAIN,appleid.cdn-apple.com
-DOMAIN,appstoreconnect.apple.com
-DOMAIN,buy.itunes.apple.com
-DOMAIN,developer.apple.com
-DOMAIN,gs.apple.com
-DOMAIN,idmsa.apple.com
-DOMAIN,iforgot.apple.com
-DOMAIN,itunesconnect.apple.com
+HOST,account.apple.com,AppleID
+HOST,albert.apple.com,AppleID
+HOST,appleid.apple.com,AppleID
+HOST,appleid.cdn-apple.com,AppleID
+HOST,appstoreconnect.apple.com,AppleID
+HOST,buy.itunes.apple.com,AppleID
+HOST,developer.apple.com,AppleID
+HOST,gs.apple.com,AppleID
+HOST,idmsa.apple.com,AppleID
+HOST,iforgot.apple.com,AppleID
+HOST,itunesconnect.apple.com,AppleID

@@ -14,16 +14,52 @@ def read_lists():
             apps[app] = open(p, encoding='utf-8').read()
     return apps
 
+# Quantumult X 原生格式：DOMAIN->HOST、DOMAIN-SUFFIX->HOST-SUFFIX、
+# DOMAIN-KEYWORD->HOST-KEYWORD、IP-CIDR6->IP6-CIDR，其余类型名不变；
+# 每行追加策略名（应用名），IP-CIDR 的 no-resolve 保留在策略名之后。
+QX_TYPE = {'DOMAIN': 'HOST', 'DOMAIN-SUFFIX': 'HOST-SUFFIX',
+           'DOMAIN-KEYWORD': 'HOST-KEYWORD', 'IP-CIDR': 'IP-CIDR',
+           'IP-CIDR6': 'IP6-CIDR', 'USER-AGENT': 'USER-AGENT'}
+
+def to_qx(app, content):
+    out = []
+    for ln in content.split('\n'):
+        if not ln:
+            continue
+        if ln.startswith('#'):
+            m = re.match(r'# (DOMAIN|DOMAIN-SUFFIX|DOMAIN-KEYWORD|IP-CIDR|IP-CIDR6|USER-AGENT): (\d+)', ln)
+            if m:
+                out.append(f'# {QX_TYPE[m.group(1)]}: {m.group(2)}')
+            else:
+                out.append(ln)
+            continue
+        parts = ln.split(',')
+        t = parts[0]
+        if t not in QX_TYPE:
+            raise ValueError(f'{app}: unknown type {t!r} in line {ln!r}')
+        val = parts[1]
+        extra = parts[2] if len(parts) > 2 else None  # no-resolve
+        if extra:
+            out.append(f'{QX_TYPE[t]},{val},{app},{extra}')
+        else:
+            out.append(f'{QX_TYPE[t]},{val},{app}')
+    return '\n'.join(out) + '\n'
+
 def main():
     apps = read_lists()
     print(f'apps: {len(apps)}')
-    for client in ['Surge', 'QuantumultX']:
-        d = os.path.join(ROOT, 'rule', client)
-        if os.path.exists(d): shutil.rmtree(d)
-        for app, content in apps.items():
-            od = os.path.join(d, app)
-            os.makedirs(od, exist_ok=True)
-            open(os.path.join(od, app + '.list'), 'w', encoding='utf-8').write(content)
+    d = os.path.join(ROOT, 'rule', 'Surge')
+    if os.path.exists(d): shutil.rmtree(d)
+    for app, content in apps.items():
+        od = os.path.join(d, app)
+        os.makedirs(od, exist_ok=True)
+        open(os.path.join(od, app + '.list'), 'w', encoding='utf-8').write(content)
+    d = os.path.join(ROOT, 'rule', 'QuantumultX')
+    if os.path.exists(d): shutil.rmtree(d)
+    for app, content in apps.items():
+        od = os.path.join(d, app)
+        os.makedirs(od, exist_ok=True)
+        open(os.path.join(od, app + '.list'), 'w', encoding='utf-8').write(to_qx(app, content))
     d = os.path.join(ROOT, 'rule', 'Clash')
     if os.path.exists(d): shutil.rmtree(d)
     for app, content in apps.items():

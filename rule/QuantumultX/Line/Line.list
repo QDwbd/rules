@@ -2,12 +2,12 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 7
+# HOST-SUFFIX: 7
 # TOTAL: 7
-DOMAIN-SUFFIX,lin.ee
-DOMAIN-SUFFIX,line-apps.com
-DOMAIN-SUFFIX,line-cdn.net
-DOMAIN-SUFFIX,line-scdn.net
-DOMAIN-SUFFIX,line.me
-DOMAIN-SUFFIX,lineblog.me
-DOMAIN-SUFFIX,linecorp.com
+HOST-SUFFIX,lin.ee,Line
+HOST-SUFFIX,line-apps.com,Line
+HOST-SUFFIX,line-cdn.net,Line
+HOST-SUFFIX,line-scdn.net,Line
+HOST-SUFFIX,line.me,Line
+HOST-SUFFIX,lineblog.me,Line
+HOST-SUFFIX,linecorp.com,Line
