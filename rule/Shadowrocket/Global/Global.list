@@ -2,10 +2,9 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN: 2
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 106
-# TOTAL: 108
-DOMAIN,cdnjs.cloudflare.com
+# TOTAL: 107
 DOMAIN,repo1.maven.org
 DOMAIN-SUFFIX,accuweather.com
 DOMAIN-SUFFIX,acm.org

@@ -2,11 +2,8 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN: 2
 # DOMAIN-SUFFIX: 5
-# TOTAL: 7
-DOMAIN,v.qq.com
-DOMAIN,video.qq.com
+# TOTAL: 5
 DOMAIN-SUFFIX,tencentvideo.com
 DOMAIN-SUFFIX,tenvideo.com
 DOMAIN-SUFFIX,v.qq.com

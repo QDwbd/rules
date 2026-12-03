@@ -2,10 +2,8 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN: 1
 # DOMAIN-SUFFIX: 24
-# TOTAL: 25
-DOMAIN,one.one.one.one
+# TOTAL: 24
 DOMAIN-SUFFIX,cf-ipfs.com
 DOMAIN-SUFFIX,cloudflare-dns.com
 DOMAIN-SUFFIX,cloudflare.com

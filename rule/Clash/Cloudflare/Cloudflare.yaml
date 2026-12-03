@@ -3,7 +3,6 @@
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
 payload:
-  - DOMAIN,one.one.one.one
   - DOMAIN-SUFFIX,cf-ipfs.com
   - DOMAIN-SUFFIX,cloudflare-dns.com
   - DOMAIN-SUFFIX,cloudflare.com

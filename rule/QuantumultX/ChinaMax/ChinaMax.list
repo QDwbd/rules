@@ -2,8 +2,8 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 198
-# TOTAL: 198
+# DOMAIN-SUFFIX: 197
+# TOTAL: 197
 DOMAIN-SUFFIX,10010.com
 DOMAIN-SUFFIX,10086.cn
 DOMAIN-SUFFIX,10jqka.com.cn
@@ -180,7 +180,6 @@ DOMAIN-SUFFIX,weather.com.cn
 DOMAIN-SUFFIX,wechat.com
 DOMAIN-SUFFIX,weibo.cn
 DOMAIN-SUFFIX,weibo.com
-DOMAIN-SUFFIX,weixin.qq.com
 DOMAIN-SUFFIX,wps.cn
 DOMAIN-SUFFIX,wps.com
 DOMAIN-SUFFIX,xhslink.com
