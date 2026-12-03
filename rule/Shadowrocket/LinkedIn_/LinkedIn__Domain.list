@@ -1,9 +1,0 @@
-# NAME: LinkedIn_Domain
-# AUTHOR: QDwbd
-# REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 3
-# TOTAL: 3
-DOMAIN-SUFFIX,licdn.com
-DOMAIN-SUFFIX,linkedin.com
-DOMAIN-SUFFIX,lnkd.in
