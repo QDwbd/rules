@@ -1,0 +1,6 @@
+# NAME: SHEIN
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-04
+payload:
+  - DOMAIN-SUFFIX,shein.com

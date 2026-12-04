@@ -1,0 +1,13 @@
+# NAME: Lazada
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-04
+# HOST-SUFFIX: 7
+# TOTAL: 7
+HOST-SUFFIX,lazada.co.id,Lazada
+HOST-SUFFIX,lazada.co.th,Lazada
+HOST-SUFFIX,lazada.com,Lazada
+HOST-SUFFIX,lazada.com.my,Lazada
+HOST-SUFFIX,lazada.com.ph,Lazada
+HOST-SUFFIX,lazada.sg,Lazada
+HOST-SUFFIX,lazada.vn,Lazada

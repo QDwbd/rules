@@ -1,0 +1,18 @@
+# NAME: Shopee
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-04
+# HOST-SUFFIX: 12
+# TOTAL: 12
+HOST-SUFFIX,shopee.cl,Shopee
+HOST-SUFFIX,shopee.co.id,Shopee
+HOST-SUFFIX,shopee.co.th,Shopee
+HOST-SUFFIX,shopee.com,Shopee
+HOST-SUFFIX,shopee.com.br,Shopee
+HOST-SUFFIX,shopee.com.co,Shopee
+HOST-SUFFIX,shopee.com.mx,Shopee
+HOST-SUFFIX,shopee.com.my,Shopee
+HOST-SUFFIX,shopee.ph,Shopee
+HOST-SUFFIX,shopee.sg,Shopee
+HOST-SUFFIX,shopee.tw,Shopee
+HOST-SUFFIX,shopee.vn,Shopee

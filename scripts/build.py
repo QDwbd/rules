@@ -69,7 +69,9 @@ def main():
         od = os.path.join(d, app)
         os.makedirs(od, exist_ok=True)
         with open(os.path.join(od, app + '.yaml'), 'w', encoding='utf-8') as f:
-            f.write(f'# NAME: {app}\n# AUTHOR: QDwbd\n# REPO: https://github.com/QDwbd/rules\n# UPDATED: 2026-12-03\n')
+            _m = re.search(r'^# UPDATED: (\S+)', content, re.M)
+            _upd = _m.group(1) if _m else '2026-12-03'
+            f.write(f'# NAME: {app}\n# AUTHOR: QDwbd\n# REPO: https://github.com/QDwbd/rules\n# UPDATED: {_upd}\n')
             if dropped:
                 f.write(f'# NOTE: USER-AGENT rules are not supported by Clash and were dropped ({dropped}).\n')
             f.write('payload:\n')

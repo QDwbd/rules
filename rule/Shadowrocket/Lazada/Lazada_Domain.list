@@ -1,0 +1,13 @@
+# NAME: Lazada_Domain
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-04
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+DOMAIN-SUFFIX,lazada.co.id
+DOMAIN-SUFFIX,lazada.co.th
+DOMAIN-SUFFIX,lazada.com
+DOMAIN-SUFFIX,lazada.com.my
+DOMAIN-SUFFIX,lazada.com.ph
+DOMAIN-SUFFIX,lazada.sg
+DOMAIN-SUFFIX,lazada.vn
