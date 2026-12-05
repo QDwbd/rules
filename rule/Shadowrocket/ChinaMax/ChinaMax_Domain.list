@@ -2,8 +2,8 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-05
-# DOMAIN-SUFFIX: 359
-# TOTAL: 359
+# DOMAIN-SUFFIX: 365
+# TOTAL: 365
 DOMAIN-SUFFIX,01zhuanche.com
 DOMAIN-SUFFIX,100.me
 DOMAIN-SUFFIX,10010.com
@@ -56,12 +56,14 @@ DOMAIN-SUFFIX,baidu.com
 DOMAIN-SUFFIX,baidupcs.com
 DOMAIN-SUFFIX,bankcomm.com
 DOMAIN-SUFFIX,bankofchina.com
+DOMAIN-SUFFIX,battlenet.com.cn
 DOMAIN-SUFFIX,bdstatic.com
 DOMAIN-SUFFIX,beike.com
 DOMAIN-SUFFIX,bestpay.com.cn
 DOMAIN-SUFFIX,bilibili.com
 DOMAIN-SUFFIX,bilivideo.com
 DOMAIN-SUFFIX,bjnews.com.cn
+DOMAIN-SUFFIX,blizzard.cn
 DOMAIN-SUFFIX,boc.cn
 DOMAIN-SUFFIX,boohee.com
 DOMAIN-SUFFIX,bytedance.com
@@ -232,6 +234,7 @@ DOMAIN-SUFFIX,mihoyo.com
 DOMAIN-SUFFIX,moretickets.cn
 DOMAIN-SUFFIX,moretickets.com
 DOMAIN-SUFFIX,motianlun.cn
+DOMAIN-SUFFIX,netease.com
 DOMAIN-SUFFIX,newone.com.cn
 DOMAIN-SUFFIX,oeeee.com
 DOMAIN-SUFFIX,offcn.com
@@ -317,9 +320,12 @@ DOMAIN-SUFFIX,walmart.com.cn
 DOMAIN-SUFFIX,wanfangdata.com.cn
 DOMAIN-SUFFIX,weather.com.cn
 DOMAIN-SUFFIX,wechat.com
+DOMAIN-SUFFIX,wegame.com
+DOMAIN-SUFFIX,wegame.com.cn
 DOMAIN-SUFFIX,weibo.cn
 DOMAIN-SUFFIX,weibo.com
 DOMAIN-SUFFIX,weiyi.com
+DOMAIN-SUFFIX,wowchina.com
 DOMAIN-SUFFIX,wps.cn
 DOMAIN-SUFFIX,wps.com
 DOMAIN-SUFFIX,xdf.cn

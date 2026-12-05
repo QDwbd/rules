@@ -2,8 +2,8 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-05
-# HOST-SUFFIX: 359
-# TOTAL: 359
+# HOST-SUFFIX: 365
+# TOTAL: 365
 HOST-SUFFIX,01zhuanche.com,ChinaMax
 HOST-SUFFIX,100.me,ChinaMax
 HOST-SUFFIX,10010.com,ChinaMax
@@ -56,12 +56,14 @@ HOST-SUFFIX,baidu.com,ChinaMax
 HOST-SUFFIX,baidupcs.com,ChinaMax
 HOST-SUFFIX,bankcomm.com,ChinaMax
 HOST-SUFFIX,bankofchina.com,ChinaMax
+HOST-SUFFIX,battlenet.com.cn,ChinaMax
 HOST-SUFFIX,bdstatic.com,ChinaMax
 HOST-SUFFIX,beike.com,ChinaMax
 HOST-SUFFIX,bestpay.com.cn,ChinaMax
 HOST-SUFFIX,bilibili.com,ChinaMax
 HOST-SUFFIX,bilivideo.com,ChinaMax
 HOST-SUFFIX,bjnews.com.cn,ChinaMax
+HOST-SUFFIX,blizzard.cn,ChinaMax
 HOST-SUFFIX,boc.cn,ChinaMax
 HOST-SUFFIX,boohee.com,ChinaMax
 HOST-SUFFIX,bytedance.com,ChinaMax
@@ -232,6 +234,7 @@ HOST-SUFFIX,mihoyo.com,ChinaMax
 HOST-SUFFIX,moretickets.cn,ChinaMax
 HOST-SUFFIX,moretickets.com,ChinaMax
 HOST-SUFFIX,motianlun.cn,ChinaMax
+HOST-SUFFIX,netease.com,ChinaMax
 HOST-SUFFIX,newone.com.cn,ChinaMax
 HOST-SUFFIX,oeeee.com,ChinaMax
 HOST-SUFFIX,offcn.com,ChinaMax
@@ -317,9 +320,12 @@ HOST-SUFFIX,walmart.com.cn,ChinaMax
 HOST-SUFFIX,wanfangdata.com.cn,ChinaMax
 HOST-SUFFIX,weather.com.cn,ChinaMax
 HOST-SUFFIX,wechat.com,ChinaMax
+HOST-SUFFIX,wegame.com,ChinaMax
+HOST-SUFFIX,wegame.com.cn,ChinaMax
 HOST-SUFFIX,weibo.cn,ChinaMax
 HOST-SUFFIX,weibo.com,ChinaMax
 HOST-SUFFIX,weiyi.com,ChinaMax
+HOST-SUFFIX,wowchina.com,ChinaMax
 HOST-SUFFIX,wps.cn,ChinaMax
 HOST-SUFFIX,wps.com,ChinaMax
 HOST-SUFFIX,xdf.cn,ChinaMax
