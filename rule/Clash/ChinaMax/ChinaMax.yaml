@@ -1,7 +1,7 @@
 # NAME: ChinaMax
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-03
+# UPDATED: 2026-12-05
 payload:
   - DOMAIN-SUFFIX,10010.com
   - DOMAIN-SUFFIX,10086.cn
@@ -181,6 +181,8 @@ payload:
   - DOMAIN-SUFFIX,weibo.com
   - DOMAIN-SUFFIX,wps.cn
   - DOMAIN-SUFFIX,wps.com
+  - DOMAIN-SUFFIX,xhscdn.com
+  - DOMAIN-SUFFIX,xhslink.cn
   - DOMAIN-SUFFIX,xhslink.com
   - DOMAIN-SUFFIX,xiamenair.com.cn
   - DOMAIN-SUFFIX,xiaohongshu.com

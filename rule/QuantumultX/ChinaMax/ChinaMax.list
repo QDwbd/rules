@@ -1,9 +1,9 @@
 # NAME: ChinaMax
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-03
-# HOST-SUFFIX: 197
-# TOTAL: 197
+# UPDATED: 2026-12-05
+# HOST-SUFFIX: 199
+# TOTAL: 199
 HOST-SUFFIX,10010.com,ChinaMax
 HOST-SUFFIX,10086.cn,ChinaMax
 HOST-SUFFIX,10jqka.com.cn,ChinaMax
@@ -182,6 +182,8 @@ HOST-SUFFIX,weibo.cn,ChinaMax
 HOST-SUFFIX,weibo.com,ChinaMax
 HOST-SUFFIX,wps.cn,ChinaMax
 HOST-SUFFIX,wps.com,ChinaMax
+HOST-SUFFIX,xhscdn.com,ChinaMax
+HOST-SUFFIX,xhslink.cn,ChinaMax
 HOST-SUFFIX,xhslink.com,ChinaMax
 HOST-SUFFIX,xiamenair.com.cn,ChinaMax
 HOST-SUFFIX,xiaohongshu.com,ChinaMax
