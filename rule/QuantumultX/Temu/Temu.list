@@ -1,7 +1,8 @@
 # NAME: Temu
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-04
-# HOST-SUFFIX: 1
-# TOTAL: 1
+# UPDATED: 2026-12-05
+# HOST-SUFFIX: 2
+# TOTAL: 2
+HOST-SUFFIX,kwcdn.com,Temu
 HOST-SUFFIX,temu.com,Temu

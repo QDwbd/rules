@@ -1,6 +1,7 @@
 # NAME: Temu
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-04
+# UPDATED: 2026-12-05
 payload:
+  - DOMAIN-SUFFIX,kwcdn.com
   - DOMAIN-SUFFIX,temu.com

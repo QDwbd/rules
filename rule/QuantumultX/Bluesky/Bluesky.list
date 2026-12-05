@@ -1,0 +1,10 @@
+# NAME: Bluesky
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-05
+# HOST-SUFFIX: 4
+# TOTAL: 4
+HOST-SUFFIX,blueskyweb.xyz,Bluesky
+HOST-SUFFIX,bsky.app,Bluesky
+HOST-SUFFIX,bsky.network,Bluesky
+HOST-SUFFIX,bsky.social,Bluesky

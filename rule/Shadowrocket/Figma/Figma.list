@@ -1,8 +1,10 @@
 # NAME: Figma
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 2
-# TOTAL: 2
+# UPDATED: 2026-12-05
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
 DOMAIN-SUFFIX,figma.com
+DOMAIN-SUFFIX,figma.site
 DOMAIN-SUFFIX,figmausercontent.com
+DOMAIN-SUFFIX,figmaweave.com
