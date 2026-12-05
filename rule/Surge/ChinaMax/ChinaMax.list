@@ -2,8 +2,8 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-05
-# DOMAIN-SUFFIX: 199
-# TOTAL: 199
+# DOMAIN-SUFFIX: 203
+# TOTAL: 203
 DOMAIN-SUFFIX,10010.com
 DOMAIN-SUFFIX,10086.cn
 DOMAIN-SUFFIX,10jqka.com.cn
@@ -137,8 +137,10 @@ DOMAIN-SUFFIX,oneplus.com
 DOMAIN-SUFFIX,oppo.com
 DOMAIN-SUFFIX,oschina.net
 DOMAIN-SUFFIX,pcauto.com.cn
+DOMAIN-SUFFIX,pddpic.com
 DOMAIN-SUFFIX,people.com.cn
 DOMAIN-SUFFIX,pinduoduo.com
+DOMAIN-SUFFIX,pinduoduo.net
 DOMAIN-SUFFIX,pptv.com
 DOMAIN-SUFFIX,psbc.com
 DOMAIN-SUFFIX,pstatp.com
@@ -148,6 +150,7 @@ DOMAIN-SUFFIX,qq.com
 DOMAIN-SUFFIX,quark.cn
 DOMAIN-SUFFIX,qunar.com
 DOMAIN-SUFFIX,qyer.com
+DOMAIN-SUFFIX,servicewechat.com
 DOMAIN-SUFFIX,sf-express.com
 DOMAIN-SUFFIX,sina.com.cn
 DOMAIN-SUFFIX,sinaimg.cn
@@ -191,6 +194,7 @@ DOMAIN-SUFFIX,xiaomi.com
 DOMAIN-SUFFIX,ximalaya.com
 DOMAIN-SUFFIX,xinhuanet.com
 DOMAIN-SUFFIX,xueqiu.com
+DOMAIN-SUFFIX,yangkeduo.com
 DOMAIN-SUFFIX,yeah.net
 DOMAIN-SUFFIX,yiche.com
 DOMAIN-SUFFIX,ykimg.com

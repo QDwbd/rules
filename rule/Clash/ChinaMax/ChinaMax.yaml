@@ -136,8 +136,10 @@ payload:
   - DOMAIN-SUFFIX,oppo.com
   - DOMAIN-SUFFIX,oschina.net
   - DOMAIN-SUFFIX,pcauto.com.cn
+  - DOMAIN-SUFFIX,pddpic.com
   - DOMAIN-SUFFIX,people.com.cn
   - DOMAIN-SUFFIX,pinduoduo.com
+  - DOMAIN-SUFFIX,pinduoduo.net
   - DOMAIN-SUFFIX,pptv.com
   - DOMAIN-SUFFIX,psbc.com
   - DOMAIN-SUFFIX,pstatp.com
@@ -147,6 +149,7 @@ payload:
   - DOMAIN-SUFFIX,quark.cn
   - DOMAIN-SUFFIX,qunar.com
   - DOMAIN-SUFFIX,qyer.com
+  - DOMAIN-SUFFIX,servicewechat.com
   - DOMAIN-SUFFIX,sf-express.com
   - DOMAIN-SUFFIX,sina.com.cn
   - DOMAIN-SUFFIX,sinaimg.cn
@@ -190,6 +193,7 @@ payload:
   - DOMAIN-SUFFIX,ximalaya.com
   - DOMAIN-SUFFIX,xinhuanet.com
   - DOMAIN-SUFFIX,xueqiu.com
+  - DOMAIN-SUFFIX,yangkeduo.com
   - DOMAIN-SUFFIX,yeah.net
   - DOMAIN-SUFFIX,yiche.com
   - DOMAIN-SUFFIX,ykimg.com

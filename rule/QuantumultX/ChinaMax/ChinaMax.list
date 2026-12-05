@@ -2,8 +2,8 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-05
-# HOST-SUFFIX: 199
-# TOTAL: 199
+# HOST-SUFFIX: 203
+# TOTAL: 203
 HOST-SUFFIX,10010.com,ChinaMax
 HOST-SUFFIX,10086.cn,ChinaMax
 HOST-SUFFIX,10jqka.com.cn,ChinaMax
@@ -137,8 +137,10 @@ HOST-SUFFIX,oneplus.com,ChinaMax
 HOST-SUFFIX,oppo.com,ChinaMax
 HOST-SUFFIX,oschina.net,ChinaMax
 HOST-SUFFIX,pcauto.com.cn,ChinaMax
+HOST-SUFFIX,pddpic.com,ChinaMax
 HOST-SUFFIX,people.com.cn,ChinaMax
 HOST-SUFFIX,pinduoduo.com,ChinaMax
+HOST-SUFFIX,pinduoduo.net,ChinaMax
 HOST-SUFFIX,pptv.com,ChinaMax
 HOST-SUFFIX,psbc.com,ChinaMax
 HOST-SUFFIX,pstatp.com,ChinaMax
@@ -148,6 +150,7 @@ HOST-SUFFIX,qq.com,ChinaMax
 HOST-SUFFIX,quark.cn,ChinaMax
 HOST-SUFFIX,qunar.com,ChinaMax
 HOST-SUFFIX,qyer.com,ChinaMax
+HOST-SUFFIX,servicewechat.com,ChinaMax
 HOST-SUFFIX,sf-express.com,ChinaMax
 HOST-SUFFIX,sina.com.cn,ChinaMax
 HOST-SUFFIX,sinaimg.cn,ChinaMax
@@ -191,6 +194,7 @@ HOST-SUFFIX,xiaomi.com,ChinaMax
 HOST-SUFFIX,ximalaya.com,ChinaMax
 HOST-SUFFIX,xinhuanet.com,ChinaMax
 HOST-SUFFIX,xueqiu.com,ChinaMax
+HOST-SUFFIX,yangkeduo.com,ChinaMax
 HOST-SUFFIX,yeah.net,ChinaMax
 HOST-SUFFIX,yiche.com,ChinaMax
 HOST-SUFFIX,ykimg.com,ChinaMax
