@@ -1,0 +1,16 @@
+# NAME: Pixiv
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-08
+# HOST-SUFFIX: 10
+# TOTAL: 10
+HOST-SUFFIX,booth.pm,Pixiv
+HOST-SUFFIX,fanbox.cc,Pixiv
+HOST-SUFFIX,pixiv.co.jp,Pixiv
+HOST-SUFFIX,pixiv.com,Pixiv
+HOST-SUFFIX,pixiv.help,Pixiv
+HOST-SUFFIX,pixiv.me,Pixiv
+HOST-SUFFIX,pixiv.net,Pixiv
+HOST-SUFFIX,pixivision.net,Pixiv
+HOST-SUFFIX,pximg.net,Pixiv
+HOST-SUFFIX,vroid.com,Pixiv

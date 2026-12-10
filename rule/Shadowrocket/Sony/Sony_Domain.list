@@ -1,0 +1,16 @@
+# NAME: Sony_Domain
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-09
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+DOMAIN-SUFFIX,playstation.com
+DOMAIN-SUFFIX,playstation.net
+DOMAIN-SUFFIX,sony.co.jp
+DOMAIN-SUFFIX,sony.com
+DOMAIN-SUFFIX,sony.net
+DOMAIN-SUFFIX,sonyentertainmentnetwork.com
+DOMAIN-SUFFIX,sonyinteractive.com
+DOMAIN-SUFFIX,sonymusic.co.jp
+DOMAIN-SUFFIX,sonymusic.com
+DOMAIN-SUFFIX,sonypictures.com

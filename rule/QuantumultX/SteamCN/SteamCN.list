@@ -1,0 +1,10 @@
+# NAME: SteamCN
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+# HOST-SUFFIX: 4
+# TOTAL: 4
+HOST-SUFFIX,csgo.com.cn,SteamCN
+HOST-SUFFIX,perfectworld.com,SteamCN
+HOST-SUFFIX,steamchina.com,SteamCN
+HOST-SUFFIX,wanmei.com,SteamCN

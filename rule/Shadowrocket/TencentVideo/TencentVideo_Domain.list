@@ -1,0 +1,11 @@
+# NAME: TencentVideo_Domain
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+DOMAIN-SUFFIX,tencentvideo.com
+DOMAIN-SUFFIX,tenvideo.com
+DOMAIN-SUFFIX,v.qq.com
+DOMAIN-SUFFIX,video.qq.com
+DOMAIN-SUFFIX,wetv.vip

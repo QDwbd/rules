@@ -1,0 +1,12 @@
+# NAME: Binance
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-10
+payload:
+  - DOMAIN-SUFFIX,binance.co.jp
+  - DOMAIN-SUFFIX,binance.com
+  - DOMAIN-SUFFIX,binance.info
+  - DOMAIN-SUFFIX,binance.tr
+  - DOMAIN-SUFFIX,binance.us
+  - DOMAIN-SUFFIX,bnbchain.org
+  - DOMAIN-SUFFIX,bnbstatic.com

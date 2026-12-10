@@ -1,0 +1,9 @@
+# NAME: SteamCN
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+payload:
+  - DOMAIN-SUFFIX,csgo.com.cn
+  - DOMAIN-SUFFIX,perfectworld.com
+  - DOMAIN-SUFFIX,steamchina.com
+  - DOMAIN-SUFFIX,wanmei.com

@@ -1,0 +1,16 @@
+# NAME: Trip
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+# HOST-SUFFIX: 10
+# TOTAL: 10
+HOST-SUFFIX,c-ctrip.com,Trip
+HOST-SUFFIX,ctrip.com,Trip
+HOST-SUFFIX,elong.com,Trip
+HOST-SUFFIX,qunar.com,Trip
+HOST-SUFFIX,qunarzz.com,Trip
+HOST-SUFFIX,skyscanner.com,Trip
+HOST-SUFFIX,skyscanner.net,Trip
+HOST-SUFFIX,trip.com,Trip
+HOST-SUFFIX,tripcdn.cn,Trip
+HOST-SUFFIX,tripcdn.com,Trip

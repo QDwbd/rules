@@ -1,0 +1,12 @@
+# NAME: Didi_Domain
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+DOMAIN-SUFFIX,99app.com
+DOMAIN-SUFFIX,didi.cn
+DOMAIN-SUFFIX,didi.com
+DOMAIN-SUFFIX,didichuxing.com
+DOMAIN-SUFFIX,didiglobal.com
+DOMAIN-SUFFIX,xiaojukeji.com

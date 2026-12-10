@@ -1,0 +1,25 @@
+# NAME: Epic
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+# NOTE: USER-AGENT rules are not supported by Clash and were dropped (1).
+payload:
+  - DOMAIN-SUFFIX,artstation.com
+  - DOMAIN-SUFFIX,capturingreality.com
+  - DOMAIN-SUFFIX,cubicmotion.com
+  - DOMAIN-SUFFIX,easyanticheat.net
+  - DOMAIN-SUFFIX,epicgames.com
+  - DOMAIN-SUFFIX,epicgames.dev
+  - DOMAIN-SUFFIX,epicgames.net
+  - DOMAIN-SUFFIX,fab.com
+  - DOMAIN-SUFFIX,fallguys.com
+  - DOMAIN-SUFFIX,fortnite.com
+  - DOMAIN-SUFFIX,kidswebservices.com
+  - DOMAIN-SUFFIX,psynet.gg
+  - DOMAIN-SUFFIX,psyonix.com
+  - DOMAIN-SUFFIX,quixel.com
+  - DOMAIN-SUFFIX,rocketleague.com
+  - DOMAIN-SUFFIX,sketchfab.com
+  - DOMAIN-SUFFIX,twinmotion.com
+  - DOMAIN-SUFFIX,unrealengine.com
+  - DOMAIN-SUFFIX,unrealtournament.com

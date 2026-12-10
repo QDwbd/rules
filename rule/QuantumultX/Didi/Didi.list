@@ -1,0 +1,12 @@
+# NAME: Didi
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+# HOST-SUFFIX: 6
+# TOTAL: 6
+HOST-SUFFIX,99app.com,Didi
+HOST-SUFFIX,didi.cn,Didi
+HOST-SUFFIX,didi.com,Didi
+HOST-SUFFIX,didichuxing.com,Didi
+HOST-SUFFIX,didiglobal.com,Didi
+HOST-SUFFIX,xiaojukeji.com,Didi

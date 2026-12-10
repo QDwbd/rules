@@ -1,0 +1,21 @@
+# NAME: Steam
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+# HOST-SUFFIX: 13
+# USER-AGENT: 1
+# TOTAL: 14
+HOST-SUFFIX,counter-strike.net,Steam
+HOST-SUFFIX,dota2.com,Steam
+HOST-SUFFIX,steam.tv,Steam
+HOST-SUFFIX,steamcdn-a.akamaihd.net,Steam
+HOST-SUFFIX,steamcommunity.com,Steam
+HOST-SUFFIX,steamcontent.com,Steam
+HOST-SUFFIX,steamgames.com,Steam
+HOST-SUFFIX,steampipe.akamaized.net,Steam
+HOST-SUFFIX,steampowered.com,Steam
+HOST-SUFFIX,steamstatic.com,Steam
+HOST-SUFFIX,steamusercontent.com,Steam
+HOST-SUFFIX,teamfortress.com,Steam
+HOST-SUFFIX,valvesoftware.com,Steam
+USER-AGENT,Valve/Steam,Steam

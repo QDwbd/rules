@@ -1,0 +1,32 @@
+# NAME: GitHub
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+# HOST-SUFFIX: 22
+# IP-CIDR: 3
+# TOTAL: 25
+HOST-SUFFIX,dependabot.com,GitHub
+HOST-SUFFIX,gh.io,GitHub
+HOST-SUFFIX,ghcr.io,GitHub
+HOST-SUFFIX,git.io,GitHub
+HOST-SUFFIX,github.ai,GitHub
+HOST-SUFFIX,github.blog,GitHub
+HOST-SUFFIX,github.career,GitHub
+HOST-SUFFIX,github.com,GitHub
+HOST-SUFFIX,github.community,GitHub
+HOST-SUFFIX,github.dev,GitHub
+HOST-SUFFIX,github.io,GitHub
+HOST-SUFFIX,githubapp.com,GitHub
+HOST-SUFFIX,githubassets.com,GitHub
+HOST-SUFFIX,githubcopilot.com,GitHub
+HOST-SUFFIX,githubhackathon.com,GitHub
+HOST-SUFFIX,githubnext.com,GitHub
+HOST-SUFFIX,githubpreview.dev,GitHub
+HOST-SUFFIX,githubstatus.com,GitHub
+HOST-SUFFIX,githubsupport.com,GitHub
+HOST-SUFFIX,githubuniverse.com,GitHub
+HOST-SUFFIX,githubusercontent.com,GitHub
+HOST-SUFFIX,thegithubshop.com,GitHub
+IP-CIDR,140.82.112.0/20,GitHub,no-resolve
+IP-CIDR,185.199.108.0/22,GitHub,no-resolve
+IP-CIDR,192.30.252.0/22,GitHub,no-resolve

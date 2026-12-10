@@ -1,0 +1,16 @@
+# NAME: Disney
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+# HOST-SUFFIX: 10
+# TOTAL: 10
+HOST-SUFFIX,bamgrid.com,Disney
+HOST-SUFFIX,disney-plus.net,Disney
+HOST-SUFFIX,disney.asia,Disney
+HOST-SUFFIX,disney.com,Disney
+HOST-SUFFIX,disneynow.com,Disney
+HOST-SUFFIX,disneyplus.com,Disney
+HOST-SUFFIX,disneystreaming.com,Disney
+HOST-SUFFIX,dssott.com,Disney
+HOST-SUFFIX,go.com,Disney
+HOST-SUFFIX,starplus.com,Disney

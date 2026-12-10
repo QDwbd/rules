@@ -1,0 +1,77 @@
+# NAME: Google_Domain
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+# DOMAIN-SUFFIX: 71
+# TOTAL: 71
+DOMAIN-SUFFIX,1e100.net
+DOMAIN-SUFFIX,2mdn.net
+DOMAIN-SUFFIX,admob.com
+DOMAIN-SUFFIX,adsense.com
+DOMAIN-SUFFIX,ai.google
+DOMAIN-SUFFIX,android.com
+DOMAIN-SUFFIX,appspot.com
+DOMAIN-SUFFIX,autodraw.com
+DOMAIN-SUFFIX,blog.google
+DOMAIN-SUFFIX,blogger.com
+DOMAIN-SUFFIX,blogspot.com
+DOMAIN-SUFFIX,chrome.com
+DOMAIN-SUFFIX,chromebook.com
+DOMAIN-SUFFIX,chromeexperiments.com
+DOMAIN-SUFFIX,chromestatus.com
+DOMAIN-SUFFIX,chromium.org
+DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,dialogflow.com
+DOMAIN-SUFFIX,dns.google
+DOMAIN-SUFFIX,doubleclick.com
+DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,firebaseapp.com
+DOMAIN-SUFFIX,firebaseio.com
+DOMAIN-SUFFIX,g.co
+DOMAIN-SUFFIX,gcr.io
+DOMAIN-SUFFIX,ggpht.com
+DOMAIN-SUFFIX,gmail.com
+DOMAIN-SUFFIX,go.dev
+DOMAIN-SUFFIX,golang.org
+DOMAIN-SUFFIX,google-analytics.com
+DOMAIN-SUFFIX,google.ca
+DOMAIN-SUFFIX,google.cn
+DOMAIN-SUFFIX,google.co.in
+DOMAIN-SUFFIX,google.co.jp
+DOMAIN-SUFFIX,google.co.kr
+DOMAIN-SUFFIX,google.co.uk
+DOMAIN-SUFFIX,google.co.za
+DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,google.com.ar
+DOMAIN-SUFFIX,google.com.au
+DOMAIN-SUFFIX,google.com.br
+DOMAIN-SUFFIX,google.com.hk
+DOMAIN-SUFFIX,google.com.mx
+DOMAIN-SUFFIX,google.com.sg
+DOMAIN-SUFFIX,google.com.tr
+DOMAIN-SUFFIX,google.com.tw
+DOMAIN-SUFFIX,google.com.vn
+DOMAIN-SUFFIX,google.de
+DOMAIN-SUFFIX,google.dev
+DOMAIN-SUFFIX,google.es
+DOMAIN-SUFFIX,google.fr
+DOMAIN-SUFFIX,google.it
+DOMAIN-SUFFIX,google.nl
+DOMAIN-SUFFIX,google.org
+DOMAIN-SUFFIX,google.pl
+DOMAIN-SUFFIX,googleadservices.com
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,googleblog.com
+DOMAIN-SUFFIX,googledrive.com
+DOMAIN-SUFFIX,googlemail.com
+DOMAIN-SUFFIX,googlemaps.com
+DOMAIN-SUFFIX,googlesource.com
+DOMAIN-SUFFIX,googlesyndication.com
+DOMAIN-SUFFIX,googletagmanager.com
+DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,googlevideo.com
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,recaptcha.net
+DOMAIN-SUFFIX,tensorflow.org
+DOMAIN-SUFFIX,tfhub.dev
+DOMAIN-SUFFIX,withgoogle.com

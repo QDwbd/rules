@@ -1,0 +1,19 @@
+# NAME: Steam
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+# NOTE: USER-AGENT rules are not supported by Clash and were dropped (1).
+payload:
+  - DOMAIN-SUFFIX,counter-strike.net
+  - DOMAIN-SUFFIX,dota2.com
+  - DOMAIN-SUFFIX,steam.tv
+  - DOMAIN-SUFFIX,steamcdn-a.akamaihd.net
+  - DOMAIN-SUFFIX,steamcommunity.com
+  - DOMAIN-SUFFIX,steamcontent.com
+  - DOMAIN-SUFFIX,steamgames.com
+  - DOMAIN-SUFFIX,steampipe.akamaized.net
+  - DOMAIN-SUFFIX,steampowered.com
+  - DOMAIN-SUFFIX,steamstatic.com
+  - DOMAIN-SUFFIX,steamusercontent.com
+  - DOMAIN-SUFFIX,teamfortress.com
+  - DOMAIN-SUFFIX,valvesoftware.com

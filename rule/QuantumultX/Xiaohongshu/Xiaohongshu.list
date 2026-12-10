@@ -1,0 +1,10 @@
+# NAME: Xiaohongshu
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-05
+# HOST-SUFFIX: 4
+# TOTAL: 4
+HOST-SUFFIX,xhscdn.com,Xiaohongshu
+HOST-SUFFIX,xhslink.cn,Xiaohongshu
+HOST-SUFFIX,xhslink.com,Xiaohongshu
+HOST-SUFFIX,xiaohongshu.com,Xiaohongshu

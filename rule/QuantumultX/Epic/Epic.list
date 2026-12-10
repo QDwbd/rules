@@ -1,0 +1,27 @@
+# NAME: Epic
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-03
+# HOST-SUFFIX: 19
+# USER-AGENT: 1
+# TOTAL: 20
+HOST-SUFFIX,artstation.com,Epic
+HOST-SUFFIX,capturingreality.com,Epic
+HOST-SUFFIX,cubicmotion.com,Epic
+HOST-SUFFIX,easyanticheat.net,Epic
+HOST-SUFFIX,epicgames.com,Epic
+HOST-SUFFIX,epicgames.dev,Epic
+HOST-SUFFIX,epicgames.net,Epic
+HOST-SUFFIX,fab.com,Epic
+HOST-SUFFIX,fallguys.com,Epic
+HOST-SUFFIX,fortnite.com,Epic
+HOST-SUFFIX,kidswebservices.com,Epic
+HOST-SUFFIX,psynet.gg,Epic
+HOST-SUFFIX,psyonix.com,Epic
+HOST-SUFFIX,quixel.com,Epic
+HOST-SUFFIX,rocketleague.com,Epic
+HOST-SUFFIX,sketchfab.com,Epic
+HOST-SUFFIX,twinmotion.com,Epic
+HOST-SUFFIX,unrealengine.com,Epic
+HOST-SUFFIX,unrealtournament.com,Epic
+USER-AGENT,EpicGamesLauncher,Epic

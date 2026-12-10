@@ -1,0 +1,13 @@
+# NAME: Binance
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-10
+# HOST-SUFFIX: 7
+# TOTAL: 7
+HOST-SUFFIX,binance.co.jp,Binance
+HOST-SUFFIX,binance.com,Binance
+HOST-SUFFIX,binance.info,Binance
+HOST-SUFFIX,binance.tr,Binance
+HOST-SUFFIX,binance.us,Binance
+HOST-SUFFIX,bnbchain.org,Binance
+HOST-SUFFIX,bnbstatic.com,Binance

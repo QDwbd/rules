@@ -1,0 +1,64 @@
+# NAME: Misc
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-10
+# HOST-SUFFIX: 58
+# TOTAL: 58
+HOST-SUFFIX,blueskyweb.xyz,Misc
+HOST-SUFFIX,bsky.app,Misc
+HOST-SUFFIX,bsky.network,Misc
+HOST-SUFFIX,bsky.social,Misc
+HOST-SUFFIX,capcut.com,Misc
+HOST-SUFFIX,capcut.net,Misc
+HOST-SUFFIX,compose-spec.io,Misc
+HOST-SUFFIX,crunchyroll.com,Misc
+HOST-SUFFIX,deezer.com,Misc
+HOST-SUFFIX,docker.com,Misc
+HOST-SUFFIX,docker.io,Misc
+HOST-SUFFIX,downdetector.com,Misc
+HOST-SUFFIX,dzcdn.net,Misc
+HOST-SUFFIX,fandom.com,Misc
+HOST-SUFFIX,figma.com,Misc
+HOST-SUFFIX,figma.site,Misc
+HOST-SUFFIX,figmausercontent.com,Misc
+HOST-SUFFIX,figmaweave.com,Misc
+HOST-SUFFIX,gitlab-static.net,Misc
+HOST-SUFFIX,gitlab.com,Misc
+HOST-SUFFIX,gitlab.io,Misc
+HOST-SUFFIX,gitlab.net,Misc
+HOST-SUFFIX,kick.com,Misc
+HOST-SUFFIX,kwcdn.com,Misc
+HOST-SUFFIX,ltwebstatic.com,Misc
+HOST-SUFFIX,npm.community,Misc
+HOST-SUFFIX,plex.tv,Misc
+HOST-SUFFIX,pluto.tv,Misc
+HOST-SUFFIX,plutotv.com,Misc
+HOST-SUFFIX,reddithelp.com,Misc
+HOST-SUFFIX,redditinc.com,Misc
+HOST-SUFFIX,redditstatus.com,Misc
+HOST-SUFFIX,rumble.cloud,Misc
+HOST-SUFFIX,rumble.com,Misc
+HOST-SUFFIX,shein.com,Misc
+HOST-SUFFIX,signal.me,Misc
+HOST-SUFFIX,signalcdn.org,Misc
+HOST-SUFFIX,signalfoundation.org,Misc
+HOST-SUFFIX,speedtest.com,Misc
+HOST-SUFFIX,speedtestcustom.com,Misc
+HOST-SUFFIX,temu.com,Misc
+HOST-SUFFIX,threads.com,Misc
+HOST-SUFFIX,threads.net,Misc
+HOST-SUFFIX,tidal.com,Misc
+HOST-SUFFIX,truthsocial.com,Misc
+HOST-SUFFIX,tubi.tv,Misc
+HOST-SUFFIX,tubitv.com,Misc
+HOST-SUFFIX,uber.com,Misc
+HOST-SUFFIX,uber.com.au,Misc
+HOST-SUFFIX,ubereats.com,Misc
+HOST-SUFFIX,uberfreight.com,Misc
+HOST-SUFFIX,vrv.co,Misc
+HOST-SUFFIX,wa.me,Misc
+HOST-SUFFIX,whatsapp.com,Misc
+HOST-SUFFIX,whatsapp.net,Misc
+HOST-SUFFIX,whispersystems.org,Misc
+HOST-SUFFIX,wikia.com,Misc
+HOST-SUFFIX,wikia.nocookie.net,Misc

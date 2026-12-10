@@ -1,0 +1,92 @@
+# NAME: Amazon
+# AUTHOR: QDwbd
+# REPO: https://github.com/QDwbd/rules
+# UPDATED: 2026-12-10
+# HOST-SUFFIX: 82
+# HOST-KEYWORD: 1
+# USER-AGENT: 1
+# TOTAL: 84
+HOST-SUFFIX,6pm.com,Amazon
+HOST-SUFFIX,a.co,Amazon
+HOST-SUFFIX,a2z.com,Amazon
+HOST-SUFFIX,abebooks.com,Amazon
+HOST-SUFFIX,aboutamazon.com,Amazon
+HOST-SUFFIX,aiv-cdn.net,Amazon
+HOST-SUFFIX,aiv-delivery.net,Amazon
+HOST-SUFFIX,alexa.com,Amazon
+HOST-SUFFIX,amazon-adsystem.com,Amazon
+HOST-SUFFIX,amazon.ae,Amazon
+HOST-SUFFIX,amazon.ca,Amazon
+HOST-SUFFIX,amazon.cn,Amazon
+HOST-SUFFIX,amazon.co.jp,Amazon
+HOST-SUFFIX,amazon.co.uk,Amazon
+HOST-SUFFIX,amazon.co.za,Amazon
+HOST-SUFFIX,amazon.com,Amazon
+HOST-SUFFIX,amazon.com.au,Amazon
+HOST-SUFFIX,amazon.com.be,Amazon
+HOST-SUFFIX,amazon.com.br,Amazon
+HOST-SUFFIX,amazon.com.mx,Amazon
+HOST-SUFFIX,amazon.com.tr,Amazon
+HOST-SUFFIX,amazon.de,Amazon
+HOST-SUFFIX,amazon.eg,Amazon
+HOST-SUFFIX,amazon.es,Amazon
+HOST-SUFFIX,amazon.fr,Amazon
+HOST-SUFFIX,amazon.ie,Amazon
+HOST-SUFFIX,amazon.in,Amazon
+HOST-SUFFIX,amazon.it,Amazon
+HOST-SUFFIX,amazon.jobs,Amazon
+HOST-SUFFIX,amazon.jp,Amazon
+HOST-SUFFIX,amazon.nl,Amazon
+HOST-SUFFIX,amazon.pl,Amazon
+HOST-SUFFIX,amazon.sa,Amazon
+HOST-SUFFIX,amazon.se,Amazon
+HOST-SUFFIX,amazon.sg,Amazon
+HOST-SUFFIX,amazonaws.com,Amazon
+HOST-SUFFIX,amazonbusiness.com,Amazon
+HOST-SUFFIX,amazonfresh.com,Amazon
+HOST-SUFFIX,amazonimages.com,Amazon
+HOST-SUFFIX,amazonmusic.com,Amazon
+HOST-SUFFIX,amazonpay.com,Amazon
+HOST-SUFFIX,amazonpay.in,Amazon
+HOST-SUFFIX,amazonvideo.com,Amazon
+HOST-SUFFIX,amzn.asia,Amazon
+HOST-SUFFIX,amzn.com,Amazon
+HOST-SUFFIX,amzn.to,Amazon
+HOST-SUFFIX,amznl.com,Amazon
+HOST-SUFFIX,associates-amazon.com,Amazon
+HOST-SUFFIX,audible.ca,Amazon
+HOST-SUFFIX,audible.co.jp,Amazon
+HOST-SUFFIX,audible.co.uk,Amazon
+HOST-SUFFIX,audible.com,Amazon
+HOST-SUFFIX,audible.com.au,Amazon
+HOST-SUFFIX,audible.de,Amazon
+HOST-SUFFIX,audible.fr,Amazon
+HOST-SUFFIX,avodmp4s3ww-a.akamaihd.net,Amazon
+HOST-SUFFIX,boxofficemojo.com,Amazon
+HOST-SUFFIX,images-amazon.com,Amazon
+HOST-SUFFIX,imdb.to,Amazon
+HOST-SUFFIX,kindle.cn,Amazon
+HOST-SUFFIX,kindle.co.jp,Amazon
+HOST-SUFFIX,kindle.co.uk,Amazon
+HOST-SUFFIX,kindle.com,Amazon
+HOST-SUFFIX,kindle.de,Amazon
+HOST-SUFFIX,kindle.es,Amazon
+HOST-SUFFIX,kindle.fr,Amazon
+HOST-SUFFIX,kindle.in,Amazon
+HOST-SUFFIX,kindle.it,Amazon
+HOST-SUFFIX,kindle.jp,Amazon
+HOST-SUFFIX,media-amazon.com,Amazon
+HOST-SUFFIX,media-imdb.com,Amazon
+HOST-SUFFIX,pillpack.com,Amazon
+HOST-SUFFIX,prime-video.com,Amazon
+HOST-SUFFIX,primevideo.com,Amazon
+HOST-SUFFIX,pv-cdn.net,Amazon
+HOST-SUFFIX,shopbop.com,Amazon
+HOST-SUFFIX,ssl-images-amazon.com,Amazon
+HOST-SUFFIX,wfm.com,Amazon
+HOST-SUFFIX,wholefoods.com,Amazon
+HOST-SUFFIX,wholefoodsmarket.com,Amazon
+HOST-SUFFIX,woot.com,Amazon
+HOST-SUFFIX,zappos.com,Amazon
+HOST-KEYWORD,amazon,Amazon
+USER-AGENT,Prime%20Video*,Amazon
