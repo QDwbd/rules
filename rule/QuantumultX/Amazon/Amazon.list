@@ -2,14 +2,20 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-10
-# HOST-SUFFIX: 42
+# HOST-SUFFIX: 54
 # HOST-KEYWORD: 1
 # USER-AGENT: 1
-# TOTAL: 44
+# TOTAL: 56
 HOST-SUFFIX,6pm.com,Amazon
 HOST-SUFFIX,a.co,Amazon
 HOST-SUFFIX,a2z.com,Amazon
+HOST-SUFFIX,abebooks.ca,Amazon
+HOST-SUFFIX,abebooks.co.uk,Amazon
 HOST-SUFFIX,abebooks.com,Amazon
+HOST-SUFFIX,abebooks.com.au,Amazon
+HOST-SUFFIX,abebooks.de,Amazon
+HOST-SUFFIX,abebooks.fr,Amazon
+HOST-SUFFIX,abebooks.it,Amazon
 HOST-SUFFIX,aiv-cdn.net,Amazon
 HOST-SUFFIX,aiv-delivery.net,Amazon
 HOST-SUFFIX,alexa.com,Amazon
@@ -25,7 +31,9 @@ HOST-SUFFIX,audible.com.au,Amazon
 HOST-SUFFIX,audible.de,Amazon
 HOST-SUFFIX,audible.fr,Amazon
 HOST-SUFFIX,avodmp4s3ww-a.akamaihd.net,Amazon
+HOST-SUFFIX,blinkforhome.com,Amazon
 HOST-SUFFIX,boxofficemojo.com,Amazon
+HOST-SUFFIX,eero.com,Amazon
 HOST-SUFFIX,imdb.to,Amazon
 HOST-SUFFIX,kindle.cn,Amazon
 HOST-SUFFIX,kindle.co.jp,Amazon
@@ -38,10 +46,14 @@ HOST-SUFFIX,kindle.in,Amazon
 HOST-SUFFIX,kindle.it,Amazon
 HOST-SUFFIX,kindle.jp,Amazon
 HOST-SUFFIX,media-imdb.com,Amazon
+HOST-SUFFIX,mgm.com,Amazon
+HOST-SUFFIX,mgmplus.co.uk,Amazon
+HOST-SUFFIX,mgmplus.com,Amazon
 HOST-SUFFIX,pillpack.com,Amazon
 HOST-SUFFIX,prime-video.com,Amazon
 HOST-SUFFIX,primevideo.com,Amazon
 HOST-SUFFIX,pv-cdn.net,Amazon
+HOST-SUFFIX,ring.com,Amazon
 HOST-SUFFIX,shopbop.com,Amazon
 HOST-SUFFIX,wfm.com,Amazon
 HOST-SUFFIX,wholefoods.com,Amazon

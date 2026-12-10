@@ -2,12 +2,18 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-10
-# DOMAIN-SUFFIX: 42
-# TOTAL: 42
+# DOMAIN-SUFFIX: 54
+# TOTAL: 54
 DOMAIN-SUFFIX,6pm.com
 DOMAIN-SUFFIX,a.co
 DOMAIN-SUFFIX,a2z.com
+DOMAIN-SUFFIX,abebooks.ca
+DOMAIN-SUFFIX,abebooks.co.uk
 DOMAIN-SUFFIX,abebooks.com
+DOMAIN-SUFFIX,abebooks.com.au
+DOMAIN-SUFFIX,abebooks.de
+DOMAIN-SUFFIX,abebooks.fr
+DOMAIN-SUFFIX,abebooks.it
 DOMAIN-SUFFIX,aiv-cdn.net
 DOMAIN-SUFFIX,aiv-delivery.net
 DOMAIN-SUFFIX,alexa.com
@@ -23,7 +29,9 @@ DOMAIN-SUFFIX,audible.com.au
 DOMAIN-SUFFIX,audible.de
 DOMAIN-SUFFIX,audible.fr
 DOMAIN-SUFFIX,avodmp4s3ww-a.akamaihd.net
+DOMAIN-SUFFIX,blinkforhome.com
 DOMAIN-SUFFIX,boxofficemojo.com
+DOMAIN-SUFFIX,eero.com
 DOMAIN-SUFFIX,imdb.to
 DOMAIN-SUFFIX,kindle.cn
 DOMAIN-SUFFIX,kindle.co.jp
@@ -36,10 +44,14 @@ DOMAIN-SUFFIX,kindle.in
 DOMAIN-SUFFIX,kindle.it
 DOMAIN-SUFFIX,kindle.jp
 DOMAIN-SUFFIX,media-imdb.com
+DOMAIN-SUFFIX,mgm.com
+DOMAIN-SUFFIX,mgmplus.co.uk
+DOMAIN-SUFFIX,mgmplus.com
 DOMAIN-SUFFIX,pillpack.com
 DOMAIN-SUFFIX,prime-video.com
 DOMAIN-SUFFIX,primevideo.com
 DOMAIN-SUFFIX,pv-cdn.net
+DOMAIN-SUFFIX,ring.com
 DOMAIN-SUFFIX,shopbop.com
 DOMAIN-SUFFIX,wfm.com
 DOMAIN-SUFFIX,wholefoods.com
