@@ -59,3 +59,4 @@ payload:
   - DOMAIN-SUFFIX,woot.com
   - DOMAIN-SUFFIX,zappos.com
   - DOMAIN-KEYWORD,amazon
+  - DOMAIN-KEYWORD,awswaf

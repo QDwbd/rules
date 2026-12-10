@@ -3,9 +3,9 @@
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-10
 # DOMAIN-SUFFIX: 54
-# DOMAIN-KEYWORD: 1
+# DOMAIN-KEYWORD: 2
 # USER-AGENT: 1
-# TOTAL: 56
+# TOTAL: 57
 DOMAIN-SUFFIX,6pm.com
 DOMAIN-SUFFIX,a.co
 DOMAIN-SUFFIX,a2z.com
@@ -61,4 +61,5 @@ DOMAIN-SUFFIX,wholefoodsmarket.com
 DOMAIN-SUFFIX,woot.com
 DOMAIN-SUFFIX,zappos.com
 DOMAIN-KEYWORD,amazon
+DOMAIN-KEYWORD,awswaf
 USER-AGENT,Prime%20Video*

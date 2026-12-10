@@ -3,9 +3,9 @@
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-10
 # HOST-SUFFIX: 54
-# HOST-KEYWORD: 1
+# HOST-KEYWORD: 2
 # USER-AGENT: 1
-# TOTAL: 56
+# TOTAL: 57
 HOST-SUFFIX,6pm.com,Amazon
 HOST-SUFFIX,a.co,Amazon
 HOST-SUFFIX,a2z.com,Amazon
@@ -61,4 +61,5 @@ HOST-SUFFIX,wholefoodsmarket.com,Amazon
 HOST-SUFFIX,woot.com,Amazon
 HOST-SUFFIX,zappos.com,Amazon
 HOST-KEYWORD,amazon,Amazon
+HOST-KEYWORD,awswaf,Amazon
 USER-AGENT,Prime%20Video*,Amazon
