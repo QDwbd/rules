@@ -2,16 +2,15 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-10
-# HOST: 5
+# HOST: 4
 # HOST-SUFFIX: 59
 # HOST-KEYWORD: 2
 # USER-AGENT: 1
-# TOTAL: 67
+# TOTAL: 66
 HOST,lf16-effectcdn.byteeffecttos-g.com,TikTok
 HOST,lf16-pkgcdn.pitaya-clientai.com,TikTok
 HOST,p1-tt-ipv6.byteimg.com,TikTok
 HOST,p1-tt.byteimg.com,TikTok
-HOST,p16-tiktokcdn-com.akamaized.net,TikTok
 HOST-SUFFIX,bytedapm.com,TikTok
 HOST-SUFFIX,bytegecko-i18n.com,TikTok
 HOST-SUFFIX,byteimg.com,TikTok

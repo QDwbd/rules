@@ -8,7 +8,6 @@ payload:
   - DOMAIN,lf16-pkgcdn.pitaya-clientai.com
   - DOMAIN,p1-tt-ipv6.byteimg.com
   - DOMAIN,p1-tt.byteimg.com
-  - DOMAIN,p16-tiktokcdn-com.akamaized.net
   - DOMAIN-SUFFIX,bytedapm.com
   - DOMAIN-SUFFIX,bytegecko-i18n.com
   - DOMAIN-SUFFIX,byteimg.com

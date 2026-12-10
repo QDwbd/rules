@@ -2,17 +2,16 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-06
-# HOST: 42
+# HOST: 35
 # HOST-SUFFIX: 137
 # HOST-KEYWORD: 8
 # IP-CIDR: 2
-# TOTAL: 189
+# TOTAL: 182
 HOST,ai.developer.meta.com,AI
 HOST,ai.facebook.com,AI
 HOST,ai.google.dev,AI
 HOST,ai.meta.com,AI
 HOST,aidemos.meta.com,AI
-HOST,aiplatform.googleapis.com,AI
 HOST,aistudio.google.com,AI
 HOST,alkalimakersuite-pa.clients6.google.com,AI
 HOST,api.githubcopilot.com,AI
@@ -24,14 +23,12 @@ HOST,assets.msn.com,AI
 HOST,auth.meta.com,AI
 HOST,browser-intake-datadoghq.com,AI
 HOST,cdn.usefathom.com,AI
-HOST,chat.openai.com.cdn.cloudflare.net,AI
 HOST,copilot.microsoft.com,AI
 HOST,cp4.cloudflare.com,AI
 HOST,firefly.adobe.com,AI
 HOST,flow.google.com,AI
 HOST,gateway.bingviz.microsoft.net,AI
 HOST,gateway.bingviz.microsoftapp.net,AI
-HOST,generativelanguage.googleapis.com,AI
 HOST,gspe1-ssl.ls.apple.com,AI
 HOST,guzzoni.apple.com,AI
 HOST,imagine.meta.com,AI
@@ -42,10 +39,6 @@ HOST,location.microsoft.com,AI
 HOST,makersuite.google.com,AI
 HOST,notebooklm.google.com,AI
 HOST,odc.officeapps.live.com,AI
-HOST,openai-api.arkoselabs.com,AI
-HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,AI
-HOST,openaicomproductionae4b.blob.core.windows.net,AI
-HOST,production-openaicom-storage.azureedge.net,AI
 HOST,self.events.data.microsoft.com,AI
 HOST,services.bingapis.com,AI
 HOST,static.cloudflareinsights.com,AI
