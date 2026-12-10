@@ -1,10 +1,10 @@
 # NAME: Global_Domain
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-10
+# UPDATED: 2026-12-11
 # DOMAIN: 10
-# DOMAIN-SUFFIX: 545
-# TOTAL: 555
+# DOMAIN-SUFFIX: 546
+# TOTAL: 556
 DOMAIN,d1k2us671qcoau.cloudfront.net
 DOMAIN,d1v5ir2lpwr8os.cloudfront.net
 DOMAIN,d22qjgkvxw22r6.cloudfront.net
@@ -345,6 +345,7 @@ DOMAIN-SUFFIX,nbcnews.com
 DOMAIN-SUFFIX,nbcsports.com
 DOMAIN-SUFFIX,nbcuniversal.com
 DOMAIN-SUFFIX,nick.com
+DOMAIN-SUFFIX,nodeseek.com
 DOMAIN-SUFFIX,notion-static.com
 DOMAIN-SUFFIX,notion.com
 DOMAIN-SUFFIX,notion.new

@@ -1,10 +1,10 @@
 # NAME: Global
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-10
+# UPDATED: 2026-12-11
 # HOST: 10
-# HOST-SUFFIX: 545
-# TOTAL: 555
+# HOST-SUFFIX: 546
+# TOTAL: 556
 HOST,d1k2us671qcoau.cloudfront.net,Global
 HOST,d1v5ir2lpwr8os.cloudfront.net,Global
 HOST,d22qjgkvxw22r6.cloudfront.net,Global
@@ -345,6 +345,7 @@ HOST-SUFFIX,nbcnews.com,Global
 HOST-SUFFIX,nbcsports.com,Global
 HOST-SUFFIX,nbcuniversal.com,Global
 HOST-SUFFIX,nick.com,Global
+HOST-SUFFIX,nodeseek.com,Global
 HOST-SUFFIX,notion-static.com,Global
 HOST-SUFFIX,notion.com,Global
 HOST-SUFFIX,notion.new,Global
