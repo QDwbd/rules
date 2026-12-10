@@ -2,13 +2,11 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-10
-# DOMAIN: 4
+# DOMAIN: 2
 # DOMAIN-SUFFIX: 59
-# TOTAL: 63
+# TOTAL: 61
 DOMAIN,lf16-effectcdn.byteeffecttos-g.com
 DOMAIN,lf16-pkgcdn.pitaya-clientai.com
-DOMAIN,p1-tt-ipv6.byteimg.com
-DOMAIN,p1-tt.byteimg.com
 DOMAIN-SUFFIX,bytedapm.com
 DOMAIN-SUFFIX,bytegecko-i18n.com
 DOMAIN-SUFFIX,byteimg.com

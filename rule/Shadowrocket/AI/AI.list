@@ -2,16 +2,13 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-06
-# DOMAIN: 35
-# DOMAIN-SUFFIX: 137
+# DOMAIN: 28
+# DOMAIN-SUFFIX: 138
 # DOMAIN-KEYWORD: 8
 # IP-CIDR: 2
-# TOTAL: 182
-DOMAIN,ai.developer.meta.com
+# TOTAL: 176
 DOMAIN,ai.facebook.com
 DOMAIN,ai.google.dev
-DOMAIN,ai.meta.com
-DOMAIN,aidemos.meta.com
 DOMAIN,aistudio.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,api.githubcopilot.com
@@ -20,7 +17,6 @@ DOMAIN,apple-relay.apple.com
 DOMAIN,apple-relay.cloudflare.com
 DOMAIN,apple-relay.fastly-edge.com
 DOMAIN,assets.msn.com
-DOMAIN,auth.meta.com
 DOMAIN,browser-intake-datadoghq.com
 DOMAIN,cdn.usefathom.com
 DOMAIN,copilot.microsoft.com
@@ -31,10 +27,7 @@ DOMAIN,gateway.bingviz.microsoft.net
 DOMAIN,gateway.bingviz.microsoftapp.net
 DOMAIN,gspe1-ssl.ls.apple.com
 DOMAIN,guzzoni.apple.com
-DOMAIN,imagine.meta.com
 DOMAIN,in.appcenter.ms
-DOMAIN,llama.developer.meta.com
-DOMAIN,llama.meta.com
 DOMAIN,location.microsoft.com
 DOMAIN,makersuite.google.com
 DOMAIN,notebooklm.google.com
