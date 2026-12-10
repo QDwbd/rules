@@ -2,20 +2,8 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 34
-# TOTAL: 34
-DOMAIN-SUFFIX,facebook.br
-DOMAIN-SUFFIX,facebook.com
-DOMAIN-SUFFIX,facebook.design
-DOMAIN-SUFFIX,facebook.mx
-DOMAIN-SUFFIX,facebook.net
-DOMAIN-SUFFIX,facebook.org
-DOMAIN-SUFFIX,facebook.tv
-DOMAIN-SUFFIX,facebookbrand.com
-DOMAIN-SUFFIX,facebookgames.com
-DOMAIN-SUFFIX,facebooklive.com
-DOMAIN-SUFFIX,facebookmail.com
-DOMAIN-SUFFIX,facebookpay.com
+# DOMAIN-SUFFIX: 22
+# TOTAL: 22
 DOMAIN-SUFFIX,fb.com
 DOMAIN-SUFFIX,fb.gg
 DOMAIN-SUFFIX,fb.me

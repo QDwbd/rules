@@ -4,18 +4,6 @@
 # UPDATED: 2026-12-03
 # NOTE: USER-AGENT rules are not supported by Clash and were dropped (1).
 payload:
-  - DOMAIN-SUFFIX,facebook.br
-  - DOMAIN-SUFFIX,facebook.com
-  - DOMAIN-SUFFIX,facebook.design
-  - DOMAIN-SUFFIX,facebook.mx
-  - DOMAIN-SUFFIX,facebook.net
-  - DOMAIN-SUFFIX,facebook.org
-  - DOMAIN-SUFFIX,facebook.tv
-  - DOMAIN-SUFFIX,facebookbrand.com
-  - DOMAIN-SUFFIX,facebookgames.com
-  - DOMAIN-SUFFIX,facebooklive.com
-  - DOMAIN-SUFFIX,facebookmail.com
-  - DOMAIN-SUFFIX,facebookpay.com
   - DOMAIN-SUFFIX,fb.com
   - DOMAIN-SUFFIX,fb.gg
   - DOMAIN-SUFFIX,fb.me

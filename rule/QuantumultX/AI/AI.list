@@ -3,10 +3,10 @@
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-06
 # HOST: 28
-# HOST-SUFFIX: 138
-# HOST-KEYWORD: 8
+# HOST-SUFFIX: 130
+# HOST-KEYWORD: 7
 # IP-CIDR: 2
-# TOTAL: 176
+# TOTAL: 167
 HOST,ai.facebook.com,AI
 HOST,ai.google.dev,AI
 HOST,aistudio.google.com,AI
@@ -39,7 +39,6 @@ HOST-SUFFIX,ai.com,AI
 HOST-SUFFIX,ai21.com,AI
 HOST-SUFFIX,aider.chat,AI
 HOST-SUFFIX,algolia.net,AI
-HOST-SUFFIX,anthropic.com,AI
 HOST-SUFFIX,api.microsoftapp.net,AI
 HOST-SUFFIX,api.statsig.com,AI
 HOST-SUFFIX,apis.google.com,AI
@@ -58,8 +57,6 @@ HOST-SUFFIX,character.ai,AI
 HOST-SUFFIX,chatgpt.com,AI
 HOST-SUFFIX,chatpdf.com,AI
 HOST-SUFFIX,civitai.com,AI
-HOST-SUFFIX,claude.ai,AI
-HOST-SUFFIX,claude.com,AI
 HOST-SUFFIX,client-api.arkoselabs.com,AI
 HOST-SUFFIX,clipdrop.co,AI
 HOST-SUFFIX,codeium.com,AI
@@ -128,10 +125,6 @@ HOST-SUFFIX,oaistatic.com,AI
 HOST-SUFFIX,oaiusercontent.com,AI
 HOST-SUFFIX,observeit.net,AI
 HOST-SUFFIX,ollama.com,AI
-HOST-SUFFIX,openai.azure.com,AI
-HOST-SUFFIX,openai.com,AI
-HOST-SUFFIX,openaiapi-site.azureedge.net,AI
-HOST-SUFFIX,openaicom.imgix.net,AI
 HOST-SUFFIX,openrouter.ai,AI
 HOST-SUFFIX,otter.ai,AI
 HOST-SUFFIX,perplexity.ai,AI
@@ -142,7 +135,6 @@ HOST-SUFFIX,playground.com,AI
 HOST-SUFFIX,playgroundai.com,AI
 HOST-SUFFIX,poe.com,AI
 HOST-SUFFIX,pplx.ai,AI
-HOST-SUFFIX,proactivebackend-pa.googleapis.com,AI
 HOST-SUFFIX,recraft.ai,AI
 HOST-SUFFIX,replicate.com,AI
 HOST-SUFFIX,replit.com,AI
@@ -180,6 +172,5 @@ HOST-KEYWORD,developerprofiles,AI
 HOST-KEYWORD,generativelanguage,AI
 HOST-KEYWORD,googleapis,AI
 HOST-KEYWORD,openai,AI
-HOST-KEYWORD,openaicom-api,AI
 IP-CIDR,24.199.123.28/32,AI,no-resolve
 IP-CIDR,64.23.132.171/32,AI,no-resolve

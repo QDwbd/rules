@@ -2,50 +2,16 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# HOST-SUFFIX: 44
+# HOST-SUFFIX: 10
 # HOST-KEYWORD: 1
 # USER-AGENT: 1
-# TOTAL: 46
+# TOTAL: 12
 HOST-SUFFIX,braintreegateway.com,PayPal
 HOST-SUFFIX,braintreepayments.com,PayPal
 HOST-SUFFIX,getbraintree.com,PayPal
 HOST-SUFFIX,hyperwallet.com,PayPal
 HOST-SUFFIX,joinhoney.com,PayPal
 HOST-SUFFIX,paidy.com,PayPal
-HOST-SUFFIX,paypal-apac.com,PayPal
-HOST-SUFFIX,paypal-apps.com,PayPal
-HOST-SUFFIX,paypal-business.com,PayPal
-HOST-SUFFIX,paypal-community.com,PayPal
-HOST-SUFFIX,paypal-engineering.com,PayPal
-HOST-SUFFIX,paypal-europe.com,PayPal
-HOST-SUFFIX,paypal-here.com,PayPal
-HOST-SUFFIX,paypal-japan.com,PayPal
-HOST-SUFFIX,paypal-labs.com,PayPal
-HOST-SUFFIX,paypal-latam.com,PayPal
-HOST-SUFFIX,paypal-marketing.com,PayPal
-HOST-SUFFIX,paypal-media.com,PayPal
-HOST-SUFFIX,paypal-mktg.com,PayPal
-HOST-SUFFIX,paypal-status.com,PayPal
-HOST-SUFFIX,paypal.ca,PayPal
-HOST-SUFFIX,paypal.com,PayPal
-HOST-SUFFIX,paypal.com.cn,PayPal
-HOST-SUFFIX,paypal.com.hk,PayPal
-HOST-SUFFIX,paypal.com.sg,PayPal
-HOST-SUFFIX,paypal.hk,PayPal
-HOST-SUFFIX,paypal.info,PayPal
-HOST-SUFFIX,paypal.jp,PayPal
-HOST-SUFFIX,paypal.me,PayPal
-HOST-SUFFIX,paypal.net.cn,PayPal
-HOST-SUFFIX,paypal.org.cn,PayPal
-HOST-SUFFIX,paypal.so,PayPal
-HOST-SUFFIX,paypal.us,PayPal
-HOST-SUFFIX,paypalcommunity.com,PayPal
-HOST-SUFFIX,paypalcorp.com,PayPal
-HOST-SUFFIX,paypalcredit.com,PayPal
-HOST-SUFFIX,paypalgivingfund.org,PayPal
-HOST-SUFFIX,paypalinc.com,PayPal
-HOST-SUFFIX,paypalobjects.com,PayPal
-HOST-SUFFIX,paypalshopping.com,PayPal
 HOST-SUFFIX,pypl.com,PayPal
 HOST-SUFFIX,venmo.com,PayPal
 HOST-SUFFIX,xoom.com,PayPal

@@ -2,56 +2,19 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-10
-# DOMAIN-SUFFIX: 82
-# TOTAL: 82
+# DOMAIN-SUFFIX: 42
+# TOTAL: 42
 DOMAIN-SUFFIX,6pm.com
 DOMAIN-SUFFIX,a.co
 DOMAIN-SUFFIX,a2z.com
 DOMAIN-SUFFIX,abebooks.com
-DOMAIN-SUFFIX,aboutamazon.com
 DOMAIN-SUFFIX,aiv-cdn.net
 DOMAIN-SUFFIX,aiv-delivery.net
 DOMAIN-SUFFIX,alexa.com
-DOMAIN-SUFFIX,amazon-adsystem.com
-DOMAIN-SUFFIX,amazon.ae
-DOMAIN-SUFFIX,amazon.ca
-DOMAIN-SUFFIX,amazon.cn
-DOMAIN-SUFFIX,amazon.co.jp
-DOMAIN-SUFFIX,amazon.co.uk
-DOMAIN-SUFFIX,amazon.co.za
-DOMAIN-SUFFIX,amazon.com
-DOMAIN-SUFFIX,amazon.com.au
-DOMAIN-SUFFIX,amazon.com.be
-DOMAIN-SUFFIX,amazon.com.br
-DOMAIN-SUFFIX,amazon.com.mx
-DOMAIN-SUFFIX,amazon.com.tr
-DOMAIN-SUFFIX,amazon.de
-DOMAIN-SUFFIX,amazon.eg
-DOMAIN-SUFFIX,amazon.es
-DOMAIN-SUFFIX,amazon.fr
-DOMAIN-SUFFIX,amazon.ie
-DOMAIN-SUFFIX,amazon.in
-DOMAIN-SUFFIX,amazon.it
-DOMAIN-SUFFIX,amazon.jobs
-DOMAIN-SUFFIX,amazon.jp
-DOMAIN-SUFFIX,amazon.nl
-DOMAIN-SUFFIX,amazon.pl
-DOMAIN-SUFFIX,amazon.sa
-DOMAIN-SUFFIX,amazon.se
-DOMAIN-SUFFIX,amazon.sg
-DOMAIN-SUFFIX,amazonaws.com
-DOMAIN-SUFFIX,amazonbusiness.com
-DOMAIN-SUFFIX,amazonfresh.com
-DOMAIN-SUFFIX,amazonimages.com
-DOMAIN-SUFFIX,amazonmusic.com
-DOMAIN-SUFFIX,amazonpay.com
-DOMAIN-SUFFIX,amazonpay.in
-DOMAIN-SUFFIX,amazonvideo.com
 DOMAIN-SUFFIX,amzn.asia
 DOMAIN-SUFFIX,amzn.com
 DOMAIN-SUFFIX,amzn.to
 DOMAIN-SUFFIX,amznl.com
-DOMAIN-SUFFIX,associates-amazon.com
 DOMAIN-SUFFIX,audible.ca
 DOMAIN-SUFFIX,audible.co.jp
 DOMAIN-SUFFIX,audible.co.uk
@@ -61,7 +24,6 @@ DOMAIN-SUFFIX,audible.de
 DOMAIN-SUFFIX,audible.fr
 DOMAIN-SUFFIX,avodmp4s3ww-a.akamaihd.net
 DOMAIN-SUFFIX,boxofficemojo.com
-DOMAIN-SUFFIX,images-amazon.com
 DOMAIN-SUFFIX,imdb.to
 DOMAIN-SUFFIX,kindle.cn
 DOMAIN-SUFFIX,kindle.co.jp
@@ -73,14 +35,12 @@ DOMAIN-SUFFIX,kindle.fr
 DOMAIN-SUFFIX,kindle.in
 DOMAIN-SUFFIX,kindle.it
 DOMAIN-SUFFIX,kindle.jp
-DOMAIN-SUFFIX,media-amazon.com
 DOMAIN-SUFFIX,media-imdb.com
 DOMAIN-SUFFIX,pillpack.com
 DOMAIN-SUFFIX,prime-video.com
 DOMAIN-SUFFIX,primevideo.com
 DOMAIN-SUFFIX,pv-cdn.net
 DOMAIN-SUFFIX,shopbop.com
-DOMAIN-SUFFIX,ssl-images-amazon.com
 DOMAIN-SUFFIX,wfm.com
 DOMAIN-SUFFIX,wholefoods.com
 DOMAIN-SUFFIX,wholefoodsmarket.com

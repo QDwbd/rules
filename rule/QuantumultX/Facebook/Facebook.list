@@ -2,23 +2,11 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# HOST-SUFFIX: 34
+# HOST-SUFFIX: 22
 # HOST-KEYWORD: 1
 # IP-CIDR: 13
 # USER-AGENT: 1
-# TOTAL: 49
-HOST-SUFFIX,facebook.br,Facebook
-HOST-SUFFIX,facebook.com,Facebook
-HOST-SUFFIX,facebook.design,Facebook
-HOST-SUFFIX,facebook.mx,Facebook
-HOST-SUFFIX,facebook.net,Facebook
-HOST-SUFFIX,facebook.org,Facebook
-HOST-SUFFIX,facebook.tv,Facebook
-HOST-SUFFIX,facebookbrand.com,Facebook
-HOST-SUFFIX,facebookgames.com,Facebook
-HOST-SUFFIX,facebooklive.com,Facebook
-HOST-SUFFIX,facebookmail.com,Facebook
-HOST-SUFFIX,facebookpay.com,Facebook
+# TOTAL: 37
 HOST-SUFFIX,fb.com,Facebook
 HOST-SUFFIX,fb.gg,Facebook
 HOST-SUFFIX,fb.me,Facebook

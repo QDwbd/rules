@@ -3,8 +3,8 @@
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
 # DOMAIN-SUFFIX: 19
-# IP-CIDR: 15
-# TOTAL: 34
+# IP-CIDR: 14
+# TOTAL: 33
 DOMAIN-SUFFIX,fast.com
 DOMAIN-SUFFIX,netflix.com
 DOMAIN-SUFFIX,netflix.net
@@ -37,5 +37,4 @@ IP-CIDR,37.77.184.0/21,no-resolve
 IP-CIDR,45.57.0.0/17,no-resolve
 IP-CIDR,64.120.128.0/17,no-resolve
 IP-CIDR,66.197.128.0/17,no-resolve
-IP-CIDR,66.197.192.0/18,no-resolve
 IP-CIDR,69.53.224.0/19,no-resolve

@@ -2,11 +2,10 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# HOST-SUFFIX: 25
+# HOST-SUFFIX: 16
 # HOST-KEYWORD: 1
 # IP-CIDR: 6
-# TOTAL: 32
-HOST-SUFFIX,ads-twitter.com,Twitter
+# TOTAL: 23
 HOST-SUFFIX,cms-twdigitalassets.com,Twitter
 HOST-SUFFIX,grok.com,Twitter
 HOST-SUFFIX,periscope.tv,Twitter
@@ -17,14 +16,6 @@ HOST-SUFFIX,tweetdeck.com,Twitter
 HOST-SUFFIX,twimg.co,Twitter
 HOST-SUFFIX,twimg.com,Twitter
 HOST-SUFFIX,twimg.org,Twitter
-HOST-SUFFIX,twitter.biz,Twitter
-HOST-SUFFIX,twitter.com,Twitter
-HOST-SUFFIX,twitter.jp,Twitter
-HOST-SUFFIX,twittercommunity.com,Twitter
-HOST-SUFFIX,twitterflightschool.com,Twitter
-HOST-SUFFIX,twitterinc.com,Twitter
-HOST-SUFFIX,twitteroauth.com,Twitter
-HOST-SUFFIX,twitterstat.us,Twitter
 HOST-SUFFIX,twtrdns.net,Twitter
 HOST-SUFFIX,twttr.com,Twitter
 HOST-SUFFIX,twttr.net,Twitter

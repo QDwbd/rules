@@ -3,10 +3,10 @@
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-10
 # HOST: 2
-# HOST-SUFFIX: 59
+# HOST-SUFFIX: 28
 # HOST-KEYWORD: 2
 # USER-AGENT: 1
-# TOTAL: 64
+# TOTAL: 33
 HOST,lf16-effectcdn.byteeffecttos-g.com,TikTok
 HOST,lf16-pkgcdn.pitaya-clientai.com,TikTok
 HOST-SUFFIX,bytedapm.com,TikTok
@@ -19,42 +19,11 @@ HOST-SUFFIX,ibyteimg.com,TikTok
 HOST-SUFFIX,ipstatp.com,TikTok
 HOST-SUFFIX,isnssdk.com,TikTok
 HOST-SUFFIX,muscdn.com,TikTok
-HOST-SUFFIX,musical.ly,TikTok
 HOST-SUFFIX,pstatp.com,TikTok
 HOST-SUFFIX,sgpstatp.com,TikTok
 HOST-SUFFIX,sgsnssdk.com,TikTok
 HOST-SUFFIX,snssdk.com,TikTok
 HOST-SUFFIX,tik-tokapi.com,TikTok
-HOST-SUFFIX,tiktok-usts.com,TikTok
-HOST-SUFFIX,tiktok-usts.net,TikTok
-HOST-SUFFIX,tiktok.com,TikTok
-HOST-SUFFIX,tiktok.in,TikTok
-HOST-SUFFIX,tiktok.net,TikTok
-HOST-SUFFIX,tiktok.ru,TikTok
-HOST-SUFFIX,tiktok.vn,TikTok
-HOST-SUFFIX,tiktokapis.com,TikTok
-HOST-SUFFIX,tiktokcdn-eu.com,TikTok
-HOST-SUFFIX,tiktokcdn-eu.net,TikTok
-HOST-SUFFIX,tiktokcdn-in.com,TikTok
-HOST-SUFFIX,tiktokcdn-us.com,TikTok
-HOST-SUFFIX,tiktokcdn.com,TikTok
-HOST-SUFFIX,tiktokcreativeone.com,TikTok
-HOST-SUFFIX,tiktokd.net,TikTok
-HOST-SUFFIX,tiktokd.org,TikTok
-HOST-SUFFIX,tiktokglobalshop.com,TikTok
-HOST-SUFFIX,tiktokglobalshopv.com,TikTok
-HOST-SUFFIX,tiktokmusic.app,TikTok
-HOST-SUFFIX,tiktokmusic.me,TikTok
-HOST-SUFFIX,tiktokshop.com,TikTok
-HOST-SUFFIX,tiktokshops.us,TikTok
-HOST-SUFFIX,tiktokstaticb.com,TikTok
-HOST-SUFFIX,tiktokv-us.com,TikTok
-HOST-SUFFIX,tiktokv.com,TikTok
-HOST-SUFFIX,tiktokv.eu,TikTok
-HOST-SUFFIX,tiktokv.us,TikTok
-HOST-SUFFIX,tiktokvapp.eu,TikTok
-HOST-SUFFIX,tiktokw.eu,TikTok
-HOST-SUFFIX,tiktokw.us,TikTok
 HOST-SUFFIX,tlivecdn.com,TikTok
 HOST-SUFFIX,tlivepush.com,TikTok
 HOST-SUFFIX,ttadsmanager.com,TikTok

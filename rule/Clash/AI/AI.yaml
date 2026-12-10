@@ -35,7 +35,6 @@ payload:
   - DOMAIN-SUFFIX,ai21.com
   - DOMAIN-SUFFIX,aider.chat
   - DOMAIN-SUFFIX,algolia.net
-  - DOMAIN-SUFFIX,anthropic.com
   - DOMAIN-SUFFIX,api.microsoftapp.net
   - DOMAIN-SUFFIX,api.statsig.com
   - DOMAIN-SUFFIX,apis.google.com
@@ -54,8 +53,6 @@ payload:
   - DOMAIN-SUFFIX,chatgpt.com
   - DOMAIN-SUFFIX,chatpdf.com
   - DOMAIN-SUFFIX,civitai.com
-  - DOMAIN-SUFFIX,claude.ai
-  - DOMAIN-SUFFIX,claude.com
   - DOMAIN-SUFFIX,client-api.arkoselabs.com
   - DOMAIN-SUFFIX,clipdrop.co
   - DOMAIN-SUFFIX,codeium.com
@@ -124,10 +121,6 @@ payload:
   - DOMAIN-SUFFIX,oaiusercontent.com
   - DOMAIN-SUFFIX,observeit.net
   - DOMAIN-SUFFIX,ollama.com
-  - DOMAIN-SUFFIX,openai.azure.com
-  - DOMAIN-SUFFIX,openai.com
-  - DOMAIN-SUFFIX,openaiapi-site.azureedge.net
-  - DOMAIN-SUFFIX,openaicom.imgix.net
   - DOMAIN-SUFFIX,openrouter.ai
   - DOMAIN-SUFFIX,otter.ai
   - DOMAIN-SUFFIX,perplexity.ai
@@ -138,7 +131,6 @@ payload:
   - DOMAIN-SUFFIX,playgroundai.com
   - DOMAIN-SUFFIX,poe.com
   - DOMAIN-SUFFIX,pplx.ai
-  - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
   - DOMAIN-SUFFIX,recraft.ai
   - DOMAIN-SUFFIX,replicate.com
   - DOMAIN-SUFFIX,replit.com
@@ -176,6 +168,5 @@ payload:
   - DOMAIN-KEYWORD,generativelanguage
   - DOMAIN-KEYWORD,googleapis
   - DOMAIN-KEYWORD,openai
-  - DOMAIN-KEYWORD,openaicom-api
   - IP-CIDR,24.199.123.28/32,no-resolve
   - IP-CIDR,64.23.132.171/32,no-resolve
