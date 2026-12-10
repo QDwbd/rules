@@ -3,10 +3,10 @@
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-06
 # DOMAIN: 35
-# DOMAIN-SUFFIX: 133
+# DOMAIN-SUFFIX: 134
 # DOMAIN-KEYWORD: 8
 # IP-CIDR: 2
-# TOTAL: 178
+# TOTAL: 179
 DOMAIN,ai.google.dev
 DOMAIN,aiplatform.googleapis.com
 DOMAIN,aistudio.google.com
