@@ -3,8 +3,8 @@
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-10
 # HOST: 10
-# HOST-SUFFIX: 531
-# TOTAL: 541
+# HOST-SUFFIX: 545
+# TOTAL: 555
 HOST,d1k2us671qcoau.cloudfront.net,Global
 HOST,d1v5ir2lpwr8os.cloudfront.net,Global
 HOST,d22qjgkvxw22r6.cloudfront.net,Global
@@ -81,6 +81,7 @@ HOST-SUFFIX,apnic.net,Global
 HOST-SUFFIX,apple.tv,Global
 HOST-SUFFIX,archive.org,Global
 HOST-SUFFIX,arin.net,Global
+HOST-SUFFIX,arkoselabs.com,Global
 HOST-SUFFIX,arxiv.org,Global
 HOST-SUFFIX,askubuntu.com,Global
 HOST-SUFFIX,bandcamp.com,Global
@@ -109,6 +110,7 @@ HOST-SUFFIX,bunny.net,Global
 HOST-SUFFIX,businesscatalyst.com,Global
 HOST-SUFFIX,capcut.com,Global
 HOST-SUFFIX,capcut.net,Global
+HOST-SUFFIX,captcha-delivery.com,Global
 HOST-SUFFIX,cbs.com,Global
 HOST-SUFFIX,cbsaavideo.com,Global
 HOST-SUFFIX,cbsi.com,Global
@@ -146,6 +148,7 @@ HOST-SUFFIX,creativecloud.com,Global
 HOST-SUFFIX,creativesdk.com,Global
 HOST-SUFFIX,crunchyroll.com,Global
 HOST-SUFFIX,dailymotion.com,Global
+HOST-SUFFIX,datadome.co,Global
 HOST-SUFFIX,daum.net,Global
 HOST-SUFFIX,daumcdn.net,Global
 HOST-SUFFIX,db.tt,Global
@@ -237,7 +240,9 @@ HOST-SUFFIX,flickr.com,Global
 HOST-SUFFIX,foodnetwork.com,Global
 HOST-SUFFIX,fotolia.com,Global
 HOST-SUFFIX,freecodecamp.org,Global
+HOST-SUFFIX,friendlycaptcha.com,Global
 HOST-SUFFIX,ftcdn.net,Global
+HOST-SUFFIX,funcaptcha.com,Global
 HOST-SUFFIX,genius.com,Global
 HOST-SUFFIX,getdropbox.com,Global
 HOST-SUFFIX,git-scm.com,Global
@@ -250,6 +255,7 @@ HOST-SUFFIX,goodreads.com,Global
 HOST-SUFFIX,gravatar.com,Global
 HOST-SUFFIX,gutenberg.org,Global
 HOST-SUFFIX,happyon.jp,Global
+HOST-SUFFIX,hcaptcha.com,Global
 HOST-SUFFIX,hgtv.com,Global
 HOST-SUFFIX,hjholdings.jp,Global
 HOST-SUFFIX,hotelscombined.com,Global
@@ -267,6 +273,8 @@ HOST-SUFFIX,ig.me,Global
 HOST-SUFFIX,igcdn.com,Global
 HOST-SUFFIX,igtv.com,Global
 HOST-SUFFIX,imdb.com,Global
+HOST-SUFFIX,imperva.com,Global
+HOST-SUFFIX,incapsula.com,Global
 HOST-SUFFIX,instagr.am,Global
 HOST-SUFFIX,instagram-brand.com,Global
 HOST-SUFFIX,instagram-engineering.com,Global
@@ -284,6 +292,7 @@ HOST-SUFFIX,kakao.com,Global
 HOST-SUFFIX,kakaocdn.net,Global
 HOST-SUFFIX,kakaocorp.com,Global
 HOST-SUFFIX,kakaotalk.com,Global
+HOST-SUFFIX,kasada.io,Global
 HOST-SUFFIX,kayak.com,Global
 HOST-SUFFIX,kernel.org,Global
 HOST-SUFFIX,khanacademy.org,Global
@@ -325,6 +334,7 @@ HOST-SUFFIX,microsoftpersonalcontent.com,Global
 HOST-SUFFIX,momondo.com,Global
 HOST-SUFFIX,motortrend.com,Global
 HOST-SUFFIX,mozilla.org,Global
+HOST-SUFFIX,mtcaptcha.com,Global
 HOST-SUFFIX,mtv.com,Global
 HOST-SUFFIX,muscache.com,Global
 HOST-SUFFIX,nature.com,Global
@@ -357,6 +367,7 @@ HOST-SUFFIX,paramountnetwork.com,Global
 HOST-SUFFIX,paramountplus.com,Global
 HOST-SUFFIX,peacock.com,Global
 HOST-SUFFIX,peacocktv.com,Global
+HOST-SUFFIX,perimeterx.net,Global
 HOST-SUFFIX,photoshop.com,Global
 HOST-SUFFIX,pin.it,Global
 HOST-SUFFIX,pinimg.com,Global
@@ -387,6 +398,9 @@ HOST-SUFFIX,protonmail.com,Global
 HOST-SUFFIX,protonstatus.com,Global
 HOST-SUFFIX,protonvpn.com,Global
 HOST-SUFFIX,pstatic.net,Global
+HOST-SUFFIX,px-cdn.net,Global
+HOST-SUFFIX,px-cloud.net,Global
+HOST-SUFFIX,pxcdn.net,Global
 HOST-SUFFIX,pypi.org,Global
 HOST-SUFFIX,pythonhosted.org,Global
 HOST-SUFFIX,quad9.net,Global

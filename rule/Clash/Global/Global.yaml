@@ -79,6 +79,7 @@ payload:
   - DOMAIN-SUFFIX,apple.tv
   - DOMAIN-SUFFIX,archive.org
   - DOMAIN-SUFFIX,arin.net
+  - DOMAIN-SUFFIX,arkoselabs.com
   - DOMAIN-SUFFIX,arxiv.org
   - DOMAIN-SUFFIX,askubuntu.com
   - DOMAIN-SUFFIX,bandcamp.com
@@ -107,6 +108,7 @@ payload:
   - DOMAIN-SUFFIX,businesscatalyst.com
   - DOMAIN-SUFFIX,capcut.com
   - DOMAIN-SUFFIX,capcut.net
+  - DOMAIN-SUFFIX,captcha-delivery.com
   - DOMAIN-SUFFIX,cbs.com
   - DOMAIN-SUFFIX,cbsaavideo.com
   - DOMAIN-SUFFIX,cbsi.com
@@ -144,6 +146,7 @@ payload:
   - DOMAIN-SUFFIX,creativesdk.com
   - DOMAIN-SUFFIX,crunchyroll.com
   - DOMAIN-SUFFIX,dailymotion.com
+  - DOMAIN-SUFFIX,datadome.co
   - DOMAIN-SUFFIX,daum.net
   - DOMAIN-SUFFIX,daumcdn.net
   - DOMAIN-SUFFIX,db.tt
@@ -235,7 +238,9 @@ payload:
   - DOMAIN-SUFFIX,foodnetwork.com
   - DOMAIN-SUFFIX,fotolia.com
   - DOMAIN-SUFFIX,freecodecamp.org
+  - DOMAIN-SUFFIX,friendlycaptcha.com
   - DOMAIN-SUFFIX,ftcdn.net
+  - DOMAIN-SUFFIX,funcaptcha.com
   - DOMAIN-SUFFIX,genius.com
   - DOMAIN-SUFFIX,getdropbox.com
   - DOMAIN-SUFFIX,git-scm.com
@@ -248,6 +253,7 @@ payload:
   - DOMAIN-SUFFIX,gravatar.com
   - DOMAIN-SUFFIX,gutenberg.org
   - DOMAIN-SUFFIX,happyon.jp
+  - DOMAIN-SUFFIX,hcaptcha.com
   - DOMAIN-SUFFIX,hgtv.com
   - DOMAIN-SUFFIX,hjholdings.jp
   - DOMAIN-SUFFIX,hotelscombined.com
@@ -265,6 +271,8 @@ payload:
   - DOMAIN-SUFFIX,igcdn.com
   - DOMAIN-SUFFIX,igtv.com
   - DOMAIN-SUFFIX,imdb.com
+  - DOMAIN-SUFFIX,imperva.com
+  - DOMAIN-SUFFIX,incapsula.com
   - DOMAIN-SUFFIX,instagr.am
   - DOMAIN-SUFFIX,instagram-brand.com
   - DOMAIN-SUFFIX,instagram-engineering.com
@@ -282,6 +290,7 @@ payload:
   - DOMAIN-SUFFIX,kakaocdn.net
   - DOMAIN-SUFFIX,kakaocorp.com
   - DOMAIN-SUFFIX,kakaotalk.com
+  - DOMAIN-SUFFIX,kasada.io
   - DOMAIN-SUFFIX,kayak.com
   - DOMAIN-SUFFIX,kernel.org
   - DOMAIN-SUFFIX,khanacademy.org
@@ -323,6 +332,7 @@ payload:
   - DOMAIN-SUFFIX,momondo.com
   - DOMAIN-SUFFIX,motortrend.com
   - DOMAIN-SUFFIX,mozilla.org
+  - DOMAIN-SUFFIX,mtcaptcha.com
   - DOMAIN-SUFFIX,mtv.com
   - DOMAIN-SUFFIX,muscache.com
   - DOMAIN-SUFFIX,nature.com
@@ -355,6 +365,7 @@ payload:
   - DOMAIN-SUFFIX,paramountplus.com
   - DOMAIN-SUFFIX,peacock.com
   - DOMAIN-SUFFIX,peacocktv.com
+  - DOMAIN-SUFFIX,perimeterx.net
   - DOMAIN-SUFFIX,photoshop.com
   - DOMAIN-SUFFIX,pin.it
   - DOMAIN-SUFFIX,pinimg.com
@@ -385,6 +396,9 @@ payload:
   - DOMAIN-SUFFIX,protonstatus.com
   - DOMAIN-SUFFIX,protonvpn.com
   - DOMAIN-SUFFIX,pstatic.net
+  - DOMAIN-SUFFIX,px-cdn.net
+  - DOMAIN-SUFFIX,px-cloud.net
+  - DOMAIN-SUFFIX,pxcdn.net
   - DOMAIN-SUFFIX,pypi.org
   - DOMAIN-SUFFIX,pythonhosted.org
   - DOMAIN-SUFFIX,quad9.net
