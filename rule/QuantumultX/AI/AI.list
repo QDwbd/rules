@@ -2,12 +2,16 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-06
-# HOST: 35
-# HOST-SUFFIX: 133
+# HOST: 42
+# HOST-SUFFIX: 137
 # HOST-KEYWORD: 8
 # IP-CIDR: 2
-# TOTAL: 178
+# TOTAL: 189
+HOST,ai.developer.meta.com,AI
+HOST,ai.facebook.com,AI
 HOST,ai.google.dev,AI
+HOST,ai.meta.com,AI
+HOST,aidemos.meta.com,AI
 HOST,aiplatform.googleapis.com,AI
 HOST,aistudio.google.com,AI
 HOST,alkalimakersuite-pa.clients6.google.com,AI
@@ -30,7 +34,10 @@ HOST,gateway.bingviz.microsoftapp.net,AI
 HOST,generativelanguage.googleapis.com,AI
 HOST,gspe1-ssl.ls.apple.com,AI
 HOST,guzzoni.apple.com,AI
+HOST,imagine.meta.com,AI
 HOST,in.appcenter.ms,AI
+HOST,llama.developer.meta.com,AI
+HOST,llama.meta.com,AI
 HOST,location.microsoft.com,AI
 HOST,makersuite.google.com,AI
 HOST,notebooklm.google.com,AI
@@ -51,6 +58,7 @@ HOST-SUFFIX,api.microsoftapp.net,AI
 HOST-SUFFIX,api.statsig.com,AI
 HOST-SUFFIX,apis.google.com,AI
 HOST-SUFFIX,arena.ai,AI
+HOST-SUFFIX,atmeta.com,AI
 HOST-SUFFIX,bard.google.com,AI
 HOST-SUFFIX,bfl.ai,AI
 HOST-SUFFIX,bing-shopping.microsoft-falcon.io,AI
@@ -114,12 +122,14 @@ HOST-SUFFIX,launchdarkly.com,AI
 HOST-SUFFIX,leonardo.ai,AI
 HOST-SUFFIX,livekit.cloud,AI
 HOST-SUFFIX,llama.com,AI
+HOST-SUFFIX,llamameta.net,AI
 HOST-SUFFIX,lmarena.ai,AI
 HOST-SUFFIX,lmstudio.ai,AI
 HOST-SUFFIX,lovable.dev,AI
 HOST-SUFFIX,luma.ai,AI
 HOST-SUFFIX,manus.im,AI
 HOST-SUFFIX,meta.ai,AI
+HOST-SUFFIX,metaaiusercontent.com,AI
 HOST-SUFFIX,metaaivm.com,AI
 HOST-SUFFIX,midjourney.com,AI
 HOST-SUFFIX,mistral.ai,AI

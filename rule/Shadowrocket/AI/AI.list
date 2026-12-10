@@ -2,12 +2,16 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-06
-# DOMAIN: 35
-# DOMAIN-SUFFIX: 134
+# DOMAIN: 42
+# DOMAIN-SUFFIX: 137
 # DOMAIN-KEYWORD: 8
 # IP-CIDR: 2
-# TOTAL: 179
+# TOTAL: 189
+DOMAIN,ai.developer.meta.com
+DOMAIN,ai.facebook.com
 DOMAIN,ai.google.dev
+DOMAIN,ai.meta.com
+DOMAIN,aidemos.meta.com
 DOMAIN,aiplatform.googleapis.com
 DOMAIN,aistudio.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
@@ -30,7 +34,10 @@ DOMAIN,gateway.bingviz.microsoftapp.net
 DOMAIN,generativelanguage.googleapis.com
 DOMAIN,gspe1-ssl.ls.apple.com
 DOMAIN,guzzoni.apple.com
+DOMAIN,imagine.meta.com
 DOMAIN,in.appcenter.ms
+DOMAIN,llama.developer.meta.com
+DOMAIN,llama.meta.com
 DOMAIN,location.microsoft.com
 DOMAIN,makersuite.google.com
 DOMAIN,notebooklm.google.com
@@ -51,6 +58,7 @@ DOMAIN-SUFFIX,api.microsoftapp.net
 DOMAIN-SUFFIX,api.statsig.com
 DOMAIN-SUFFIX,apis.google.com
 DOMAIN-SUFFIX,arena.ai
+DOMAIN-SUFFIX,atmeta.com
 DOMAIN-SUFFIX,bard.google.com
 DOMAIN-SUFFIX,bfl.ai
 DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io
@@ -114,12 +122,14 @@ DOMAIN-SUFFIX,launchdarkly.com
 DOMAIN-SUFFIX,leonardo.ai
 DOMAIN-SUFFIX,livekit.cloud
 DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,llamameta.net
 DOMAIN-SUFFIX,lmarena.ai
 DOMAIN-SUFFIX,lmstudio.ai
 DOMAIN-SUFFIX,lovable.dev
 DOMAIN-SUFFIX,luma.ai
 DOMAIN-SUFFIX,manus.im
 DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaiusercontent.com
 DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,midjourney.com
 DOMAIN-SUFFIX,mistral.ai
