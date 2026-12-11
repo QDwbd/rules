@@ -1,10 +1,10 @@
 # NAME: Telegram
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 21
+# UPDATED: 2026-12-11
+# DOMAIN-SUFFIX: 20
 # IP-CIDR: 7
-# TOTAL: 28
+# TOTAL: 27
 DOMAIN-SUFFIX,cdn-telegram.org
 DOMAIN-SUFFIX,comments.app
 DOMAIN-SUFFIX,contest.com
@@ -17,7 +17,6 @@ DOMAIN-SUFFIX,t.me
 DOMAIN-SUFFIX,tdesktop.com
 DOMAIN-SUFFIX,telega.one
 DOMAIN-SUFFIX,telegra.ph
-DOMAIN-SUFFIX,telegram-cdn.org
 DOMAIN-SUFFIX,telegram.dog
 DOMAIN-SUFFIX,telegram.me
 DOMAIN-SUFFIX,telegram.org

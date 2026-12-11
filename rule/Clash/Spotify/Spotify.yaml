@@ -1,7 +1,7 @@
 # NAME: Spotify
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-03
+# UPDATED: 2026-12-11
 # NOTE: USER-AGENT rules are not supported by Clash and were dropped (1).
 payload:
   - DOMAIN-SUFFIX,audio-ak-spotify-com.akamaized.net
@@ -10,7 +10,6 @@ payload:
   - DOMAIN-SUFFIX,pscdn.co
   - DOMAIN-SUFFIX,scdn.co
   - DOMAIN-SUFFIX,spoti.fi
-  - DOMAIN-SUFFIX,spotify-com.akamaized.net
   - DOMAIN-SUFFIX,spotify-everywhere.com
   - DOMAIN-SUFFIX,spotify.app.link
   - DOMAIN-SUFFIX,spotify.com

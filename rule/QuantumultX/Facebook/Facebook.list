@@ -1,24 +1,22 @@
 # NAME: Facebook
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-03
-# HOST-SUFFIX: 22
+# UPDATED: 2026-12-11
+# HOST-SUFFIX: 20
 # HOST-KEYWORD: 1
 # IP-CIDR: 13
 # USER-AGENT: 1
-# TOTAL: 37
+# TOTAL: 35
 HOST-SUFFIX,fb.com,Facebook
 HOST-SUFFIX,fb.gg,Facebook
 HOST-SUFFIX,fb.me,Facebook
 HOST-SUFFIX,fb.watch,Facebook
 HOST-SUFFIX,fbaddins.com,Facebook
-HOST-SUFFIX,fbcdn-a.akamaihd.net,Facebook
 HOST-SUFFIX,fbcdn.com,Facebook
 HOST-SUFFIX,fbcdn.net,Facebook
 HOST-SUFFIX,fbmessenger.com,Facebook
 HOST-SUFFIX,fbsbx.com,Facebook
 HOST-SUFFIX,fbsbx.net,Facebook
-HOST-SUFFIX,fbstatic-a.akamaihd.net,Facebook
 HOST-SUFFIX,fburl.com,Facebook
 HOST-SUFFIX,fbworkmail.com,Facebook
 HOST-SUFFIX,m.me,Facebook

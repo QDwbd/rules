@@ -1,14 +1,13 @@
 # NAME: Netflix
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-03
-# HOST-SUFFIX: 19
+# UPDATED: 2026-12-11
+# HOST-SUFFIX: 18
 # IP-CIDR: 14
-# TOTAL: 33
+# TOTAL: 32
 HOST-SUFFIX,fast.com,Netflix
 HOST-SUFFIX,netflix.com,Netflix
 HOST-SUFFIX,netflix.net,Netflix
-HOST-SUFFIX,netflixdnstest0.com,Netflix
 HOST-SUFFIX,netflixdnstest1.com,Netflix
 HOST-SUFFIX,netflixdnstest2.com,Netflix
 HOST-SUFFIX,netflixdnstest3.com,Netflix

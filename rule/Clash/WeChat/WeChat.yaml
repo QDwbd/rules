@@ -1,7 +1,7 @@
 # NAME: WeChat
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-03
+# UPDATED: 2026-12-11
 payload:
   - DOMAIN-SUFFIX,qlogo.cn
   - DOMAIN-SUFFIX,servicewechat.com
@@ -10,4 +10,3 @@ payload:
   - DOMAIN-SUFFIX,weixin110.qq.com
   - DOMAIN-SUFFIX,wx.qq.com
   - DOMAIN-SUFFIX,wx2.qq.com
-  - DOMAIN-SUFFIX,wxs.qq.com

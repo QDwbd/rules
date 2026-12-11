@@ -1,12 +1,12 @@
 # NAME: AI
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-06
-# DOMAIN: 28
+# UPDATED: 2026-12-11
+# DOMAIN: 27
 # DOMAIN-SUFFIX: 130
 # DOMAIN-KEYWORD: 7
 # IP-CIDR: 2
-# TOTAL: 167
+# TOTAL: 166
 DOMAIN,ai.facebook.com
 DOMAIN,ai.google.dev
 DOMAIN,aistudio.google.com
@@ -23,7 +23,6 @@ DOMAIN,copilot.microsoft.com
 DOMAIN,cp4.cloudflare.com
 DOMAIN,firefly.adobe.com
 DOMAIN,flow.google.com
-DOMAIN,gateway.bingviz.microsoft.net
 DOMAIN,gateway.bingviz.microsoftapp.net
 DOMAIN,gspe1-ssl.ls.apple.com
 DOMAIN,guzzoni.apple.com

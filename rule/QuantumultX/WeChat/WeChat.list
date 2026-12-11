@@ -1,9 +1,9 @@
 # NAME: WeChat
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-03
-# HOST-SUFFIX: 8
-# TOTAL: 8
+# UPDATED: 2026-12-11
+# HOST-SUFFIX: 7
+# TOTAL: 7
 HOST-SUFFIX,qlogo.cn,WeChat
 HOST-SUFFIX,servicewechat.com,WeChat
 HOST-SUFFIX,wechat.com,WeChat
@@ -11,4 +11,3 @@ HOST-SUFFIX,weixin.qq.com,WeChat
 HOST-SUFFIX,weixin110.qq.com,WeChat
 HOST-SUFFIX,wx.qq.com,WeChat
 HOST-SUFFIX,wx2.qq.com,WeChat
-HOST-SUFFIX,wxs.qq.com,WeChat

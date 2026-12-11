@@ -1,12 +1,12 @@
 # NAME: AI
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-06
-# HOST: 28
+# UPDATED: 2026-12-11
+# HOST: 27
 # HOST-SUFFIX: 130
 # HOST-KEYWORD: 7
 # IP-CIDR: 2
-# TOTAL: 167
+# TOTAL: 166
 HOST,ai.facebook.com,AI
 HOST,ai.google.dev,AI
 HOST,aistudio.google.com,AI
@@ -23,7 +23,6 @@ HOST,copilot.microsoft.com,AI
 HOST,cp4.cloudflare.com,AI
 HOST,firefly.adobe.com,AI
 HOST,flow.google.com,AI
-HOST,gateway.bingviz.microsoft.net,AI
 HOST,gateway.bingviz.microsoftapp.net,AI
 HOST,gspe1-ssl.ls.apple.com,AI
 HOST,guzzoni.apple.com,AI

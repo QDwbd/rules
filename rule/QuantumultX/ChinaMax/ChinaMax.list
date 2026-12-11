@@ -1,9 +1,9 @@
 # NAME: ChinaMax
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-10
-# HOST-SUFFIX: 423
-# TOTAL: 423
+# UPDATED: 2026-12-11
+# HOST-SUFFIX: 424
+# TOTAL: 424
 HOST-SUFFIX,01.ai,ChinaMax
 HOST-SUFFIX,01zhuanche.com,ChinaMax
 HOST-SUFFIX,100.me,ChinaMax
@@ -78,6 +78,7 @@ HOST-SUFFIX,c-ctrip.com,ChinaMax
 HOST-SUFFIX,cainiao.com,ChinaMax
 HOST-SUFFIX,caixin.com,ChinaMax
 HOST-SUFFIX,cankaoxiaoxi.com,ChinaMax
+HOST-SUFFIX,canva.cn,ChinaMax
 HOST-SUFFIX,caocao.com.cn,ChinaMax
 HOST-SUFFIX,ccb.com,ChinaMax
 HOST-SUFFIX,cctv.com,ChinaMax

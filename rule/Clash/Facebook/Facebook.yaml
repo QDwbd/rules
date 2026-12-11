@@ -1,7 +1,7 @@
 # NAME: Facebook
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-03
+# UPDATED: 2026-12-11
 # NOTE: USER-AGENT rules are not supported by Clash and were dropped (1).
 payload:
   - DOMAIN-SUFFIX,fb.com
@@ -9,13 +9,11 @@ payload:
   - DOMAIN-SUFFIX,fb.me
   - DOMAIN-SUFFIX,fb.watch
   - DOMAIN-SUFFIX,fbaddins.com
-  - DOMAIN-SUFFIX,fbcdn-a.akamaihd.net
   - DOMAIN-SUFFIX,fbcdn.com
   - DOMAIN-SUFFIX,fbcdn.net
   - DOMAIN-SUFFIX,fbmessenger.com
   - DOMAIN-SUFFIX,fbsbx.com
   - DOMAIN-SUFFIX,fbsbx.net
-  - DOMAIN-SUFFIX,fbstatic-a.akamaihd.net
   - DOMAIN-SUFFIX,fburl.com
   - DOMAIN-SUFFIX,fbworkmail.com
   - DOMAIN-SUFFIX,m.me

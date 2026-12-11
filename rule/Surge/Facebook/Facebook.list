@@ -1,24 +1,22 @@
 # NAME: Facebook
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 22
+# UPDATED: 2026-12-11
+# DOMAIN-SUFFIX: 20
 # DOMAIN-KEYWORD: 1
 # IP-CIDR: 13
 # USER-AGENT: 1
-# TOTAL: 37
+# TOTAL: 35
 DOMAIN-SUFFIX,fb.com
 DOMAIN-SUFFIX,fb.gg
 DOMAIN-SUFFIX,fb.me
 DOMAIN-SUFFIX,fb.watch
 DOMAIN-SUFFIX,fbaddins.com
-DOMAIN-SUFFIX,fbcdn-a.akamaihd.net
 DOMAIN-SUFFIX,fbcdn.com
 DOMAIN-SUFFIX,fbcdn.net
 DOMAIN-SUFFIX,fbmessenger.com
 DOMAIN-SUFFIX,fbsbx.com
 DOMAIN-SUFFIX,fbsbx.net
-DOMAIN-SUFFIX,fbstatic-a.akamaihd.net
 DOMAIN-SUFFIX,fburl.com
 DOMAIN-SUFFIX,fbworkmail.com
 DOMAIN-SUFFIX,m.me

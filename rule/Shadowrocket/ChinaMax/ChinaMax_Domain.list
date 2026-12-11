@@ -1,9 +1,9 @@
 # NAME: ChinaMax_Domain
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-10
-# DOMAIN-SUFFIX: 423
-# TOTAL: 423
+# UPDATED: 2026-12-11
+# DOMAIN-SUFFIX: 424
+# TOTAL: 424
 DOMAIN-SUFFIX,01.ai
 DOMAIN-SUFFIX,01zhuanche.com
 DOMAIN-SUFFIX,100.me
@@ -78,6 +78,7 @@ DOMAIN-SUFFIX,c-ctrip.com
 DOMAIN-SUFFIX,cainiao.com
 DOMAIN-SUFFIX,caixin.com
 DOMAIN-SUFFIX,cankaoxiaoxi.com
+DOMAIN-SUFFIX,canva.cn
 DOMAIN-SUFFIX,caocao.com.cn
 DOMAIN-SUFFIX,ccb.com
 DOMAIN-SUFFIX,cctv.com

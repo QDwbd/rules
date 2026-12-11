@@ -1,7 +1,7 @@
 # NAME: AI
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-06
+# UPDATED: 2026-12-11
 payload:
   - DOMAIN,ai.facebook.com
   - DOMAIN,ai.google.dev
@@ -19,7 +19,6 @@ payload:
   - DOMAIN,cp4.cloudflare.com
   - DOMAIN,firefly.adobe.com
   - DOMAIN,flow.google.com
-  - DOMAIN,gateway.bingviz.microsoft.net
   - DOMAIN,gateway.bingviz.microsoftapp.net
   - DOMAIN,gspe1-ssl.ls.apple.com
   - DOMAIN,guzzoni.apple.com

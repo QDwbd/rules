@@ -1,7 +1,7 @@
 # NAME: ChinaMax
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-10
+# UPDATED: 2026-12-11
 payload:
   - DOMAIN-SUFFIX,01.ai
   - DOMAIN-SUFFIX,01zhuanche.com
@@ -77,6 +77,7 @@ payload:
   - DOMAIN-SUFFIX,cainiao.com
   - DOMAIN-SUFFIX,caixin.com
   - DOMAIN-SUFFIX,cankaoxiaoxi.com
+  - DOMAIN-SUFFIX,canva.cn
   - DOMAIN-SUFFIX,caocao.com.cn
   - DOMAIN-SUFFIX,ccb.com
   - DOMAIN-SUFFIX,cctv.com

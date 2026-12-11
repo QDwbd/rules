@@ -106,6 +106,8 @@ payload:
   - DOMAIN-SUFFIX,bstatic.com
   - DOMAIN-SUFFIX,bunny.net
   - DOMAIN-SUFFIX,businesscatalyst.com
+  - DOMAIN-SUFFIX,canva-apps.com
+  - DOMAIN-SUFFIX,canva.com
   - DOMAIN-SUFFIX,capcut.com
   - DOMAIN-SUFFIX,capcut.net
   - DOMAIN-SUFFIX,captcha-delivery.com
@@ -232,7 +234,6 @@ payload:
   - DOMAIN-SUFFIX,fastly.net
   - DOMAIN-SUFFIX,figma.com
   - DOMAIN-SUFFIX,figma.site
-  - DOMAIN-SUFFIX,figmausercontent.com
   - DOMAIN-SUFFIX,figmaweave.com
   - DOMAIN-SUFFIX,flickr.com
   - DOMAIN-SUFFIX,foodnetwork.com
@@ -313,6 +314,7 @@ payload:
   - DOMAIN-SUFFIX,line-cdn.net
   - DOMAIN-SUFFIX,line-scdn.net
   - DOMAIN-SUFFIX,line.me
+  - DOMAIN-SUFFIX,linear.app
   - DOMAIN-SUFFIX,lineblog.me
   - DOMAIN-SUFFIX,linecorp.com
   - DOMAIN-SUFFIX,linkedin.cn
@@ -439,7 +441,6 @@ payload:
   - DOMAIN-SUFFIX,showtime.com
   - DOMAIN-SUFFIX,signal.me
   - DOMAIN-SUFFIX,signal.org
-  - DOMAIN-SUFFIX,signalcdn.org
   - DOMAIN-SUFFIX,signalfoundation.org
   - DOMAIN-SUFFIX,skyscanner.com
   - DOMAIN-SUFFIX,skyscanner.net
@@ -480,6 +481,8 @@ payload:
   - DOMAIN-SUFFIX,stackoverflowteams.com
   - DOMAIN-SUFFIX,stacksnippets.net
   - DOMAIN-SUFFIX,substack.com
+  - DOMAIN-SUFFIX,supabase.co
+  - DOMAIN-SUFFIX,supabase.com
   - DOMAIN-SUFFIX,superuser.com
   - DOMAIN-SUFFIX,ted.com
   - DOMAIN-SUFFIX,telemundo.com
@@ -516,6 +519,8 @@ payload:
   - DOMAIN-SUFFIX,ubuntu.com
   - DOMAIN-SUFFIX,udemy.com
   - DOMAIN-SUFFIX,unpkg.com
+  - DOMAIN-SUFFIX,vercel.app
+  - DOMAIN-SUFFIX,vercel.com
   - DOMAIN-SUFFIX,videodelivery.net
   - DOMAIN-SUFFIX,vimeo.com
   - DOMAIN-SUFFIX,vimeocdn.com

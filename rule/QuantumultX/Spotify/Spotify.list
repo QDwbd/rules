@@ -1,17 +1,16 @@
 # NAME: Spotify
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-03
-# HOST-SUFFIX: 24
+# UPDATED: 2026-12-11
+# HOST-SUFFIX: 23
 # USER-AGENT: 1
-# TOTAL: 25
+# TOTAL: 24
 HOST-SUFFIX,audio-ak-spotify-com.akamaized.net,Spotify
 HOST-SUFFIX,byspotify.com,Spotify
 HOST-SUFFIX,heads4-ak-spotify-com.akamaized.net,Spotify
 HOST-SUFFIX,pscdn.co,Spotify
 HOST-SUFFIX,scdn.co,Spotify
 HOST-SUFFIX,spoti.fi,Spotify
-HOST-SUFFIX,spotify-com.akamaized.net,Spotify
 HOST-SUFFIX,spotify-everywhere.com,Spotify
 HOST-SUFFIX,spotify.app.link,Spotify
 HOST-SUFFIX,spotify.com,Spotify

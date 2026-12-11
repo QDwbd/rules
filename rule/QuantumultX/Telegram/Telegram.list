@@ -1,10 +1,10 @@
 # NAME: Telegram
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-03
-# HOST-SUFFIX: 21
+# UPDATED: 2026-12-11
+# HOST-SUFFIX: 20
 # IP-CIDR: 7
-# TOTAL: 28
+# TOTAL: 27
 HOST-SUFFIX,cdn-telegram.org,Telegram
 HOST-SUFFIX,comments.app,Telegram
 HOST-SUFFIX,contest.com,Telegram
@@ -17,7 +17,6 @@ HOST-SUFFIX,t.me,Telegram
 HOST-SUFFIX,tdesktop.com,Telegram
 HOST-SUFFIX,telega.one,Telegram
 HOST-SUFFIX,telegra.ph,Telegram
-HOST-SUFFIX,telegram-cdn.org,Telegram
 HOST-SUFFIX,telegram.dog,Telegram
 HOST-SUFFIX,telegram.me,Telegram
 HOST-SUFFIX,telegram.org,Telegram
