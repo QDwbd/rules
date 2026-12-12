@@ -1,10 +1,10 @@
 # NAME: Global
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-11
+# UPDATED: 2026-12-12
 # HOST: 10
-# HOST-SUFFIX: 551
-# TOTAL: 561
+# HOST-SUFFIX: 571
+# TOTAL: 581
 HOST,d1k2us671qcoau.cloudfront.net,Global
 HOST,d1v5ir2lpwr8os.cloudfront.net,Global
 HOST,d22qjgkvxw22r6.cloudfront.net,Global
@@ -76,6 +76,7 @@ HOST-SUFFIX,aliexpress.ru,Global
 HOST-SUFFIX,aliexpress.us,Global
 HOST-SUFFIX,aliimg.com,Global
 HOST-SUFFIX,animalplanet.com,Global
+HOST-SUFFIX,aol.com,Global
 HOST-SUFFIX,apache.org,Global
 HOST-SUFFIX,apnic.net,Global
 HOST-SUFFIX,apple.tv,Global
@@ -95,11 +96,14 @@ HOST-SUFFIX,bbci.co.uk,Global
 HOST-SUFFIX,behance.net,Global
 HOST-SUFFIX,bet.com,Global
 HOST-SUFFIX,bidi.net.uk,Global
+HOST-SUFFIX,bitbucket.org,Global
 HOST-SUFFIX,bitmoji.com,Global
 HOST-SUFFIX,blogoverflow.com,Global
 HOST-SUFFIX,blueskyweb.xyz,Global
 HOST-SUFFIX,booking.com,Global
 HOST-SUFFIX,bootstrapcdn.com,Global
+HOST-SUFFIX,box.com,Global
+HOST-SUFFIX,boxcdn.net,Global
 HOST-SUFFIX,brave.com,Global
 HOST-SUFFIX,bravo.com,Global
 HOST-SUFFIX,bsky.app,Global
@@ -184,6 +188,7 @@ HOST-SUFFIX,dmcdn.net,Global
 HOST-SUFFIX,docker.com,Global
 HOST-SUFFIX,docker.io,Global
 HOST-SUFFIX,docsend.com,Global
+HOST-SUFFIX,doordash.com,Global
 HOST-SUFFIX,downdetector.com,Global
 HOST-SUFFIX,dropbox-dns.com,Global
 HOST-SUFFIX,dropbox.com,Global
@@ -230,6 +235,9 @@ HOST-SUFFIX,echocdn.com,Global
 HOST-SUFFIX,echosign.com,Global
 HOST-SUFFIX,edgefonts.net,Global
 HOST-SUFFIX,edx.org,Global
+HOST-SUFFIX,etsy.com,Global
+HOST-SUFFIX,etsystatic.com,Global
+HOST-SUFFIX,expedia.com,Global
 HOST-SUFFIX,ext-twitch.tv,Global
 HOST-SUFFIX,fandom.com,Global
 HOST-SUFFIX,fastly.com,Global
@@ -237,6 +245,7 @@ HOST-SUFFIX,fastly.net,Global
 HOST-SUFFIX,figma.com,Global
 HOST-SUFFIX,figma.site,Global
 HOST-SUFFIX,figmaweave.com,Global
+HOST-SUFFIX,firefox.com,Global
 HOST-SUFFIX,flickr.com,Global
 HOST-SUFFIX,foodnetwork.com,Global
 HOST-SUFFIX,fotolia.com,Global
@@ -254,6 +263,7 @@ HOST-SUFFIX,gitlab.net,Global
 HOST-SUFFIX,gnu.org,Global
 HOST-SUFFIX,goodreads.com,Global
 HOST-SUFFIX,gravatar.com,Global
+HOST-SUFFIX,gumroad.com,Global
 HOST-SUFFIX,gutenberg.org,Global
 HOST-SUFFIX,happyon.jp,Global
 HOST-SUFFIX,hcaptcha.com,Global
@@ -276,6 +286,8 @@ HOST-SUFFIX,igtv.com,Global
 HOST-SUFFIX,imdb.com,Global
 HOST-SUFFIX,imperva.com,Global
 HOST-SUFFIX,incapsula.com,Global
+HOST-SUFFIX,indiegogo.com,Global
+HOST-SUFFIX,instacart.com,Global
 HOST-SUFFIX,instagr.am,Global
 HOST-SUFFIX,instagram-brand.com,Global
 HOST-SUFFIX,instagram-engineering.com,Global
@@ -298,6 +310,8 @@ HOST-SUFFIX,kayak.com,Global
 HOST-SUFFIX,kernel.org,Global
 HOST-SUFFIX,khanacademy.org,Global
 HOST-SUFFIX,kick.com,Global
+HOST-SUFFIX,kickstarter.com,Global
+HOST-SUFFIX,kubernetes.io,Global
 HOST-SUFFIX,kwcdn.com,Global
 HOST-SUFFIX,last.fm,Global
 HOST-SUFFIX,launchpad.net,Global
@@ -325,6 +339,7 @@ HOST-SUFFIX,live-video.net,Global
 HOST-SUFFIX,livefilestore.com,Global
 HOST-SUFFIX,lnkd.in,Global
 HOST-SUFFIX,ltwebstatic.com,Global
+HOST-SUFFIX,lyft.com,Global
 HOST-SUFFIX,lynda.com,Global
 HOST-SUFFIX,macromedia.com,Global
 HOST-SUFFIX,magento.com,Global
@@ -363,11 +378,14 @@ HOST-SUFFIX,opendns.com,Global
 HOST-SUFFIX,openstreetmap.org,Global
 HOST-SUFFIX,opentable.com,Global
 HOST-SUFFIX,openweathermap.org,Global
+HOST-SUFFIX,opera.com,Global
 HOST-SUFFIX,packagist.org,Global
 HOST-SUFFIX,pages.dev,Global
 HOST-SUFFIX,paramount.com,Global
 HOST-SUFFIX,paramountnetwork.com,Global
 HOST-SUFFIX,paramountplus.com,Global
+HOST-SUFFIX,patreon.com,Global
+HOST-SUFFIX,patreonusercontent.com,Global
 HOST-SUFFIX,peacock.com,Global
 HOST-SUFFIX,peacocktv.com,Global
 HOST-SUFFIX,perimeterx.net,Global
@@ -440,6 +458,8 @@ HOST-SUFFIX,shopee.ph,Global
 HOST-SUFFIX,shopee.sg,Global
 HOST-SUFFIX,shopee.tw,Global
 HOST-SUFFIX,shopee.vn,Global
+HOST-SUFFIX,shopify.com,Global
+HOST-SUFFIX,shopifycdn.com,Global
 HOST-SUFFIX,showtime.com,Global
 HOST-SUFFIX,signal.me,Global
 HOST-SUFFIX,signal.org,Global

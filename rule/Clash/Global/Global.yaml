@@ -1,7 +1,7 @@
 # NAME: Global
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-11
+# UPDATED: 2026-12-12
 payload:
   - DOMAIN,d1k2us671qcoau.cloudfront.net
   - DOMAIN,d1v5ir2lpwr8os.cloudfront.net
@@ -74,6 +74,7 @@ payload:
   - DOMAIN-SUFFIX,aliexpress.us
   - DOMAIN-SUFFIX,aliimg.com
   - DOMAIN-SUFFIX,animalplanet.com
+  - DOMAIN-SUFFIX,aol.com
   - DOMAIN-SUFFIX,apache.org
   - DOMAIN-SUFFIX,apnic.net
   - DOMAIN-SUFFIX,apple.tv
@@ -93,11 +94,14 @@ payload:
   - DOMAIN-SUFFIX,behance.net
   - DOMAIN-SUFFIX,bet.com
   - DOMAIN-SUFFIX,bidi.net.uk
+  - DOMAIN-SUFFIX,bitbucket.org
   - DOMAIN-SUFFIX,bitmoji.com
   - DOMAIN-SUFFIX,blogoverflow.com
   - DOMAIN-SUFFIX,blueskyweb.xyz
   - DOMAIN-SUFFIX,booking.com
   - DOMAIN-SUFFIX,bootstrapcdn.com
+  - DOMAIN-SUFFIX,box.com
+  - DOMAIN-SUFFIX,boxcdn.net
   - DOMAIN-SUFFIX,brave.com
   - DOMAIN-SUFFIX,bravo.com
   - DOMAIN-SUFFIX,bsky.app
@@ -182,6 +186,7 @@ payload:
   - DOMAIN-SUFFIX,docker.com
   - DOMAIN-SUFFIX,docker.io
   - DOMAIN-SUFFIX,docsend.com
+  - DOMAIN-SUFFIX,doordash.com
   - DOMAIN-SUFFIX,downdetector.com
   - DOMAIN-SUFFIX,dropbox-dns.com
   - DOMAIN-SUFFIX,dropbox.com
@@ -228,6 +233,9 @@ payload:
   - DOMAIN-SUFFIX,echosign.com
   - DOMAIN-SUFFIX,edgefonts.net
   - DOMAIN-SUFFIX,edx.org
+  - DOMAIN-SUFFIX,etsy.com
+  - DOMAIN-SUFFIX,etsystatic.com
+  - DOMAIN-SUFFIX,expedia.com
   - DOMAIN-SUFFIX,ext-twitch.tv
   - DOMAIN-SUFFIX,fandom.com
   - DOMAIN-SUFFIX,fastly.com
@@ -235,6 +243,7 @@ payload:
   - DOMAIN-SUFFIX,figma.com
   - DOMAIN-SUFFIX,figma.site
   - DOMAIN-SUFFIX,figmaweave.com
+  - DOMAIN-SUFFIX,firefox.com
   - DOMAIN-SUFFIX,flickr.com
   - DOMAIN-SUFFIX,foodnetwork.com
   - DOMAIN-SUFFIX,fotolia.com
@@ -252,6 +261,7 @@ payload:
   - DOMAIN-SUFFIX,gnu.org
   - DOMAIN-SUFFIX,goodreads.com
   - DOMAIN-SUFFIX,gravatar.com
+  - DOMAIN-SUFFIX,gumroad.com
   - DOMAIN-SUFFIX,gutenberg.org
   - DOMAIN-SUFFIX,happyon.jp
   - DOMAIN-SUFFIX,hcaptcha.com
@@ -274,6 +284,8 @@ payload:
   - DOMAIN-SUFFIX,imdb.com
   - DOMAIN-SUFFIX,imperva.com
   - DOMAIN-SUFFIX,incapsula.com
+  - DOMAIN-SUFFIX,indiegogo.com
+  - DOMAIN-SUFFIX,instacart.com
   - DOMAIN-SUFFIX,instagr.am
   - DOMAIN-SUFFIX,instagram-brand.com
   - DOMAIN-SUFFIX,instagram-engineering.com
@@ -296,6 +308,8 @@ payload:
   - DOMAIN-SUFFIX,kernel.org
   - DOMAIN-SUFFIX,khanacademy.org
   - DOMAIN-SUFFIX,kick.com
+  - DOMAIN-SUFFIX,kickstarter.com
+  - DOMAIN-SUFFIX,kubernetes.io
   - DOMAIN-SUFFIX,kwcdn.com
   - DOMAIN-SUFFIX,last.fm
   - DOMAIN-SUFFIX,launchpad.net
@@ -323,6 +337,7 @@ payload:
   - DOMAIN-SUFFIX,livefilestore.com
   - DOMAIN-SUFFIX,lnkd.in
   - DOMAIN-SUFFIX,ltwebstatic.com
+  - DOMAIN-SUFFIX,lyft.com
   - DOMAIN-SUFFIX,lynda.com
   - DOMAIN-SUFFIX,macromedia.com
   - DOMAIN-SUFFIX,magento.com
@@ -361,11 +376,14 @@ payload:
   - DOMAIN-SUFFIX,openstreetmap.org
   - DOMAIN-SUFFIX,opentable.com
   - DOMAIN-SUFFIX,openweathermap.org
+  - DOMAIN-SUFFIX,opera.com
   - DOMAIN-SUFFIX,packagist.org
   - DOMAIN-SUFFIX,pages.dev
   - DOMAIN-SUFFIX,paramount.com
   - DOMAIN-SUFFIX,paramountnetwork.com
   - DOMAIN-SUFFIX,paramountplus.com
+  - DOMAIN-SUFFIX,patreon.com
+  - DOMAIN-SUFFIX,patreonusercontent.com
   - DOMAIN-SUFFIX,peacock.com
   - DOMAIN-SUFFIX,peacocktv.com
   - DOMAIN-SUFFIX,perimeterx.net
@@ -438,6 +456,8 @@ payload:
   - DOMAIN-SUFFIX,shopee.sg
   - DOMAIN-SUFFIX,shopee.tw
   - DOMAIN-SUFFIX,shopee.vn
+  - DOMAIN-SUFFIX,shopify.com
+  - DOMAIN-SUFFIX,shopifycdn.com
   - DOMAIN-SUFFIX,showtime.com
   - DOMAIN-SUFFIX,signal.me
   - DOMAIN-SUFFIX,signal.org
