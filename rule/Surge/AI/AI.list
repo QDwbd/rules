@@ -1,12 +1,12 @@
 # NAME: AI
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-11
+# UPDATED: 2026-12-13
 # DOMAIN: 27
-# DOMAIN-SUFFIX: 130
+# DOMAIN-SUFFIX: 132
 # DOMAIN-KEYWORD: 7
 # IP-CIDR: 2
-# TOTAL: 166
+# TOTAL: 168
 DOMAIN,ai.facebook.com
 DOMAIN,ai.google.dev
 DOMAIN,aistudio.google.com
@@ -68,6 +68,7 @@ DOMAIN-SUFFIX,coze.com
 DOMAIN-SUFFIX,cursor.com
 DOMAIN-SUFFIX,d-id.com
 DOMAIN-SUFFIX,deepinfra.com
+DOMAIN-SUFFIX,deepl.com
 DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,descript.com
@@ -87,6 +88,7 @@ DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,genspark.ai
 DOMAIN-SUFFIX,getimg.ai
 DOMAIN-SUFFIX,gradio.app
+DOMAIN-SUFFIX,grammarly.com
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,groq.com
 DOMAIN-SUFFIX,heygen.com

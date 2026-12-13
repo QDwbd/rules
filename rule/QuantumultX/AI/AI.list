@@ -1,12 +1,12 @@
 # NAME: AI
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-11
+# UPDATED: 2026-12-13
 # HOST: 27
-# HOST-SUFFIX: 130
+# HOST-SUFFIX: 132
 # HOST-KEYWORD: 7
 # IP-CIDR: 2
-# TOTAL: 166
+# TOTAL: 168
 HOST,ai.facebook.com,AI
 HOST,ai.google.dev,AI
 HOST,aistudio.google.com,AI
@@ -68,6 +68,7 @@ HOST-SUFFIX,coze.com,AI
 HOST-SUFFIX,cursor.com,AI
 HOST-SUFFIX,d-id.com,AI
 HOST-SUFFIX,deepinfra.com,AI
+HOST-SUFFIX,deepl.com,AI
 HOST-SUFFIX,deepmind.com,AI
 HOST-SUFFIX,deepmind.google,AI
 HOST-SUFFIX,descript.com,AI
@@ -87,6 +88,7 @@ HOST-SUFFIX,generativeai.google,AI
 HOST-SUFFIX,genspark.ai,AI
 HOST-SUFFIX,getimg.ai,AI
 HOST-SUFFIX,gradio.app,AI
+HOST-SUFFIX,grammarly.com,AI
 HOST-SUFFIX,grok.com,AI
 HOST-SUFFIX,groq.com,AI
 HOST-SUFFIX,heygen.com,AI

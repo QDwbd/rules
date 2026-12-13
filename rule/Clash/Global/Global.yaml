@@ -1,7 +1,7 @@
 # NAME: Global
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-12
+# UPDATED: 2026-12-13
 payload:
   - DOMAIN,d1k2us671qcoau.cloudfront.net
   - DOMAIN,d1v5ir2lpwr8os.cloudfront.net
@@ -65,6 +65,7 @@ payload:
   - DOMAIN-SUFFIX,airbnb.kr
   - DOMAIN-SUFFIX,airbnb.mx
   - DOMAIN-SUFFIX,airbnb.nl
+  - DOMAIN-SUFFIX,airtable.com
   - DOMAIN-SUFFIX,akamai.com
   - DOMAIN-SUFFIX,akamai.net
   - DOMAIN-SUFFIX,akamaihd.net
@@ -82,7 +83,10 @@ payload:
   - DOMAIN-SUFFIX,arin.net
   - DOMAIN-SUFFIX,arkoselabs.com
   - DOMAIN-SUFFIX,arxiv.org
+  - DOMAIN-SUFFIX,asana.com
   - DOMAIN-SUFFIX,askubuntu.com
+  - DOMAIN-SUFFIX,atlassian.com
+  - DOMAIN-SUFFIX,atlassian.net
   - DOMAIN-SUFFIX,bandcamp.com
   - DOMAIN-SUFFIX,bbc.co
   - DOMAIN-SUFFIX,bbc.co.uk
@@ -126,6 +130,7 @@ payload:
   - DOMAIN-SUFFIX,cdninstagram.net
   - DOMAIN-SUFFIX,cf-ipfs.com
   - DOMAIN-SUFFIX,cheapflights.com
+  - DOMAIN-SUFFIX,citrix.com
   - DOMAIN-SUFFIX,cloudflare-dns.com
   - DOMAIN-SUFFIX,cloudflare.com
   - DOMAIN-SUFFIX,cloudflare.net
@@ -246,6 +251,7 @@ payload:
   - DOMAIN-SUFFIX,firefox.com
   - DOMAIN-SUFFIX,flickr.com
   - DOMAIN-SUFFIX,foodnetwork.com
+  - DOMAIN-SUFFIX,force.com
   - DOMAIN-SUFFIX,fotolia.com
   - DOMAIN-SUFFIX,freecodecamp.org
   - DOMAIN-SUFFIX,friendlycaptcha.com
@@ -268,6 +274,8 @@ payload:
   - DOMAIN-SUFFIX,hgtv.com
   - DOMAIN-SUFFIX,hjholdings.jp
   - DOMAIN-SUFFIX,hotelscombined.com
+  - DOMAIN-SUFFIX,hubspot.com
+  - DOMAIN-SUFFIX,hubspotusercontent.com
   - DOMAIN-SUFFIX,hulu.com
   - DOMAIN-SUFFIX,hulu.jp
   - DOMAIN-SUFFIX,hulu.tv
@@ -284,6 +292,7 @@ payload:
   - DOMAIN-SUFFIX,imdb.com
   - DOMAIN-SUFFIX,imperva.com
   - DOMAIN-SUFFIX,incapsula.com
+  - DOMAIN-SUFFIX,indeed.com
   - DOMAIN-SUFFIX,indiegogo.com
   - DOMAIN-SUFFIX,instacart.com
   - DOMAIN-SUFFIX,instagr.am
@@ -346,6 +355,8 @@ payload:
   - DOMAIN-SUFFIX,mediawiki.org
   - DOMAIN-SUFFIX,medium.com
   - DOMAIN-SUFFIX,microsoftpersonalcontent.com
+  - DOMAIN-SUFFIX,miro.com
+  - DOMAIN-SUFFIX,mirostatic.com
   - DOMAIN-SUFFIX,momondo.com
   - DOMAIN-SUFFIX,motortrend.com
   - DOMAIN-SUFFIX,mozilla.org
@@ -377,6 +388,8 @@ payload:
   - DOMAIN-SUFFIX,opentable.com
   - DOMAIN-SUFFIX,openweathermap.org
   - DOMAIN-SUFFIX,opera.com
+  - DOMAIN-SUFFIX,oracle.com
+  - DOMAIN-SUFFIX,oraclecloud.com
   - DOMAIN-SUFFIX,packagist.org
   - DOMAIN-SUFFIX,pages.dev
   - DOMAIN-SUFFIX,paramount.com
@@ -438,6 +451,9 @@ payload:
   - DOMAIN-SUFFIX,rubygems.org
   - DOMAIN-SUFFIX,rumble.cloud
   - DOMAIN-SUFFIX,rumble.com
+  - DOMAIN-SUFFIX,salesforce.com
+  - DOMAIN-SUFFIX,salesforcecdn.com
+  - DOMAIN-SUFFIX,sap.com
   - DOMAIN-SUFFIX,sc-cdn.net
   - DOMAIN-SUFFIX,scene7.com
   - DOMAIN-SUFFIX,sciencechannel.com
@@ -514,6 +530,7 @@ payload:
   - DOMAIN-SUFFIX,tlc.com
   - DOMAIN-SUFFIX,tmblr.co
   - DOMAIN-SUFFIX,travelchannel.com
+  - DOMAIN-SUFFIX,tripadvisor.com
   - DOMAIN-SUFFIX,truthsocial.com
   - DOMAIN-SUFFIX,trycloudflare.com
   - DOMAIN-SUFFIX,ttvnw.net
@@ -541,11 +558,13 @@ payload:
   - DOMAIN-SUFFIX,unpkg.com
   - DOMAIN-SUFFIX,vercel.app
   - DOMAIN-SUFFIX,vercel.com
+  - DOMAIN-SUFFIX,viber.com
   - DOMAIN-SUFFIX,videodelivery.net
   - DOMAIN-SUFFIX,vimeo.com
   - DOMAIN-SUFFIX,vimeocdn.com
   - DOMAIN-SUFFIX,viu.com
   - DOMAIN-SUFFIX,viu.tv
+  - DOMAIN-SUFFIX,vmware.com
   - DOMAIN-SUFFIX,vrv.co
   - DOMAIN-SUFFIX,w.wiki
   - DOMAIN-SUFFIX,w3.org
@@ -553,6 +572,8 @@ payload:
   - DOMAIN-SUFFIX,wa.me
   - DOMAIN-SUFFIX,warp.plus
   - DOMAIN-SUFFIX,weather.com
+  - DOMAIN-SUFFIX,webex.com
+  - DOMAIN-SUFFIX,webexcontent.com
   - DOMAIN-SUFFIX,whatsapp.com
   - DOMAIN-SUFFIX,whatsapp.net
   - DOMAIN-SUFFIX,whispersystems.org
@@ -579,6 +600,9 @@ payload:
   - DOMAIN-SUFFIX,wordpress.org
   - DOMAIN-SUFFIX,workers.dev
   - DOMAIN-SUFFIX,yahoo.com
+  - DOMAIN-SUFFIX,yelp.com
+  - DOMAIN-SUFFIX,zdassets.com
+  - DOMAIN-SUFFIX,zendesk.com
   - DOMAIN-SUFFIX,zoom.com
   - DOMAIN-SUFFIX,zoom.us
   - DOMAIN-SUFFIX,zoomcrc.com

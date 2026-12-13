@@ -1,10 +1,10 @@
 # NAME: Global
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-12
+# UPDATED: 2026-12-13
 # HOST: 10
-# HOST-SUFFIX: 571
-# TOTAL: 581
+# HOST-SUFFIX: 595
+# TOTAL: 605
 HOST,d1k2us671qcoau.cloudfront.net,Global
 HOST,d1v5ir2lpwr8os.cloudfront.net,Global
 HOST,d22qjgkvxw22r6.cloudfront.net,Global
@@ -67,6 +67,7 @@ HOST-SUFFIX,airbnb.jp,Global
 HOST-SUFFIX,airbnb.kr,Global
 HOST-SUFFIX,airbnb.mx,Global
 HOST-SUFFIX,airbnb.nl,Global
+HOST-SUFFIX,airtable.com,Global
 HOST-SUFFIX,akamai.com,Global
 HOST-SUFFIX,akamai.net,Global
 HOST-SUFFIX,akamaihd.net,Global
@@ -84,7 +85,10 @@ HOST-SUFFIX,archive.org,Global
 HOST-SUFFIX,arin.net,Global
 HOST-SUFFIX,arkoselabs.com,Global
 HOST-SUFFIX,arxiv.org,Global
+HOST-SUFFIX,asana.com,Global
 HOST-SUFFIX,askubuntu.com,Global
+HOST-SUFFIX,atlassian.com,Global
+HOST-SUFFIX,atlassian.net,Global
 HOST-SUFFIX,bandcamp.com,Global
 HOST-SUFFIX,bbc.co,Global
 HOST-SUFFIX,bbc.co.uk,Global
@@ -128,6 +132,7 @@ HOST-SUFFIX,cdninstagram.com,Global
 HOST-SUFFIX,cdninstagram.net,Global
 HOST-SUFFIX,cf-ipfs.com,Global
 HOST-SUFFIX,cheapflights.com,Global
+HOST-SUFFIX,citrix.com,Global
 HOST-SUFFIX,cloudflare-dns.com,Global
 HOST-SUFFIX,cloudflare.com,Global
 HOST-SUFFIX,cloudflare.net,Global
@@ -248,6 +253,7 @@ HOST-SUFFIX,figmaweave.com,Global
 HOST-SUFFIX,firefox.com,Global
 HOST-SUFFIX,flickr.com,Global
 HOST-SUFFIX,foodnetwork.com,Global
+HOST-SUFFIX,force.com,Global
 HOST-SUFFIX,fotolia.com,Global
 HOST-SUFFIX,freecodecamp.org,Global
 HOST-SUFFIX,friendlycaptcha.com,Global
@@ -270,6 +276,8 @@ HOST-SUFFIX,hcaptcha.com,Global
 HOST-SUFFIX,hgtv.com,Global
 HOST-SUFFIX,hjholdings.jp,Global
 HOST-SUFFIX,hotelscombined.com,Global
+HOST-SUFFIX,hubspot.com,Global
+HOST-SUFFIX,hubspotusercontent.com,Global
 HOST-SUFFIX,hulu.com,Global
 HOST-SUFFIX,hulu.jp,Global
 HOST-SUFFIX,hulu.tv,Global
@@ -286,6 +294,7 @@ HOST-SUFFIX,igtv.com,Global
 HOST-SUFFIX,imdb.com,Global
 HOST-SUFFIX,imperva.com,Global
 HOST-SUFFIX,incapsula.com,Global
+HOST-SUFFIX,indeed.com,Global
 HOST-SUFFIX,indiegogo.com,Global
 HOST-SUFFIX,instacart.com,Global
 HOST-SUFFIX,instagr.am,Global
@@ -348,6 +357,8 @@ HOST-SUFFIX,mathoverflow.net,Global
 HOST-SUFFIX,mediawiki.org,Global
 HOST-SUFFIX,medium.com,Global
 HOST-SUFFIX,microsoftpersonalcontent.com,Global
+HOST-SUFFIX,miro.com,Global
+HOST-SUFFIX,mirostatic.com,Global
 HOST-SUFFIX,momondo.com,Global
 HOST-SUFFIX,motortrend.com,Global
 HOST-SUFFIX,mozilla.org,Global
@@ -379,6 +390,8 @@ HOST-SUFFIX,openstreetmap.org,Global
 HOST-SUFFIX,opentable.com,Global
 HOST-SUFFIX,openweathermap.org,Global
 HOST-SUFFIX,opera.com,Global
+HOST-SUFFIX,oracle.com,Global
+HOST-SUFFIX,oraclecloud.com,Global
 HOST-SUFFIX,packagist.org,Global
 HOST-SUFFIX,pages.dev,Global
 HOST-SUFFIX,paramount.com,Global
@@ -440,6 +453,9 @@ HOST-SUFFIX,rottentomatoes.com,Global
 HOST-SUFFIX,rubygems.org,Global
 HOST-SUFFIX,rumble.cloud,Global
 HOST-SUFFIX,rumble.com,Global
+HOST-SUFFIX,salesforce.com,Global
+HOST-SUFFIX,salesforcecdn.com,Global
+HOST-SUFFIX,sap.com,Global
 HOST-SUFFIX,sc-cdn.net,Global
 HOST-SUFFIX,scene7.com,Global
 HOST-SUFFIX,sciencechannel.com,Global
@@ -516,6 +532,7 @@ HOST-SUFFIX,timeanddate.com,Global
 HOST-SUFFIX,tlc.com,Global
 HOST-SUFFIX,tmblr.co,Global
 HOST-SUFFIX,travelchannel.com,Global
+HOST-SUFFIX,tripadvisor.com,Global
 HOST-SUFFIX,truthsocial.com,Global
 HOST-SUFFIX,trycloudflare.com,Global
 HOST-SUFFIX,ttvnw.net,Global
@@ -543,11 +560,13 @@ HOST-SUFFIX,udemy.com,Global
 HOST-SUFFIX,unpkg.com,Global
 HOST-SUFFIX,vercel.app,Global
 HOST-SUFFIX,vercel.com,Global
+HOST-SUFFIX,viber.com,Global
 HOST-SUFFIX,videodelivery.net,Global
 HOST-SUFFIX,vimeo.com,Global
 HOST-SUFFIX,vimeocdn.com,Global
 HOST-SUFFIX,viu.com,Global
 HOST-SUFFIX,viu.tv,Global
+HOST-SUFFIX,vmware.com,Global
 HOST-SUFFIX,vrv.co,Global
 HOST-SUFFIX,w.wiki,Global
 HOST-SUFFIX,w3.org,Global
@@ -555,6 +574,8 @@ HOST-SUFFIX,w3schools.com,Global
 HOST-SUFFIX,wa.me,Global
 HOST-SUFFIX,warp.plus,Global
 HOST-SUFFIX,weather.com,Global
+HOST-SUFFIX,webex.com,Global
+HOST-SUFFIX,webexcontent.com,Global
 HOST-SUFFIX,whatsapp.com,Global
 HOST-SUFFIX,whatsapp.net,Global
 HOST-SUFFIX,whispersystems.org,Global
@@ -581,6 +602,9 @@ HOST-SUFFIX,wordpress.com,Global
 HOST-SUFFIX,wordpress.org,Global
 HOST-SUFFIX,workers.dev,Global
 HOST-SUFFIX,yahoo.com,Global
+HOST-SUFFIX,yelp.com,Global
+HOST-SUFFIX,zdassets.com,Global
+HOST-SUFFIX,zendesk.com,Global
 HOST-SUFFIX,zoom.com,Global
 HOST-SUFFIX,zoom.us,Global
 HOST-SUFFIX,zoomcrc.com,Global
