@@ -1,17 +1,18 @@
 # NAME: PayPal
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-03
-# HOST-SUFFIX: 10
+# UPDATED: 2026-12-14
+# HOST-SUFFIX: 11
 # HOST-KEYWORD: 1
 # USER-AGENT: 1
-# TOTAL: 12
+# TOTAL: 13
 HOST-SUFFIX,braintreegateway.com,PayPal
 HOST-SUFFIX,braintreepayments.com,PayPal
 HOST-SUFFIX,getbraintree.com,PayPal
 HOST-SUFFIX,hyperwallet.com,PayPal
 HOST-SUFFIX,joinhoney.com,PayPal
 HOST-SUFFIX,paidy.com,PayPal
+HOST-SUFFIX,paypal.com,PayPal
 HOST-SUFFIX,pypl.com,PayPal
 HOST-SUFFIX,venmo.com,PayPal
 HOST-SUFFIX,xoom.com,PayPal

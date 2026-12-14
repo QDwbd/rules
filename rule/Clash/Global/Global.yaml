@@ -1,7 +1,7 @@
 # NAME: Global
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-13
+# UPDATED: 2026-12-14
 payload:
   - DOMAIN,d1k2us671qcoau.cloudfront.net
   - DOMAIN,d1v5ir2lpwr8os.cloudfront.net
@@ -77,6 +77,7 @@ payload:
   - DOMAIN-SUFFIX,animalplanet.com
   - DOMAIN-SUFFIX,aol.com
   - DOMAIN-SUFFIX,apache.org
+  - DOMAIN-SUFFIX,apnews.com
   - DOMAIN-SUFFIX,apnic.net
   - DOMAIN-SUFFIX,apple.tv
   - DOMAIN-SUFFIX,archive.org
@@ -99,8 +100,10 @@ payload:
   - DOMAIN-SUFFIX,bet.com
   - DOMAIN-SUFFIX,bidi.net.uk
   - DOMAIN-SUFFIX,bitbucket.org
+  - DOMAIN-SUFFIX,bitget.com
   - DOMAIN-SUFFIX,bitmoji.com
   - DOMAIN-SUFFIX,blogoverflow.com
+  - DOMAIN-SUFFIX,bloomberg.com
   - DOMAIN-SUFFIX,blueskyweb.xyz
   - DOMAIN-SUFFIX,booking.com
   - DOMAIN-SUFFIX,bootstrapcdn.com
@@ -114,6 +117,7 @@ payload:
   - DOMAIN-SUFFIX,bstatic.com
   - DOMAIN-SUFFIX,bunny.net
   - DOMAIN-SUFFIX,businesscatalyst.com
+  - DOMAIN-SUFFIX,bybit.com
   - DOMAIN-SUFFIX,canva-apps.com
   - DOMAIN-SUFFIX,canva.com
   - DOMAIN-SUFFIX,capcut.com
@@ -131,6 +135,7 @@ payload:
   - DOMAIN-SUFFIX,cf-ipfs.com
   - DOMAIN-SUFFIX,cheapflights.com
   - DOMAIN-SUFFIX,citrix.com
+  - DOMAIN-SUFFIX,clickup.com
   - DOMAIN-SUFFIX,cloudflare-dns.com
   - DOMAIN-SUFFIX,cloudflare.com
   - DOMAIN-SUFFIX,cloudflare.net
@@ -147,10 +152,13 @@ payload:
   - DOMAIN-SUFFIX,cloudflarestorage.com
   - DOMAIN-SUFFIX,cloudflarestream.com
   - DOMAIN-SUFFIX,cloudflarewarp.com
+  - DOMAIN-SUFFIX,cnn.com
   - DOMAIN-SUFFIX,codeberg.org
   - DOMAIN-SUFFIX,codecademy.com
+  - DOMAIN-SUFFIX,coinbase.com
   - DOMAIN-SUFFIX,comedycentral.com
   - DOMAIN-SUFFIX,compose-spec.io
+  - DOMAIN-SUFFIX,confluence.com
   - DOMAIN-SUFFIX,coursera.org
   - DOMAIN-SUFFIX,crates.io
   - DOMAIN-SUFFIX,creativecloud.com
@@ -257,6 +265,7 @@ payload:
   - DOMAIN-SUFFIX,friendlycaptcha.com
   - DOMAIN-SUFFIX,ftcdn.net
   - DOMAIN-SUFFIX,funcaptcha.com
+  - DOMAIN-SUFFIX,gate.io
   - DOMAIN-SUFFIX,genius.com
   - DOMAIN-SUFFIX,getdropbox.com
   - DOMAIN-SUFFIX,git-scm.com
@@ -304,6 +313,7 @@ payload:
   - DOMAIN-SUFFIX,investigationdiscovery.com
   - DOMAIN-SUFFIX,ip-api.com
   - DOMAIN-SUFFIX,ipinfo.io
+  - DOMAIN-SUFFIX,jira.com
   - DOMAIN-SUFFIX,jsdelivr.com
   - DOMAIN-SUFFIX,jsdelivr.net
   - DOMAIN-SUFFIX,jtvnw.net
@@ -318,7 +328,9 @@ payload:
   - DOMAIN-SUFFIX,khanacademy.org
   - DOMAIN-SUFFIX,kick.com
   - DOMAIN-SUFFIX,kickstarter.com
+  - DOMAIN-SUFFIX,kraken.com
   - DOMAIN-SUFFIX,kubernetes.io
+  - DOMAIN-SUFFIX,kucoin.com
   - DOMAIN-SUFFIX,kwcdn.com
   - DOMAIN-SUFFIX,last.fm
   - DOMAIN-SUFFIX,launchpad.net
@@ -354,10 +366,12 @@ payload:
   - DOMAIN-SUFFIX,mathoverflow.net
   - DOMAIN-SUFFIX,mediawiki.org
   - DOMAIN-SUFFIX,medium.com
+  - DOMAIN-SUFFIX,mexc.com
   - DOMAIN-SUFFIX,microsoftpersonalcontent.com
   - DOMAIN-SUFFIX,miro.com
   - DOMAIN-SUFFIX,mirostatic.com
   - DOMAIN-SUFFIX,momondo.com
+  - DOMAIN-SUFFIX,monday.com
   - DOMAIN-SUFFIX,motortrend.com
   - DOMAIN-SUFFIX,mozilla.org
   - DOMAIN-SUFFIX,mtcaptcha.com
@@ -380,6 +394,8 @@ payload:
   - DOMAIN-SUFFIX,npm.community
   - DOMAIN-SUFFIX,npmjs.com
   - DOMAIN-SUFFIX,npmjs.org
+  - DOMAIN-SUFFIX,nytimes.com
+  - DOMAIN-SUFFIX,okx.com
   - DOMAIN-SUFFIX,omtrdc.net
   - DOMAIN-SUFFIX,one.one.one
   - DOMAIN-SUFFIX,ookla.com
@@ -446,6 +462,8 @@ payload:
   - DOMAIN-SUFFIX,redditstatic.com
   - DOMAIN-SUFFIX,redditstatus.com
   - DOMAIN-SUFFIX,rentalcars.com
+  - DOMAIN-SUFFIX,reuters.com
+  - DOMAIN-SUFFIX,revolut.com
   - DOMAIN-SUFFIX,ripe.net
   - DOMAIN-SUFFIX,rottentomatoes.com
   - DOMAIN-SUFFIX,rubygems.org
@@ -523,13 +541,16 @@ payload:
   - DOMAIN-SUFFIX,ted.com
   - DOMAIN-SUFFIX,telemundo.com
   - DOMAIN-SUFFIX,temu.com
+  - DOMAIN-SUFFIX,theguardian.com
   - DOMAIN-SUFFIX,threads.com
   - DOMAIN-SUFFIX,threads.net
   - DOMAIN-SUFFIX,tidal.com
   - DOMAIN-SUFFIX,timeanddate.com
   - DOMAIN-SUFFIX,tlc.com
   - DOMAIN-SUFFIX,tmblr.co
+  - DOMAIN-SUFFIX,tradingview.com
   - DOMAIN-SUFFIX,travelchannel.com
+  - DOMAIN-SUFFIX,trello.com
   - DOMAIN-SUFFIX,tripadvisor.com
   - DOMAIN-SUFFIX,truthsocial.com
   - DOMAIN-SUFFIX,trycloudflare.com
@@ -564,6 +585,7 @@ payload:
   - DOMAIN-SUFFIX,vimeocdn.com
   - DOMAIN-SUFFIX,viu.com
   - DOMAIN-SUFFIX,viu.tv
+  - DOMAIN-SUFFIX,vivaldi.com
   - DOMAIN-SUFFIX,vmware.com
   - DOMAIN-SUFFIX,vrv.co
   - DOMAIN-SUFFIX,w.wiki
@@ -594,11 +616,13 @@ payload:
   - DOMAIN-SUFFIX,wikiversity.org
   - DOMAIN-SUFFIX,wikivoyage.org
   - DOMAIN-SUFFIX,wiktionary.org
+  - DOMAIN-SUFFIX,wise.com
   - DOMAIN-SUFFIX,wmfusercontent.org
   - DOMAIN-SUFFIX,wolframalpha.com
   - DOMAIN-SUFFIX,wordpress.com
   - DOMAIN-SUFFIX,wordpress.org
   - DOMAIN-SUFFIX,workers.dev
+  - DOMAIN-SUFFIX,wsj.com
   - DOMAIN-SUFFIX,yahoo.com
   - DOMAIN-SUFFIX,yelp.com
   - DOMAIN-SUFFIX,zdassets.com

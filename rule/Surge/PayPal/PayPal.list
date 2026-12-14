@@ -1,17 +1,18 @@
 # NAME: PayPal
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 10
+# UPDATED: 2026-12-14
+# DOMAIN-SUFFIX: 11
 # DOMAIN-KEYWORD: 1
 # USER-AGENT: 1
-# TOTAL: 12
+# TOTAL: 13
 DOMAIN-SUFFIX,braintreegateway.com
 DOMAIN-SUFFIX,braintreepayments.com
 DOMAIN-SUFFIX,getbraintree.com
 DOMAIN-SUFFIX,hyperwallet.com
 DOMAIN-SUFFIX,joinhoney.com
 DOMAIN-SUFFIX,paidy.com
+DOMAIN-SUFFIX,paypal.com
 DOMAIN-SUFFIX,pypl.com
 DOMAIN-SUFFIX,venmo.com
 DOMAIN-SUFFIX,xoom.com
