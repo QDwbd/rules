@@ -1,10 +1,10 @@
 # NAME: Global
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-15
+# UPDATED: 2026-12-17
 # DOMAIN: 10
-# DOMAIN-SUFFIX: 643
-# TOTAL: 653
+# DOMAIN-SUFFIX: 691
+# TOTAL: 701
 DOMAIN,d1k2us671qcoau.cloudfront.net
 DOMAIN,d1v5ir2lpwr8os.cloudfront.net
 DOMAIN,d22qjgkvxw22r6.cloudfront.net
@@ -15,11 +15,13 @@ DOMAIN,d3o7oi00quuwqu.cloudfront.net
 DOMAIN,dfp6rglgjqszk.cloudfront.net
 DOMAIN,dmqdd6hw24ucf.cloudfront.net
 DOMAIN,repo1.maven.org
+DOMAIN-SUFFIX,1password.com
 DOMAIN-SUFFIX,2o7.net
 DOMAIN-SUFFIX,accuweather.com
 DOMAIN-SUFFIX,acm.org
 DOMAIN-SUFFIX,acrobat.com
 DOMAIN-SUFFIX,addtodropbox.com
+DOMAIN-SUFFIX,adidas.com
 DOMAIN-SUFFIX,adobe-identity.com
 DOMAIN-SUFFIX,adobe-services.com
 DOMAIN-SUFFIX,adobe.com
@@ -78,12 +80,14 @@ DOMAIN-SUFFIX,aliexpress.us
 DOMAIN-SUFFIX,aliimg.com
 DOMAIN-SUFFIX,animalplanet.com
 DOMAIN-SUFFIX,ansible.com
+DOMAIN-SUFFIX,anydesk.com
 DOMAIN-SUFFIX,aol.com
 DOMAIN-SUFFIX,apache.org
 DOMAIN-SUFFIX,apnews.com
 DOMAIN-SUFFIX,apnic.net
 DOMAIN-SUFFIX,apple.tv
 DOMAIN-SUFFIX,archive.org
+DOMAIN-SUFFIX,archlinux.org
 DOMAIN-SUFFIX,arin.net
 DOMAIN-SUFFIX,arkoselabs.com
 DOMAIN-SUFFIX,arxiv.org
@@ -100,11 +104,13 @@ DOMAIN-SUFFIX,bbc.net.uk
 DOMAIN-SUFFIX,bbcfmt.hs.llnwd.net
 DOMAIN-SUFFIX,bbci.co.uk
 DOMAIN-SUFFIX,behance.net
+DOMAIN-SUFFIX,bestbuy.com
 DOMAIN-SUFFIX,bet.com
 DOMAIN-SUFFIX,bidi.net.uk
 DOMAIN-SUFFIX,bitbucket.org
 DOMAIN-SUFFIX,bitget.com
 DOMAIN-SUFFIX,bitmoji.com
+DOMAIN-SUFFIX,bitwarden.com
 DOMAIN-SUFFIX,blogoverflow.com
 DOMAIN-SUFFIX,bloomberg.com
 DOMAIN-SUFFIX,blueskyweb.xyz
@@ -137,6 +143,7 @@ DOMAIN-SUFFIX,cdninstagram.com
 DOMAIN-SUFFIX,cdninstagram.net
 DOMAIN-SUFFIX,cf-ipfs.com
 DOMAIN-SUFFIX,cheapflights.com
+DOMAIN-SUFFIX,chess.com
 DOMAIN-SUFFIX,citrix.com
 DOMAIN-SUFFIX,clickup.com
 DOMAIN-SUFFIX,cloudflare-dns.com
@@ -176,6 +183,7 @@ DOMAIN-SUFFIX,db.tt
 DOMAIN-SUFFIX,debian.org
 DOMAIN-SUFFIX,deezer.com
 DOMAIN-SUFFIX,demdex.net
+DOMAIN-SUFFIX,deviantart.com
 DOMAIN-SUFFIX,digitalocean.com
 DOMAIN-SUFFIX,dis.gd
 DOMAIN-SUFFIX,discord-activities.com
@@ -206,6 +214,7 @@ DOMAIN-SUFFIX,docker.io
 DOMAIN-SUFFIX,docsend.com
 DOMAIN-SUFFIX,doordash.com
 DOMAIN-SUFFIX,downdetector.com
+DOMAIN-SUFFIX,dribbble.com
 DOMAIN-SUFFIX,dropbox-dns.com
 DOMAIN-SUFFIX,dropbox.com
 DOMAIN-SUFFIX,dropbox.tech
@@ -249,11 +258,14 @@ DOMAIN-SUFFIX,ebayimg.com
 DOMAIN-SUFFIX,ebaystatic.com
 DOMAIN-SUFFIX,echocdn.com
 DOMAIN-SUFFIX,echosign.com
+DOMAIN-SUFFIX,economist.com
 DOMAIN-SUFFIX,edgefonts.net
 DOMAIN-SUFFIX,edx.org
 DOMAIN-SUFFIX,elastic.co
 DOMAIN-SUFFIX,etsy.com
 DOMAIN-SUFFIX,etsystatic.com
+DOMAIN-SUFFIX,eventbrite.com
+DOMAIN-SUFFIX,evernote.com
 DOMAIN-SUFFIX,expedia.com
 DOMAIN-SUFFIX,ext-twitch.tv
 DOMAIN-SUFFIX,fandom.com
@@ -266,10 +278,12 @@ DOMAIN-SUFFIX,firefox.com
 DOMAIN-SUFFIX,flickr.com
 DOMAIN-SUFFIX,fly.io
 DOMAIN-SUFFIX,foodnetwork.com
+DOMAIN-SUFFIX,forbes.com
 DOMAIN-SUFFIX,force.com
 DOMAIN-SUFFIX,fotolia.com
 DOMAIN-SUFFIX,freecodecamp.org
 DOMAIN-SUFFIX,friendlycaptcha.com
+DOMAIN-SUFFIX,ft.com
 DOMAIN-SUFFIX,ftcdn.net
 DOMAIN-SUFFIX,funcaptcha.com
 DOMAIN-SUFFIX,gate.io
@@ -282,6 +296,7 @@ DOMAIN-SUFFIX,gitlab.io
 DOMAIN-SUFFIX,gitlab.net
 DOMAIN-SUFFIX,gnu.org
 DOMAIN-SUFFIX,godaddy.com
+DOMAIN-SUFFIX,gofundme.com
 DOMAIN-SUFFIX,goodreads.com
 DOMAIN-SUFFIX,grafana.com
 DOMAIN-SUFFIX,gravatar.com
@@ -302,12 +317,14 @@ DOMAIN-SUFFIX,huluad.com
 DOMAIN-SUFFIX,huluim.com
 DOMAIN-SUFFIX,hulustream.com
 DOMAIN-SUFFIX,iana.org
+DOMAIN-SUFFIX,ibm.com
 DOMAIN-SUFFIX,icann.org
 DOMAIN-SUFFIX,ieee.org
 DOMAIN-SUFFIX,ietf.org
 DOMAIN-SUFFIX,ig.me
 DOMAIN-SUFFIX,igcdn.com
 DOMAIN-SUFFIX,igtv.com
+DOMAIN-SUFFIX,ikea.com
 DOMAIN-SUFFIX,imdb.com
 DOMAIN-SUFFIX,imperva.com
 DOMAIN-SUFFIX,incapsula.com
@@ -320,6 +337,7 @@ DOMAIN-SUFFIX,instagram-engineering.com
 DOMAIN-SUFFIX,instagram.com
 DOMAIN-SUFFIX,instagram.net
 DOMAIN-SUFFIX,instagram.org
+DOMAIN-SUFFIX,intel.com
 DOMAIN-SUFFIX,investigationdiscovery.com
 DOMAIN-SUFFIX,ip-api.com
 DOMAIN-SUFFIX,ipinfo.io
@@ -351,6 +369,7 @@ DOMAIN-SUFFIX,lazada.com.my
 DOMAIN-SUFFIX,lazada.com.ph
 DOMAIN-SUFFIX,lazada.sg
 DOMAIN-SUFFIX,lazada.vn
+DOMAIN-SUFFIX,lego.com
 DOMAIN-SUFFIX,letterboxd.com
 DOMAIN-SUFFIX,licdn-ei.com
 DOMAIN-SUFFIX,licdn.com
@@ -377,6 +396,7 @@ DOMAIN-SUFFIX,marketo.com
 DOMAIN-SUFFIX,mathoverflow.net
 DOMAIN-SUFFIX,mediawiki.org
 DOMAIN-SUFFIX,medium.com
+DOMAIN-SUFFIX,meetup.com
 DOMAIN-SUFFIX,mexc.com
 DOMAIN-SUFFIX,microsoftpersonalcontent.com
 DOMAIN-SUFFIX,miro.com
@@ -391,6 +411,7 @@ DOMAIN-SUFFIX,mtv.com
 DOMAIN-SUFFIX,muscache.com
 DOMAIN-SUFFIX,mysql.com
 DOMAIN-SUFFIX,namecheap.com
+DOMAIN-SUFFIX,nasa.gov
 DOMAIN-SUFFIX,nature.com
 DOMAIN-SUFFIX,naver.com
 DOMAIN-SUFFIX,naver.net
@@ -401,6 +422,7 @@ DOMAIN-SUFFIX,nbcuniversal.com
 DOMAIN-SUFFIX,netlify.com
 DOMAIN-SUFFIX,newrelic.com
 DOMAIN-SUFFIX,nick.com
+DOMAIN-SUFFIX,nike.com
 DOMAIN-SUFFIX,nodeseek.com
 DOMAIN-SUFFIX,notion-static.com
 DOMAIN-SUFFIX,notion.com
@@ -410,6 +432,8 @@ DOMAIN-SUFFIX,notion.so
 DOMAIN-SUFFIX,npm.community
 DOMAIN-SUFFIX,npmjs.com
 DOMAIN-SUFFIX,npmjs.org
+DOMAIN-SUFFIX,npr.org
+DOMAIN-SUFFIX,nvidia.com
 DOMAIN-SUFFIX,nytimes.com
 DOMAIN-SUFFIX,okx.com
 DOMAIN-SUFFIX,omtrdc.net
@@ -432,6 +456,7 @@ DOMAIN-SUFFIX,patreonusercontent.com
 DOMAIN-SUFFIX,peacock.com
 DOMAIN-SUFFIX,peacocktv.com
 DOMAIN-SUFFIX,perimeterx.net
+DOMAIN-SUFFIX,pexels.com
 DOMAIN-SUFFIX,photoshop.com
 DOMAIN-SUFFIX,pin.it
 DOMAIN-SUFFIX,pinimg.com
@@ -450,6 +475,7 @@ DOMAIN-SUFFIX,pinterest.it
 DOMAIN-SUFFIX,pinterest.jp
 DOMAIN-SUFFIX,pinterest.nz
 DOMAIN-SUFFIX,pinterest.ru
+DOMAIN-SUFFIX,pixabay.com
 DOMAIN-SUFFIX,plex.tv
 DOMAIN-SUFFIX,pluto.tv
 DOMAIN-SUFFIX,plutotv.com
@@ -457,6 +483,7 @@ DOMAIN-SUFFIX,pm.me
 DOMAIN-SUFFIX,postgresql.org
 DOMAIN-SUFFIX,priceline.com
 DOMAIN-SUFFIX,prod.hjholdings.tv
+DOMAIN-SUFFIX,producthunt.com
 DOMAIN-SUFFIX,proton.me
 DOMAIN-SUFFIX,protondrive.com
 DOMAIN-SUFFIX,protonmail.com
@@ -469,6 +496,7 @@ DOMAIN-SUFFIX,pxcdn.net
 DOMAIN-SUFFIX,pypi.org
 DOMAIN-SUFFIX,pythonhosted.org
 DOMAIN-SUFFIX,quad9.net
+DOMAIN-SUFFIX,quizlet.com
 DOMAIN-SUFFIX,quora.com
 DOMAIN-SUFFIX,r2.dev
 DOMAIN-SUFFIX,railway.app
@@ -479,6 +507,7 @@ DOMAIN-SUFFIX,redditinc.com
 DOMAIN-SUFFIX,redditmedia.com
 DOMAIN-SUFFIX,redditstatic.com
 DOMAIN-SUFFIX,redditstatus.com
+DOMAIN-SUFFIX,redhat.com
 DOMAIN-SUFFIX,redis.io
 DOMAIN-SUFFIX,render.com
 DOMAIN-SUFFIX,rentalcars.com
@@ -491,11 +520,13 @@ DOMAIN-SUFFIX,rumble.cloud
 DOMAIN-SUFFIX,rumble.com
 DOMAIN-SUFFIX,salesforce.com
 DOMAIN-SUFFIX,salesforcecdn.com
+DOMAIN-SUFFIX,samsung.com
 DOMAIN-SUFFIX,sap.com
 DOMAIN-SUFFIX,sc-cdn.net
 DOMAIN-SUFFIX,scene7.com
 DOMAIN-SUFFIX,sciencechannel.com
 DOMAIN-SUFFIX,sciencedirect.com
+DOMAIN-SUFFIX,scribd.com
 DOMAIN-SUFFIX,serverfault.com
 DOMAIN-SUFFIX,shein.com
 DOMAIN-SUFFIX,shopee.cl
@@ -539,6 +570,7 @@ DOMAIN-SUFFIX,snapkit.com
 DOMAIN-SUFFIX,soundcloud.com
 DOMAIN-SUFFIX,sourceforge.net
 DOMAIN-SUFFIX,sourcehut.org
+DOMAIN-SUFFIX,spacex.com
 DOMAIN-SUFFIX,specs.com
 DOMAIN-SUFFIX,spectacles.com
 DOMAIN-SUFFIX,speedtest.com
@@ -555,22 +587,30 @@ DOMAIN-SUFFIX,stackoverflow.com
 DOMAIN-SUFFIX,stackoverflow.email
 DOMAIN-SUFFIX,stackoverflowteams.com
 DOMAIN-SUFFIX,stacksnippets.net
+DOMAIN-SUFFIX,strava.com
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,substack.com
 DOMAIN-SUFFIX,supabase.co
 DOMAIN-SUFFIX,supabase.com
 DOMAIN-SUFFIX,superuser.com
+DOMAIN-SUFFIX,target.com
+DOMAIN-SUFFIX,teamviewer.com
+DOMAIN-SUFFIX,techcrunch.com
 DOMAIN-SUFFIX,ted.com
 DOMAIN-SUFFIX,telemundo.com
 DOMAIN-SUFFIX,temu.com
 DOMAIN-SUFFIX,terraform.io
+DOMAIN-SUFFIX,tesla.com
 DOMAIN-SUFFIX,theguardian.com
+DOMAIN-SUFFIX,theverge.com
 DOMAIN-SUFFIX,threads.com
 DOMAIN-SUFFIX,threads.net
 DOMAIN-SUFFIX,tidal.com
+DOMAIN-SUFFIX,time.com
 DOMAIN-SUFFIX,timeanddate.com
 DOMAIN-SUFFIX,tlc.com
 DOMAIN-SUFFIX,tmblr.co
+DOMAIN-SUFFIX,todoist.com
 DOMAIN-SUFFIX,tradingview.com
 DOMAIN-SUFFIX,travelchannel.com
 DOMAIN-SUFFIX,trello.com
@@ -600,6 +640,7 @@ DOMAIN-SUFFIX,uberfreight.com
 DOMAIN-SUFFIX,ubuntu.com
 DOMAIN-SUFFIX,udemy.com
 DOMAIN-SUFFIX,unpkg.com
+DOMAIN-SUFFIX,unsplash.com
 DOMAIN-SUFFIX,vercel.app
 DOMAIN-SUFFIX,vercel.com
 DOMAIN-SUFFIX,viber.com
@@ -616,11 +657,14 @@ DOMAIN-SUFFIX,w.wiki
 DOMAIN-SUFFIX,w3.org
 DOMAIN-SUFFIX,w3schools.com
 DOMAIN-SUFFIX,wa.me
+DOMAIN-SUFFIX,walmart.com
 DOMAIN-SUFFIX,warp.plus
+DOMAIN-SUFFIX,washingtonpost.com
 DOMAIN-SUFFIX,weather.com
 DOMAIN-SUFFIX,webex.com
 DOMAIN-SUFFIX,webexcontent.com
 DOMAIN-SUFFIX,webflow.com
+DOMAIN-SUFFIX,webmd.com
 DOMAIN-SUFFIX,whatsapp.com
 DOMAIN-SUFFIX,whatsapp.net
 DOMAIN-SUFFIX,whispersystems.org
@@ -641,6 +685,8 @@ DOMAIN-SUFFIX,wikisource.org
 DOMAIN-SUFFIX,wikiversity.org
 DOMAIN-SUFFIX,wikivoyage.org
 DOMAIN-SUFFIX,wiktionary.org
+DOMAIN-SUFFIX,windy.com
+DOMAIN-SUFFIX,wired.com
 DOMAIN-SUFFIX,wise.com
 DOMAIN-SUFFIX,wix.com
 DOMAIN-SUFFIX,wmfusercontent.org
@@ -650,9 +696,11 @@ DOMAIN-SUFFIX,wordpress.org
 DOMAIN-SUFFIX,workers.dev
 DOMAIN-SUFFIX,wsj.com
 DOMAIN-SUFFIX,yahoo.com
+DOMAIN-SUFFIX,ycombinator.com
 DOMAIN-SUFFIX,yelp.com
 DOMAIN-SUFFIX,zdassets.com
 DOMAIN-SUFFIX,zendesk.com
+DOMAIN-SUFFIX,zillow.com
 DOMAIN-SUFFIX,zoom.com
 DOMAIN-SUFFIX,zoom.us
 DOMAIN-SUFFIX,zoomcrc.com
