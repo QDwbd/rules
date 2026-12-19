@@ -1,7 +1,7 @@
 # NAME: Global
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-18
+# UPDATED: 2026-12-19
 payload:
   - DOMAIN,d1k2us671qcoau.cloudfront.net
   - DOMAIN,d1v5ir2lpwr8os.cloudfront.net
@@ -50,6 +50,9 @@ payload:
   - DOMAIN-SUFFIX,adobestock.com
   - DOMAIN-SUFFIX,adobesunbreak.com
   - DOMAIN-SUFFIX,adobetag.com
+  - DOMAIN-SUFFIX,adorama.com
+  - DOMAIN-SUFFIX,adyen.com
+  - DOMAIN-SUFFIX,affirm.com
   - DOMAIN-SUFFIX,agoda.com
   - DOMAIN-SUFFIX,agoda.net
   - DOMAIN-SUFFIX,airbnb.ca
@@ -107,6 +110,7 @@ payload:
   - DOMAIN-SUFFIX,behance.net
   - DOMAIN-SUFFIX,bestbuy.com
   - DOMAIN-SUFFIX,bet.com
+  - DOMAIN-SUFFIX,bhphotovideo.com
   - DOMAIN-SUFFIX,bidi.net.uk
   - DOMAIN-SUFFIX,bitbucket.org
   - DOMAIN-SUFFIX,bitget.com
@@ -147,6 +151,7 @@ payload:
   - DOMAIN-SUFFIX,cf-ipfs.com
   - DOMAIN-SUFFIX,cheapflights.com
   - DOMAIN-SUFFIX,chess.com
+  - DOMAIN-SUFFIX,chewy.com
   - DOMAIN-SUFFIX,citrix.com
   - DOMAIN-SUFFIX,clickup.com
   - DOMAIN-SUFFIX,cloudflare-dns.com
@@ -172,6 +177,7 @@ payload:
   - DOMAIN-SUFFIX,comedycentral.com
   - DOMAIN-SUFFIX,compose-spec.io
   - DOMAIN-SUFFIX,confluence.com
+  - DOMAIN-SUFFIX,costco.com
   - DOMAIN-SUFFIX,coursera.org
   - DOMAIN-SUFFIX,crates.io
   - DOMAIN-SUFFIX,creativecloud.com
@@ -293,6 +299,7 @@ payload:
   - DOMAIN-SUFFIX,ft.com
   - DOMAIN-SUFFIX,ftcdn.net
   - DOMAIN-SUFFIX,funcaptcha.com
+  - DOMAIN-SUFFIX,gap.com
   - DOMAIN-SUFFIX,gate.io
   - DOMAIN-SUFFIX,genius.com
   - DOMAIN-SUFFIX,getdropbox.com
@@ -315,6 +322,8 @@ payload:
   - DOMAIN-SUFFIX,hgtv.com
   - DOMAIN-SUFFIX,hilton.com
   - DOMAIN-SUFFIX,hjholdings.jp
+  - DOMAIN-SUFFIX,hm.com
+  - DOMAIN-SUFFIX,homedepot.com
   - DOMAIN-SUFFIX,hotels.com
   - DOMAIN-SUFFIX,hotelscombined.com
   - DOMAIN-SUFFIX,hubspot.com
@@ -368,6 +377,7 @@ payload:
   - DOMAIN-SUFFIX,khanacademy.org
   - DOMAIN-SUFFIX,kick.com
   - DOMAIN-SUFFIX,kickstarter.com
+  - DOMAIN-SUFFIX,klarna.com
   - DOMAIN-SUFFIX,kraken.com
   - DOMAIN-SUFFIX,kubernetes.io
   - DOMAIN-SUFFIX,kucoin.com
@@ -399,8 +409,10 @@ payload:
   - DOMAIN-SUFFIX,live-video.net
   - DOMAIN-SUFFIX,livefilestore.com
   - DOMAIN-SUFFIX,lnkd.in
+  - DOMAIN-SUFFIX,lowes.com
   - DOMAIN-SUFFIX,ltwebstatic.com
   - DOMAIN-SUFFIX,lufthansa.com
+  - DOMAIN-SUFFIX,lululemon.com
   - DOMAIN-SUFFIX,lyft.com
   - DOMAIN-SUFFIX,lynda.com
   - DOMAIN-SUFFIX,macromedia.com
@@ -412,6 +424,7 @@ payload:
   - DOMAIN-SUFFIX,medium.com
   - DOMAIN-SUFFIX,meetup.com
   - DOMAIN-SUFFIX,mexc.com
+  - DOMAIN-SUFFIX,microcenter.com
   - DOMAIN-SUFFIX,microsoftpersonalcontent.com
   - DOMAIN-SUFFIX,miro.com
   - DOMAIN-SUFFIX,mirostatic.com
@@ -434,6 +447,8 @@ payload:
   - DOMAIN-SUFFIX,nbcsports.com
   - DOMAIN-SUFFIX,nbcuniversal.com
   - DOMAIN-SUFFIX,netlify.com
+  - DOMAIN-SUFFIX,newbalance.com
+  - DOMAIN-SUFFIX,newegg.com
   - DOMAIN-SUFFIX,newrelic.com
   - DOMAIN-SUFFIX,nick.com
   - DOMAIN-SUFFIX,nike.com
@@ -467,6 +482,7 @@ payload:
   - DOMAIN-SUFFIX,paramountplus.com
   - DOMAIN-SUFFIX,patreon.com
   - DOMAIN-SUFFIX,patreonusercontent.com
+  - DOMAIN-SUFFIX,payoneer.com
   - DOMAIN-SUFFIX,peacock.com
   - DOMAIN-SUFFIX,peacocktv.com
   - DOMAIN-SUFFIX,perimeterx.net
@@ -504,6 +520,7 @@ payload:
   - DOMAIN-SUFFIX,protonstatus.com
   - DOMAIN-SUFFIX,protonvpn.com
   - DOMAIN-SUFFIX,pstatic.net
+  - DOMAIN-SUFFIX,puma.com
   - DOMAIN-SUFFIX,px-cdn.net
   - DOMAIN-SUFFIX,px-cloud.net
   - DOMAIN-SUFFIX,pxcdn.net
@@ -524,6 +541,7 @@ payload:
   - DOMAIN-SUFFIX,redditstatus.com
   - DOMAIN-SUFFIX,redhat.com
   - DOMAIN-SUFFIX,redis.io
+  - DOMAIN-SUFFIX,rei.com
   - DOMAIN-SUFFIX,render.com
   - DOMAIN-SUFFIX,rentalcars.com
   - DOMAIN-SUFFIX,reuters.com
@@ -563,6 +581,7 @@ payload:
   - DOMAIN-SUFFIX,signal.org
   - DOMAIN-SUFFIX,signalfoundation.org
   - DOMAIN-SUFFIX,singaporeair.com
+  - DOMAIN-SUFFIX,skrill.com
   - DOMAIN-SUFFIX,skyscanner.com
   - DOMAIN-SUFFIX,skyscanner.net
   - DOMAIN-SUFFIX,slack-core.com
@@ -657,6 +676,8 @@ payload:
   - DOMAIN-SUFFIX,uberfreight.com
   - DOMAIN-SUFFIX,ubuntu.com
   - DOMAIN-SUFFIX,udemy.com
+  - DOMAIN-SUFFIX,underarmour.com
+  - DOMAIN-SUFFIX,uniqlo.com
   - DOMAIN-SUFFIX,united.com
   - DOMAIN-SUFFIX,unpkg.com
   - DOMAIN-SUFFIX,unsplash.com
@@ -682,11 +703,13 @@ payload:
   - DOMAIN-SUFFIX,walmart.com
   - DOMAIN-SUFFIX,warp.plus
   - DOMAIN-SUFFIX,washingtonpost.com
+  - DOMAIN-SUFFIX,wayfair.com
   - DOMAIN-SUFFIX,weather.com
   - DOMAIN-SUFFIX,webex.com
   - DOMAIN-SUFFIX,webexcontent.com
   - DOMAIN-SUFFIX,webflow.com
   - DOMAIN-SUFFIX,webmd.com
+  - DOMAIN-SUFFIX,westernunion.com
   - DOMAIN-SUFFIX,whatsapp.com
   - DOMAIN-SUFFIX,whatsapp.net
   - DOMAIN-SUFFIX,whispersystems.org
@@ -720,6 +743,7 @@ payload:
   - DOMAIN-SUFFIX,yahoo.com
   - DOMAIN-SUFFIX,ycombinator.com
   - DOMAIN-SUFFIX,yelp.com
+  - DOMAIN-SUFFIX,zara.com
   - DOMAIN-SUFFIX,zdassets.com
   - DOMAIN-SUFFIX,zendesk.com
   - DOMAIN-SUFFIX,zillow.com
