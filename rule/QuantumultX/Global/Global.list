@@ -1,10 +1,10 @@
 # NAME: Global
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-20
+# UPDATED: 2026-12-21
 # HOST: 10
-# HOST-SUFFIX: 763
-# TOTAL: 773
+# HOST-SUFFIX: 787
+# TOTAL: 797
 HOST,d1k2us671qcoau.cloudfront.net,Global
 HOST,d1v5ir2lpwr8os.cloudfront.net,Global
 HOST,d22qjgkvxw22r6.cloudfront.net,Global
@@ -96,12 +96,14 @@ HOST-SUFFIX,archive.org,Global
 HOST-SUFFIX,archlinux.org,Global
 HOST-SUFFIX,arin.net,Global
 HOST-SUFFIX,arkoselabs.com,Global
+HOST-SUFFIX,arstechnica.com,Global
 HOST-SUFFIX,arxiv.org,Global
 HOST-SUFFIX,asana.com,Global
 HOST-SUFFIX,askubuntu.com,Global
 HOST-SUFFIX,atlassian.com,Global
 HOST-SUFFIX,atlassian.net,Global
 HOST-SUFFIX,babbel.com,Global
+HOST-SUFFIX,backblaze.com,Global
 HOST-SUFFIX,bandcamp.com,Global
 HOST-SUFFIX,bbc.co,Global
 HOST-SUFFIX,bbc.co.uk,Global
@@ -116,8 +118,10 @@ HOST-SUFFIX,bet.com,Global
 HOST-SUFFIX,bhphotovideo.com,Global
 HOST-SUFFIX,bidi.net.uk,Global
 HOST-SUFFIX,bitbucket.org,Global
+HOST-SUFFIX,bitfinex.com,Global
 HOST-SUFFIX,bitget.com,Global
 HOST-SUFFIX,bitmoji.com,Global
+HOST-SUFFIX,bitstamp.net,Global
 HOST-SUFFIX,bitwarden.com,Global
 HOST-SUFFIX,blogoverflow.com,Global
 HOST-SUFFIX,bloomberg.com,Global
@@ -137,6 +141,7 @@ HOST-SUFFIX,bstatic.com,Global
 HOST-SUFFIX,bumble.com,Global
 HOST-SUFFIX,bunny.net,Global
 HOST-SUFFIX,businesscatalyst.com,Global
+HOST-SUFFIX,businessinsider.com,Global
 HOST-SUFFIX,bybit.com,Global
 HOST-SUFFIX,calm.com,Global
 HOST-SUFFIX,canva-apps.com,Global
@@ -156,8 +161,10 @@ HOST-SUFFIX,cdninstagram.com,Global
 HOST-SUFFIX,cdninstagram.net,Global
 HOST-SUFFIX,cf-ipfs.com,Global
 HOST-SUFFIX,cheapflights.com,Global
+HOST-SUFFIX,chegg.com,Global
 HOST-SUFFIX,chess.com,Global
 HOST-SUFFIX,chewy.com,Global
+HOST-SUFFIX,circleci.com,Global
 HOST-SUFFIX,citrix.com,Global
 HOST-SUFFIX,clickup.com,Global
 HOST-SUFFIX,cloudflare-dns.com,Global
@@ -188,6 +195,7 @@ HOST-SUFFIX,coursera.org,Global
 HOST-SUFFIX,crates.io,Global
 HOST-SUFFIX,creativecloud.com,Global
 HOST-SUFFIX,creativesdk.com,Global
+HOST-SUFFIX,crunchbase.com,Global
 HOST-SUFFIX,crunchyroll.com,Global
 HOST-SUFFIX,dailymotion.com,Global
 HOST-SUFFIX,datadoghq.com,Global
@@ -281,6 +289,7 @@ HOST-SUFFIX,edgefonts.net,Global
 HOST-SUFFIX,edx.org,Global
 HOST-SUFFIX,elastic.co,Global
 HOST-SUFFIX,emirates.com,Global
+HOST-SUFFIX,engadget.com,Global
 HOST-SUFFIX,etsy.com,Global
 HOST-SUFFIX,etsystatic.com,Global
 HOST-SUFFIX,eventbrite.com,Global
@@ -296,6 +305,7 @@ HOST-SUFFIX,figma.site,Global
 HOST-SUFFIX,figmaweave.com,Global
 HOST-SUFFIX,firefox.com,Global
 HOST-SUFFIX,fitbit.com,Global
+HOST-SUFFIX,fiverr.com,Global
 HOST-SUFFIX,flickr.com,Global
 HOST-SUFFIX,fly.io,Global
 HOST-SUFFIX,foodnetwork.com,Global
@@ -304,6 +314,7 @@ HOST-SUFFIX,forbes.com,Global
 HOST-SUFFIX,force.com,Global
 HOST-SUFFIX,fotolia.com,Global
 HOST-SUFFIX,freecodecamp.org,Global
+HOST-SUFFIX,freelancer.com,Global
 HOST-SUFFIX,friendlycaptcha.com,Global
 HOST-SUFFIX,ft.com,Global
 HOST-SUFFIX,ftcdn.net,Global
@@ -311,6 +322,7 @@ HOST-SUFFIX,funcaptcha.com,Global
 HOST-SUFFIX,gap.com,Global
 HOST-SUFFIX,garmin.com,Global
 HOST-SUFFIX,gate.io,Global
+HOST-SUFFIX,gemini.com,Global
 HOST-SUFFIX,genius.com,Global
 HOST-SUFFIX,getdropbox.com,Global
 HOST-SUFFIX,git-scm.com,Global
@@ -318,6 +330,7 @@ HOST-SUFFIX,gitlab-static.net,Global
 HOST-SUFFIX,gitlab.com,Global
 HOST-SUFFIX,gitlab.io,Global
 HOST-SUFFIX,gitlab.net,Global
+HOST-SUFFIX,glassdoor.com,Global
 HOST-SUFFIX,gnu.org,Global
 HOST-SUFFIX,godaddy.com,Global
 HOST-SUFFIX,gofundme.com,Global
@@ -349,10 +362,12 @@ HOST-SUFFIX,hulu.tv,Global
 HOST-SUFFIX,huluad.com,Global
 HOST-SUFFIX,huluim.com,Global
 HOST-SUFFIX,hulustream.com,Global
+HOST-SUFFIX,huobi.com,Global
 HOST-SUFFIX,hyatt.com,Global
 HOST-SUFFIX,iana.org,Global
 HOST-SUFFIX,ibm.com,Global
 HOST-SUFFIX,icann.org,Global
+HOST-SUFFIX,idrive.com,Global
 HOST-SUFFIX,ieee.org,Global
 HOST-SUFFIX,ietf.org,Global
 HOST-SUFFIX,ig.me,Global
@@ -377,6 +392,7 @@ HOST-SUFFIX,investigationdiscovery.com,Global
 HOST-SUFFIX,ip-api.com,Global
 HOST-SUFFIX,ipinfo.io,Global
 HOST-SUFFIX,jal.co.jp,Global
+HOST-SUFFIX,jenkins.io,Global
 HOST-SUFFIX,jira.com,Global
 HOST-SUFFIX,jsdelivr.com,Global
 HOST-SUFFIX,jsdelivr.net,Global
@@ -438,9 +454,11 @@ HOST-SUFFIX,marriott.com,Global
 HOST-SUFFIX,masterclass.com,Global
 HOST-SUFFIX,match.com,Global
 HOST-SUFFIX,mathoverflow.net,Global
+HOST-SUFFIX,mediafire.com,Global
 HOST-SUFFIX,mediawiki.org,Global
 HOST-SUFFIX,medium.com,Global
 HOST-SUFFIX,meetup.com,Global
+HOST-SUFFIX,mega.nz,Global
 HOST-SUFFIX,memrise.com,Global
 HOST-SUFFIX,mexc.com,Global
 HOST-SUFFIX,microcenter.com,Global
@@ -500,12 +518,14 @@ HOST-SUFFIX,oraclecloud.com,Global
 HOST-SUFFIX,ouraring.com,Global
 HOST-SUFFIX,packagist.org,Global
 HOST-SUFFIX,pages.dev,Global
+HOST-SUFFIX,pandora.com,Global
 HOST-SUFFIX,paramount.com,Global
 HOST-SUFFIX,paramountnetwork.com,Global
 HOST-SUFFIX,paramountplus.com,Global
 HOST-SUFFIX,patreon.com,Global
 HOST-SUFFIX,patreonusercontent.com,Global
 HOST-SUFFIX,payoneer.com,Global
+HOST-SUFFIX,pcloud.com,Global
 HOST-SUFFIX,peacock.com,Global
 HOST-SUFFIX,peacocktv.com,Global
 HOST-SUFFIX,perimeterx.net,Global
@@ -653,6 +673,7 @@ HOST-SUFFIX,substack.com,Global
 HOST-SUFFIX,supabase.co,Global
 HOST-SUFFIX,supabase.com,Global
 HOST-SUFFIX,superuser.com,Global
+HOST-SUFFIX,sync.com,Global
 HOST-SUFFIX,target.com,Global
 HOST-SUFFIX,teamviewer.com,Global
 HOST-SUFFIX,techcrunch.com,Global
@@ -672,6 +693,7 @@ HOST-SUFFIX,tinder.com,Global
 HOST-SUFFIX,tlc.com,Global
 HOST-SUFFIX,tmblr.co,Global
 HOST-SUFFIX,todoist.com,Global
+HOST-SUFFIX,toptal.com,Global
 HOST-SUFFIX,tradingview.com,Global
 HOST-SUFFIX,travelchannel.com,Global
 HOST-SUFFIX,trello.com,Global
@@ -707,6 +729,7 @@ HOST-SUFFIX,united.com,Global
 HOST-SUFFIX,unpkg.com,Global
 HOST-SUFFIX,unsplash.com,Global
 HOST-SUFFIX,ups.com,Global
+HOST-SUFFIX,upwork.com,Global
 HOST-SUFFIX,usps.com,Global
 HOST-SUFFIX,vercel.app,Global
 HOST-SUFFIX,vercel.com,Global
@@ -735,6 +758,7 @@ HOST-SUFFIX,webexcontent.com,Global
 HOST-SUFFIX,webflow.com,Global
 HOST-SUFFIX,webmd.com,Global
 HOST-SUFFIX,westernunion.com,Global
+HOST-SUFFIX,wetransfer.com,Global
 HOST-SUFFIX,whatsapp.com,Global
 HOST-SUFFIX,whatsapp.net,Global
 HOST-SUFFIX,whispersystems.org,Global
