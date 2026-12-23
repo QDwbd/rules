@@ -1,9 +1,9 @@
 # NAME: ChinaMax_Domain
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-11
-# DOMAIN-SUFFIX: 424
-# TOTAL: 424
+# UPDATED: 2026-12-23
+# DOMAIN-SUFFIX: 422
+# TOTAL: 422
 DOMAIN-SUFFIX,01.ai
 DOMAIN-SUFFIX,01zhuanche.com
 DOMAIN-SUFFIX,100.me
@@ -344,7 +344,6 @@ DOMAIN-SUFFIX,tenpay.com
 DOMAIN-SUFFIX,thecover.cn
 DOMAIN-SUFFIX,thepaper.cn
 DOMAIN-SUFFIX,tiangong.cn
-DOMAIN-SUFFIX,tianya.cn
 DOMAIN-SUFFIX,tmall.com
 DOMAIN-SUFFIX,tmtpost.com
 DOMAIN-SUFFIX,tongcheng.com
@@ -364,7 +363,6 @@ DOMAIN-SUFFIX,vip.com
 DOMAIN-SUFFIX,vipshop.com
 DOMAIN-SUFFIX,vipstatic.com
 DOMAIN-SUFFIX,vivo.com
-DOMAIN-SUFFIX,volcanoengine.com
 DOMAIN-SUFFIX,volcengine.com
 DOMAIN-SUFFIX,wallstreetcn.com
 DOMAIN-SUFFIX,walmart.com.cn

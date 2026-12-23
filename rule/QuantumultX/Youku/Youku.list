@@ -1,11 +1,10 @@
 # NAME: Youku
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-03
-# HOST-SUFFIX: 8
-# TOTAL: 8
+# UPDATED: 2026-12-23
+# HOST-SUFFIX: 7
+# TOTAL: 7
 HOST-SUFFIX,laifeng.com,Youku
-HOST-SUFFIX,laiwantv.com,Youku
 HOST-SUFFIX,paike.com,Youku
 HOST-SUFFIX,soku.com,Youku
 HOST-SUFFIX,tudou.com,Youku

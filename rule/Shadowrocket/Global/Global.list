@@ -3,8 +3,8 @@
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-23
 # DOMAIN: 10
-# DOMAIN-SUFFIX: 835
-# TOTAL: 845
+# DOMAIN-SUFFIX: 832
+# TOTAL: 842
 DOMAIN,d1k2us671qcoau.cloudfront.net
 DOMAIN,d1v5ir2lpwr8os.cloudfront.net
 DOMAIN,d22qjgkvxw22r6.cloudfront.net
@@ -33,7 +33,6 @@ DOMAIN-SUFFIX,adobe.net
 DOMAIN-SUFFIX,adobeaemcloud.com
 DOMAIN-SUFFIX,adobeaemcloud.net
 DOMAIN-SUFFIX,adobecc.com
-DOMAIN-SUFFIX,adobecce.com
 DOMAIN-SUFFIX,adobecces.com
 DOMAIN-SUFFIX,adobeccstatic.com
 DOMAIN-SUFFIX,adobedc.net
@@ -392,8 +391,6 @@ DOMAIN-SUFFIX,idrive.com
 DOMAIN-SUFFIX,ieee.org
 DOMAIN-SUFFIX,ietf.org
 DOMAIN-SUFFIX,ig.me
-DOMAIN-SUFFIX,igcdn.com
-DOMAIN-SUFFIX,igtv.com
 DOMAIN-SUFFIX,ihg.com
 DOMAIN-SUFFIX,ikea.com
 DOMAIN-SUFFIX,imdb.com

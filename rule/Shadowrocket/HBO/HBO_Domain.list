@@ -1,12 +1,11 @@
 # NAME: HBO_Domain
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 20
-# TOTAL: 20
+# UPDATED: 2026-12-23
+# DOMAIN-SUFFIX: 19
+# TOTAL: 19
 DOMAIN-SUFFIX,cinemax.com
 DOMAIN-SUFFIX,discomax.com
-DOMAIN-SUFFIX,forthethrone.com
 DOMAIN-SUFFIX,hbo.com
 DOMAIN-SUFFIX,hboasia.com
 DOMAIN-SUFFIX,hbogo.co.th

@@ -1,7 +1,7 @@
 # NAME: Amazon
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-10
+# UPDATED: 2026-12-23
 # NOTE: USER-AGENT rules are not supported by Clash and were dropped (1).
 payload:
   - DOMAIN-SUFFIX,6pm.com
@@ -34,7 +34,6 @@ payload:
   - DOMAIN-SUFFIX,eero.com
   - DOMAIN-SUFFIX,imdb.to
   - DOMAIN-SUFFIX,kindle.cn
-  - DOMAIN-SUFFIX,kindle.co.jp
   - DOMAIN-SUFFIX,kindle.co.uk
   - DOMAIN-SUFFIX,kindle.com
   - DOMAIN-SUFFIX,kindle.de

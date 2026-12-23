@@ -31,7 +31,6 @@ payload:
   - DOMAIN-SUFFIX,adobeaemcloud.com
   - DOMAIN-SUFFIX,adobeaemcloud.net
   - DOMAIN-SUFFIX,adobecc.com
-  - DOMAIN-SUFFIX,adobecce.com
   - DOMAIN-SUFFIX,adobecces.com
   - DOMAIN-SUFFIX,adobeccstatic.com
   - DOMAIN-SUFFIX,adobedc.net
@@ -390,8 +389,6 @@ payload:
   - DOMAIN-SUFFIX,ieee.org
   - DOMAIN-SUFFIX,ietf.org
   - DOMAIN-SUFFIX,ig.me
-  - DOMAIN-SUFFIX,igcdn.com
-  - DOMAIN-SUFFIX,igtv.com
   - DOMAIN-SUFFIX,ihg.com
   - DOMAIN-SUFFIX,ikea.com
   - DOMAIN-SUFFIX,imdb.com

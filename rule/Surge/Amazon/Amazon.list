@@ -1,11 +1,11 @@
 # NAME: Amazon
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-10
-# DOMAIN-SUFFIX: 54
+# UPDATED: 2026-12-23
+# DOMAIN-SUFFIX: 53
 # DOMAIN-KEYWORD: 2
 # USER-AGENT: 1
-# TOTAL: 57
+# TOTAL: 56
 DOMAIN-SUFFIX,6pm.com
 DOMAIN-SUFFIX,a.co
 DOMAIN-SUFFIX,a2z.com
@@ -36,7 +36,6 @@ DOMAIN-SUFFIX,boxofficemojo.com
 DOMAIN-SUFFIX,eero.com
 DOMAIN-SUFFIX,imdb.to
 DOMAIN-SUFFIX,kindle.cn
-DOMAIN-SUFFIX,kindle.co.jp
 DOMAIN-SUFFIX,kindle.co.uk
 DOMAIN-SUFFIX,kindle.com
 DOMAIN-SUFFIX,kindle.de

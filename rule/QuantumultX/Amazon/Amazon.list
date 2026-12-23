@@ -1,11 +1,11 @@
 # NAME: Amazon
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-10
-# HOST-SUFFIX: 54
+# UPDATED: 2026-12-23
+# HOST-SUFFIX: 53
 # HOST-KEYWORD: 2
 # USER-AGENT: 1
-# TOTAL: 57
+# TOTAL: 56
 HOST-SUFFIX,6pm.com,Amazon
 HOST-SUFFIX,a.co,Amazon
 HOST-SUFFIX,a2z.com,Amazon
@@ -36,7 +36,6 @@ HOST-SUFFIX,boxofficemojo.com,Amazon
 HOST-SUFFIX,eero.com,Amazon
 HOST-SUFFIX,imdb.to,Amazon
 HOST-SUFFIX,kindle.cn,Amazon
-HOST-SUFFIX,kindle.co.jp,Amazon
 HOST-SUFFIX,kindle.co.uk,Amazon
 HOST-SUFFIX,kindle.com,Amazon
 HOST-SUFFIX,kindle.de,Amazon

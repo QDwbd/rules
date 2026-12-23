@@ -3,8 +3,8 @@
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-23
 # HOST: 10
-# HOST-SUFFIX: 835
-# TOTAL: 845
+# HOST-SUFFIX: 832
+# TOTAL: 842
 HOST,d1k2us671qcoau.cloudfront.net,Global
 HOST,d1v5ir2lpwr8os.cloudfront.net,Global
 HOST,d22qjgkvxw22r6.cloudfront.net,Global
@@ -33,7 +33,6 @@ HOST-SUFFIX,adobe.net,Global
 HOST-SUFFIX,adobeaemcloud.com,Global
 HOST-SUFFIX,adobeaemcloud.net,Global
 HOST-SUFFIX,adobecc.com,Global
-HOST-SUFFIX,adobecce.com,Global
 HOST-SUFFIX,adobecces.com,Global
 HOST-SUFFIX,adobeccstatic.com,Global
 HOST-SUFFIX,adobedc.net,Global
@@ -392,8 +391,6 @@ HOST-SUFFIX,idrive.com,Global
 HOST-SUFFIX,ieee.org,Global
 HOST-SUFFIX,ietf.org,Global
 HOST-SUFFIX,ig.me,Global
-HOST-SUFFIX,igcdn.com,Global
-HOST-SUFFIX,igtv.com,Global
 HOST-SUFFIX,ihg.com,Global
 HOST-SUFFIX,ikea.com,Global
 HOST-SUFFIX,imdb.com,Global
