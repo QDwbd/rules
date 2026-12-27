@@ -2,12 +2,13 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# HOST-SUFFIX: 19
+# HOST-SUFFIX: 20
 # HOST-KEYWORD: 7
 # IP-CIDR: 13
 # USER-AGENT: 23
-# TOTAL: 62
+# TOTAL: 63
 HOST-SUFFIX,aaplimg.com,Apple
+HOST-SUFFIX,apple,Apple
 HOST-SUFFIX,apple-cloudkit.com,Apple
 HOST-SUFFIX,apple-dns.net,Apple
 HOST-SUFFIX,apple.co,Apple

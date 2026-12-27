@@ -2,12 +2,13 @@
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
 # UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 19
+# DOMAIN-SUFFIX: 20
 # DOMAIN-KEYWORD: 7
 # IP-CIDR: 13
 # USER-AGENT: 23
-# TOTAL: 62
+# TOTAL: 63
 DOMAIN-SUFFIX,aaplimg.com
+DOMAIN-SUFFIX,apple
 DOMAIN-SUFFIX,apple-cloudkit.com
 DOMAIN-SUFFIX,apple-dns.net
 DOMAIN-SUFFIX,apple.co
