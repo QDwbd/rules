@@ -1,7 +1,7 @@
 # NAME: ChinaMax
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-23
+# UPDATED: 2026-12-27
 payload:
   - DOMAIN-SUFFIX,01.ai
   - DOMAIN-SUFFIX,01zhuanche.com
@@ -304,6 +304,7 @@ payload:
   - DOMAIN-SUFFIX,qyer.com
   - DOMAIN-SUFFIX,rt-mart.com.cn
   - DOMAIN-SUFFIX,samsclub.cn
+  - DOMAIN-SUFFIX,seagm.com
   - DOMAIN-SUFFIX,sensenova.cn
   - DOMAIN-SUFFIX,sensetime.com
   - DOMAIN-SUFFIX,servicewechat.com

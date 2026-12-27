@@ -1,9 +1,9 @@
 # NAME: ChinaMax_Domain
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-23
-# DOMAIN-SUFFIX: 422
-# TOTAL: 422
+# UPDATED: 2026-12-27
+# DOMAIN-SUFFIX: 423
+# TOTAL: 423
 DOMAIN-SUFFIX,01.ai
 DOMAIN-SUFFIX,01zhuanche.com
 DOMAIN-SUFFIX,100.me
@@ -305,6 +305,7 @@ DOMAIN-SUFFIX,qwen.ai
 DOMAIN-SUFFIX,qyer.com
 DOMAIN-SUFFIX,rt-mart.com.cn
 DOMAIN-SUFFIX,samsclub.cn
+DOMAIN-SUFFIX,seagm.com
 DOMAIN-SUFFIX,sensenova.cn
 DOMAIN-SUFFIX,sensetime.com
 DOMAIN-SUFFIX,servicewechat.com
