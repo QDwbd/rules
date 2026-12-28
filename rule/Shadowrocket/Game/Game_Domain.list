@@ -1,9 +1,9 @@
 # NAME: Game_Domain
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-03
-# DOMAIN-SUFFIX: 33
-# TOTAL: 33
+# UPDATED: 2026-12-28
+# DOMAIN-SUFFIX: 34
+# TOTAL: 34
 DOMAIN-SUFFIX,2k.com
 DOMAIN-SUFFIX,activision.com
 DOMAIN-SUFFIX,battle.net
@@ -33,6 +33,7 @@ DOMAIN-SUFFIX,rockstargames.com
 DOMAIN-SUFFIX,ubi.com
 DOMAIN-SUFFIX,ubisoft.com
 DOMAIN-SUFFIX,uplay.com
+DOMAIN-SUFFIX,valorant.com
 DOMAIN-SUFFIX,warframe.com
 DOMAIN-SUFFIX,wargaming.net
 DOMAIN-SUFFIX,xbox.com

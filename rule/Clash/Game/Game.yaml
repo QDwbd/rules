@@ -1,7 +1,7 @@
 # NAME: Game
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-03
+# UPDATED: 2026-12-28
 payload:
   - DOMAIN-SUFFIX,2k.com
   - DOMAIN-SUFFIX,activision.com
@@ -32,6 +32,7 @@ payload:
   - DOMAIN-SUFFIX,ubi.com
   - DOMAIN-SUFFIX,ubisoft.com
   - DOMAIN-SUFFIX,uplay.com
+  - DOMAIN-SUFFIX,valorant.com
   - DOMAIN-SUFFIX,warframe.com
   - DOMAIN-SUFFIX,wargaming.net
   - DOMAIN-SUFFIX,xbox.com
