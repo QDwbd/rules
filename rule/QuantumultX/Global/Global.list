@@ -1,10 +1,10 @@
 # NAME: Global
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-28
+# UPDATED: 2026-12-29
 # HOST: 10
-# HOST-SUFFIX: 943
-# TOTAL: 953
+# HOST-SUFFIX: 963
+# TOTAL: 973
 HOST,d1k2us671qcoau.cloudfront.net,Global
 HOST,d1v5ir2lpwr8os.cloudfront.net,Global
 HOST,d22qjgkvxw22r6.cloudfront.net,Global
@@ -18,6 +18,7 @@ HOST,repo1.maven.org,Global
 HOST-SUFFIX,1password.com,Global
 HOST-SUFFIX,2o7.net,Global
 HOST-SUFFIX,500px.com,Global
+HOST-SUFFIX,99designs.com,Global
 HOST-SUFFIX,aa.com,Global
 HOST-SUFFIX,accuweather.com,Global
 HOST-SUFFIX,acm.org,Global
@@ -92,6 +93,7 @@ HOST-SUFFIX,ana.co.jp,Global
 HOST-SUFFIX,ancestry.com,Global
 HOST-SUFFIX,anilist.co,Global
 HOST-SUFFIX,animalplanet.com,Global
+HOST-SUFFIX,ankiweb.net,Global
 HOST-SUFFIX,ansible.com,Global
 HOST-SUFFIX,anydesk.com,Global
 HOST-SUFFIX,aol.com,Global
@@ -160,10 +162,12 @@ HOST-SUFFIX,bumble.com,Global
 HOST-SUFFIX,bunny.net,Global
 HOST-SUFFIX,businesscatalyst.com,Global
 HOST-SUFFIX,businessinsider.com,Global
+HOST-SUFFIX,busuu.com,Global
 HOST-SUFFIX,buzzfeed.com,Global
 HOST-SUFFIX,bybit.com,Global
 HOST-SUFFIX,calendly.com,Global
 HOST-SUFFIX,calm.com,Global
+HOST-SUFFIX,cambly.com,Global
 HOST-SUFFIX,canva-apps.com,Global
 HOST-SUFFIX,canva.com,Global
 HOST-SUFFIX,capcut.com,Global
@@ -328,6 +332,7 @@ HOST-SUFFIX,edx.org,Global
 HOST-SUFFIX,elastic.co,Global
 HOST-SUFFIX,emirates.com,Global
 HOST-SUFFIX,engadget.com,Global
+HOST-SUFFIX,envato.com,Global
 HOST-SUFFIX,espn.com,Global
 HOST-SUFFIX,etrade.com,Global
 HOST-SUFFIX,etsy.com,Global
@@ -349,9 +354,11 @@ HOST-SUFFIX,figmaweave.com,Global
 HOST-SUFFIX,firefox.com,Global
 HOST-SUFFIX,fitbit.com,Global
 HOST-SUFFIX,fiverr.com,Global
+HOST-SUFFIX,flaticon.com,Global
 HOST-SUFFIX,flickr.com,Global
 HOST-SUFFIX,floatplane.com,Global
 HOST-SUFFIX,fly.io,Global
+HOST-SUFFIX,fontawesome.com,Global
 HOST-SUFFIX,foodnetwork.com,Global
 HOST-SUFFIX,foodpanda.com,Global
 HOST-SUFFIX,forbes.com,Global
@@ -375,6 +382,7 @@ HOST-SUFFIX,gate.io,Global
 HOST-SUFFIX,gemini.com,Global
 HOST-SUFFIX,genius.com,Global
 HOST-SUFFIX,getdropbox.com,Global
+HOST-SUFFIX,gettyimages.com,Global
 HOST-SUFFIX,giphy.com,Global
 HOST-SUFFIX,git-scm.com,Global
 HOST-SUFFIX,gitbook.com,Global
@@ -428,6 +436,7 @@ HOST-SUFFIX,hyatt.com,Global
 HOST-SUFFIX,iana.org,Global
 HOST-SUFFIX,ibm.com,Global
 HOST-SUFFIX,icann.org,Global
+HOST-SUFFIX,icons8.com,Global
 HOST-SUFFIX,idrive.com,Global
 HOST-SUFFIX,ieee.org,Global
 HOST-SUFFIX,ietf.org,Global
@@ -452,8 +461,11 @@ HOST-SUFFIX,instagram.org,Global
 HOST-SUFFIX,intel.com,Global
 HOST-SUFFIX,intercom.com,Global
 HOST-SUFFIX,investigationdiscovery.com,Global
+HOST-SUFFIX,invisionapp.com,Global
 HOST-SUFFIX,ip-api.com,Global
 HOST-SUFFIX,ipinfo.io,Global
+HOST-SUFFIX,istockphoto.com,Global
+HOST-SUFFIX,italki.com,Global
 HOST-SUFFIX,itv.com,Global
 HOST-SUFFIX,jal.co.jp,Global
 HOST-SUFFIX,jenkins.io,Global
@@ -512,6 +524,7 @@ HOST-SUFFIX,linode.com,Global
 HOST-SUFFIX,live-video.net,Global
 HOST-SUFFIX,livefilestore.com,Global
 HOST-SUFFIX,lnkd.in,Global
+HOST-SUFFIX,logseq.com,Global
 HOST-SUFFIX,lonelyplanet.com,Global
 HOST-SUFFIX,loom.com,Global
 HOST-SUFFIX,lowes.com,Global
@@ -557,6 +570,7 @@ HOST-SUFFIX,msnbc.com,Global
 HOST-SUFFIX,mtcaptcha.com,Global
 HOST-SUFFIX,mtv.com,Global
 HOST-SUFFIX,mubi.com,Global
+HOST-SUFFIX,mural.co,Global
 HOST-SUFFIX,muscache.com,Global
 HOST-SUFFIX,myanimelist.net,Global
 HOST-SUFFIX,myfitnesspal.com,Global
@@ -658,6 +672,7 @@ HOST-SUFFIX,polygon.com,Global
 HOST-SUFFIX,pornhub.com,Global
 HOST-SUFFIX,postgresql.org,Global
 HOST-SUFFIX,postman.com,Global
+HOST-SUFFIX,preply.com,Global
 HOST-SUFFIX,priceline.com,Global
 HOST-SUFFIX,prod.hjholdings.tv,Global
 HOST-SUFFIX,producthunt.com,Global
@@ -697,8 +712,10 @@ HOST-SUFFIX,resy.com,Global
 HOST-SUFFIX,reuters.com,Global
 HOST-SUFFIX,revolut.com,Global
 HOST-SUFFIX,ripe.net,Global
+HOST-SUFFIX,roamresearch.com,Global
 HOST-SUFFIX,robinhood.com,Global
 HOST-SUFFIX,rockpapershotgun.com,Global
+HOST-SUFFIX,rosettastone.com,Global
 HOST-SUFFIX,rottentomatoes.com,Global
 HOST-SUFFIX,rubygems.org,Global
 HOST-SUFFIX,rumble.cloud,Global
@@ -740,6 +757,7 @@ HOST-SUFFIX,signalfoundation.org,Global
 HOST-SUFFIX,simkl.com,Global
 HOST-SUFFIX,singaporeair.com,Global
 HOST-SUFFIX,siriusxm.com,Global
+HOST-SUFFIX,sketch.com,Global
 HOST-SUFFIX,skillshare.com,Global
 HOST-SUFFIX,skrill.com,Global
 HOST-SUFFIX,sky.com,Global
@@ -818,6 +836,7 @@ HOST-SUFFIX,tesla.com,Global
 HOST-SUFFIX,theathletic.com,Global
 HOST-SUFFIX,theatlantic.com,Global
 HOST-SUFFIX,theguardian.com,Global
+HOST-SUFFIX,thenounproject.com,Global
 HOST-SUFFIX,theverge.com,Global
 HOST-SUFFIX,threads.com,Global
 HOST-SUFFIX,threads.net,Global
@@ -950,6 +969,7 @@ HOST-SUFFIX,zara.com,Global
 HOST-SUFFIX,zdassets.com,Global
 HOST-SUFFIX,zellepay.com,Global
 HOST-SUFFIX,zendesk.com,Global
+HOST-SUFFIX,zeplin.io,Global
 HOST-SUFFIX,zillow.com,Global
 HOST-SUFFIX,ziprecruiter.com,Global
 HOST-SUFFIX,zomato.com,Global

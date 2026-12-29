@@ -1,7 +1,7 @@
 # NAME: Global
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-28
+# UPDATED: 2026-12-29
 payload:
   - DOMAIN,d1k2us671qcoau.cloudfront.net
   - DOMAIN,d1v5ir2lpwr8os.cloudfront.net
@@ -16,6 +16,7 @@ payload:
   - DOMAIN-SUFFIX,1password.com
   - DOMAIN-SUFFIX,2o7.net
   - DOMAIN-SUFFIX,500px.com
+  - DOMAIN-SUFFIX,99designs.com
   - DOMAIN-SUFFIX,aa.com
   - DOMAIN-SUFFIX,accuweather.com
   - DOMAIN-SUFFIX,acm.org
@@ -90,6 +91,7 @@ payload:
   - DOMAIN-SUFFIX,ancestry.com
   - DOMAIN-SUFFIX,anilist.co
   - DOMAIN-SUFFIX,animalplanet.com
+  - DOMAIN-SUFFIX,ankiweb.net
   - DOMAIN-SUFFIX,ansible.com
   - DOMAIN-SUFFIX,anydesk.com
   - DOMAIN-SUFFIX,aol.com
@@ -158,10 +160,12 @@ payload:
   - DOMAIN-SUFFIX,bunny.net
   - DOMAIN-SUFFIX,businesscatalyst.com
   - DOMAIN-SUFFIX,businessinsider.com
+  - DOMAIN-SUFFIX,busuu.com
   - DOMAIN-SUFFIX,buzzfeed.com
   - DOMAIN-SUFFIX,bybit.com
   - DOMAIN-SUFFIX,calendly.com
   - DOMAIN-SUFFIX,calm.com
+  - DOMAIN-SUFFIX,cambly.com
   - DOMAIN-SUFFIX,canva-apps.com
   - DOMAIN-SUFFIX,canva.com
   - DOMAIN-SUFFIX,capcut.com
@@ -326,6 +330,7 @@ payload:
   - DOMAIN-SUFFIX,elastic.co
   - DOMAIN-SUFFIX,emirates.com
   - DOMAIN-SUFFIX,engadget.com
+  - DOMAIN-SUFFIX,envato.com
   - DOMAIN-SUFFIX,espn.com
   - DOMAIN-SUFFIX,etrade.com
   - DOMAIN-SUFFIX,etsy.com
@@ -347,9 +352,11 @@ payload:
   - DOMAIN-SUFFIX,firefox.com
   - DOMAIN-SUFFIX,fitbit.com
   - DOMAIN-SUFFIX,fiverr.com
+  - DOMAIN-SUFFIX,flaticon.com
   - DOMAIN-SUFFIX,flickr.com
   - DOMAIN-SUFFIX,floatplane.com
   - DOMAIN-SUFFIX,fly.io
+  - DOMAIN-SUFFIX,fontawesome.com
   - DOMAIN-SUFFIX,foodnetwork.com
   - DOMAIN-SUFFIX,foodpanda.com
   - DOMAIN-SUFFIX,forbes.com
@@ -373,6 +380,7 @@ payload:
   - DOMAIN-SUFFIX,gemini.com
   - DOMAIN-SUFFIX,genius.com
   - DOMAIN-SUFFIX,getdropbox.com
+  - DOMAIN-SUFFIX,gettyimages.com
   - DOMAIN-SUFFIX,giphy.com
   - DOMAIN-SUFFIX,git-scm.com
   - DOMAIN-SUFFIX,gitbook.com
@@ -426,6 +434,7 @@ payload:
   - DOMAIN-SUFFIX,iana.org
   - DOMAIN-SUFFIX,ibm.com
   - DOMAIN-SUFFIX,icann.org
+  - DOMAIN-SUFFIX,icons8.com
   - DOMAIN-SUFFIX,idrive.com
   - DOMAIN-SUFFIX,ieee.org
   - DOMAIN-SUFFIX,ietf.org
@@ -450,8 +459,11 @@ payload:
   - DOMAIN-SUFFIX,intel.com
   - DOMAIN-SUFFIX,intercom.com
   - DOMAIN-SUFFIX,investigationdiscovery.com
+  - DOMAIN-SUFFIX,invisionapp.com
   - DOMAIN-SUFFIX,ip-api.com
   - DOMAIN-SUFFIX,ipinfo.io
+  - DOMAIN-SUFFIX,istockphoto.com
+  - DOMAIN-SUFFIX,italki.com
   - DOMAIN-SUFFIX,itv.com
   - DOMAIN-SUFFIX,jal.co.jp
   - DOMAIN-SUFFIX,jenkins.io
@@ -510,6 +522,7 @@ payload:
   - DOMAIN-SUFFIX,live-video.net
   - DOMAIN-SUFFIX,livefilestore.com
   - DOMAIN-SUFFIX,lnkd.in
+  - DOMAIN-SUFFIX,logseq.com
   - DOMAIN-SUFFIX,lonelyplanet.com
   - DOMAIN-SUFFIX,loom.com
   - DOMAIN-SUFFIX,lowes.com
@@ -555,6 +568,7 @@ payload:
   - DOMAIN-SUFFIX,mtcaptcha.com
   - DOMAIN-SUFFIX,mtv.com
   - DOMAIN-SUFFIX,mubi.com
+  - DOMAIN-SUFFIX,mural.co
   - DOMAIN-SUFFIX,muscache.com
   - DOMAIN-SUFFIX,myanimelist.net
   - DOMAIN-SUFFIX,myfitnesspal.com
@@ -656,6 +670,7 @@ payload:
   - DOMAIN-SUFFIX,pornhub.com
   - DOMAIN-SUFFIX,postgresql.org
   - DOMAIN-SUFFIX,postman.com
+  - DOMAIN-SUFFIX,preply.com
   - DOMAIN-SUFFIX,priceline.com
   - DOMAIN-SUFFIX,prod.hjholdings.tv
   - DOMAIN-SUFFIX,producthunt.com
@@ -695,8 +710,10 @@ payload:
   - DOMAIN-SUFFIX,reuters.com
   - DOMAIN-SUFFIX,revolut.com
   - DOMAIN-SUFFIX,ripe.net
+  - DOMAIN-SUFFIX,roamresearch.com
   - DOMAIN-SUFFIX,robinhood.com
   - DOMAIN-SUFFIX,rockpapershotgun.com
+  - DOMAIN-SUFFIX,rosettastone.com
   - DOMAIN-SUFFIX,rottentomatoes.com
   - DOMAIN-SUFFIX,rubygems.org
   - DOMAIN-SUFFIX,rumble.cloud
@@ -738,6 +755,7 @@ payload:
   - DOMAIN-SUFFIX,simkl.com
   - DOMAIN-SUFFIX,singaporeair.com
   - DOMAIN-SUFFIX,siriusxm.com
+  - DOMAIN-SUFFIX,sketch.com
   - DOMAIN-SUFFIX,skillshare.com
   - DOMAIN-SUFFIX,skrill.com
   - DOMAIN-SUFFIX,sky.com
@@ -816,6 +834,7 @@ payload:
   - DOMAIN-SUFFIX,theathletic.com
   - DOMAIN-SUFFIX,theatlantic.com
   - DOMAIN-SUFFIX,theguardian.com
+  - DOMAIN-SUFFIX,thenounproject.com
   - DOMAIN-SUFFIX,theverge.com
   - DOMAIN-SUFFIX,threads.com
   - DOMAIN-SUFFIX,threads.net
@@ -948,6 +967,7 @@ payload:
   - DOMAIN-SUFFIX,zdassets.com
   - DOMAIN-SUFFIX,zellepay.com
   - DOMAIN-SUFFIX,zendesk.com
+  - DOMAIN-SUFFIX,zeplin.io
   - DOMAIN-SUFFIX,zillow.com
   - DOMAIN-SUFFIX,ziprecruiter.com
   - DOMAIN-SUFFIX,zomato.com
