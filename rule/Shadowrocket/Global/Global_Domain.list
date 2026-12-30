@@ -1,10 +1,10 @@
 # NAME: Global_Domain
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-29
+# UPDATED: 2026-12-30
 # DOMAIN: 10
-# DOMAIN-SUFFIX: 963
-# TOTAL: 973
+# DOMAIN-SUFFIX: 976
+# TOTAL: 986
 DOMAIN,d1k2us671qcoau.cloudfront.net
 DOMAIN,d1v5ir2lpwr8os.cloudfront.net
 DOMAIN,d22qjgkvxw22r6.cloudfront.net
@@ -218,6 +218,8 @@ DOMAIN-SUFFIX,coda.io
 DOMAIN-SUFFIX,codeberg.org
 DOMAIN-SUFFIX,codecademy.com
 DOMAIN-SUFFIX,codecov.io
+DOMAIN-SUFFIX,codepen.io
+DOMAIN-SUFFIX,codesandbox.io
 DOMAIN-SUFFIX,coinbase.com
 DOMAIN-SUFFIX,comedycentral.com
 DOMAIN-SUFFIX,compose-spec.io
@@ -244,6 +246,7 @@ DOMAIN-SUFFIX,deezer.com
 DOMAIN-SUFFIX,deliveroo.com
 DOMAIN-SUFFIX,delta.com
 DOMAIN-SUFFIX,demdex.net
+DOMAIN-SUFFIX,dev.to
 DOMAIN-SUFFIX,deviantart.com
 DOMAIN-SUFFIX,dhl.com
 DOMAIN-SUFFIX,dictionary.com
@@ -375,6 +378,7 @@ DOMAIN-SUFFIX,ftcdn.net
 DOMAIN-SUFFIX,fullstory.com
 DOMAIN-SUFFIX,funcaptcha.com
 DOMAIN-SUFFIX,funimation.com
+DOMAIN-SUFFIX,futurelearn.com
 DOMAIN-SUFFIX,gamespot.com
 DOMAIN-SUFFIX,gap.com
 DOMAIN-SUFFIX,garmin.com
@@ -383,6 +387,7 @@ DOMAIN-SUFFIX,gemini.com
 DOMAIN-SUFFIX,genius.com
 DOMAIN-SUFFIX,getdropbox.com
 DOMAIN-SUFFIX,gettyimages.com
+DOMAIN-SUFFIX,ghost.org
 DOMAIN-SUFFIX,giphy.com
 DOMAIN-SUFFIX,git-scm.com
 DOMAIN-SUFFIX,gitbook.com
@@ -405,11 +410,14 @@ DOMAIN-SUFFIX,groupon.com
 DOMAIN-SUFFIX,grubhub.com
 DOMAIN-SUFFIX,gumroad.com
 DOMAIN-SUFFIX,gutenberg.org
+DOMAIN-SUFFIX,hackerrank.com
 DOMAIN-SUFFIX,happyon.jp
 DOMAIN-SUFFIX,hashicorp.com
+DOMAIN-SUFFIX,hashnode.com
 DOMAIN-SUFFIX,hcaptcha.com
 DOMAIN-SUFFIX,headspace.com
 DOMAIN-SUFFIX,heap.io
+DOMAIN-SUFFIX,hellotalk.com
 DOMAIN-SUFFIX,heroku.com
 DOMAIN-SUFFIX,hgtv.com
 DOMAIN-SUFFIX,hidive.com
@@ -488,6 +496,7 @@ DOMAIN-SUFFIX,kick.com
 DOMAIN-SUFFIX,kickstarter.com
 DOMAIN-SUFFIX,kitsu.io
 DOMAIN-SUFFIX,klarna.com
+DOMAIN-SUFFIX,ko-fi.com
 DOMAIN-SUFFIX,kotaku.com
 DOMAIN-SUFFIX,kraken.com
 DOMAIN-SUFFIX,kubernetes.io
@@ -664,6 +673,7 @@ DOMAIN-SUFFIX,pinterest.ru
 DOMAIN-SUFFIX,pixabay.com
 DOMAIN-SUFFIX,plaid.com
 DOMAIN-SUFFIX,plex.tv
+DOMAIN-SUFFIX,pluralsight.com
 DOMAIN-SUFFIX,pluto.tv
 DOMAIN-SUFFIX,plutotv.com
 DOMAIN-SUFFIX,pm.me
@@ -695,6 +705,7 @@ DOMAIN-SUFFIX,quora.com
 DOMAIN-SUFFIX,r2.dev
 DOMAIN-SUFFIX,railway.app
 DOMAIN-SUFFIX,rakuten.com
+DOMAIN-SUFFIX,readthedocs.io
 DOMAIN-SUFFIX,redd.it
 DOMAIN-SUFFIX,reddit.com
 DOMAIN-SUFFIX,reddithelp.com
@@ -806,6 +817,7 @@ DOMAIN-SUFFIX,squareup.com
 DOMAIN-SUFFIX,sstatic.net
 DOMAIN-SUFFIX,stackapps.com
 DOMAIN-SUFFIX,stackauth.com
+DOMAIN-SUFFIX,stackblitz.com
 DOMAIN-SUFFIX,stackexchange.com
 DOMAIN-SUFFIX,stackoverflow.blog
 DOMAIN-SUFFIX,stackoverflow.com
@@ -957,6 +969,7 @@ DOMAIN-SUFFIX,wish.com
 DOMAIN-SUFFIX,wix.com
 DOMAIN-SUFFIX,wmfusercontent.org
 DOMAIN-SUFFIX,wolframalpha.com
+DOMAIN-SUFFIX,woocommerce.com
 DOMAIN-SUFFIX,wordpress.com
 DOMAIN-SUFFIX,wordpress.org
 DOMAIN-SUFFIX,workers.dev
