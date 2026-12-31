@@ -1,10 +1,10 @@
 # NAME: Global
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-30
+# UPDATED: 2026-12-31
 # HOST: 10
-# HOST-SUFFIX: 976
-# TOTAL: 986
+# HOST-SUFFIX: 991
+# TOTAL: 1001
 HOST,d1k2us671qcoau.cloudfront.net,Global
 HOST,d1v5ir2lpwr8os.cloudfront.net,Global
 HOST,d22qjgkvxw22r6.cloudfront.net,Global
@@ -220,6 +220,7 @@ HOST-SUFFIX,codecademy.com,Global
 HOST-SUFFIX,codecov.io,Global
 HOST-SUFFIX,codepen.io,Global
 HOST-SUFFIX,codesandbox.io,Global
+HOST-SUFFIX,codewars.com,Global
 HOST-SUFFIX,coinbase.com,Global
 HOST-SUFFIX,comedycentral.com,Global
 HOST-SUFFIX,compose-spec.io,Global
@@ -236,6 +237,7 @@ HOST-SUFFIX,crunchyroll.com,Global
 HOST-SUFFIX,curiositystream.com,Global
 HOST-SUFFIX,dailymotion.com,Global
 HOST-SUFFIX,databricks.com,Global
+HOST-SUFFIX,datacamp.com,Global
 HOST-SUFFIX,datadoghq.com,Global
 HOST-SUFFIX,datadome.co,Global
 HOST-SUFFIX,daum.net,Global
@@ -343,6 +345,7 @@ HOST-SUFFIX,etsystatic.com,Global
 HOST-SUFFIX,eurogamer.net,Global
 HOST-SUFFIX,eventbrite.com,Global
 HOST-SUFFIX,evernote.com,Global
+HOST-SUFFIX,exercism.org,Global
 HOST-SUFFIX,expedia.com,Global
 HOST-SUFFIX,ext-twitch.tv,Global
 HOST-SUFFIX,fandango.com,Global
@@ -373,6 +376,7 @@ HOST-SUFFIX,framer.com,Global
 HOST-SUFFIX,freecodecamp.org,Global
 HOST-SUFFIX,freelancer.com,Global
 HOST-SUFFIX,friendlycaptcha.com,Global
+HOST-SUFFIX,frontendmasters.com,Global
 HOST-SUFFIX,ft.com,Global
 HOST-SUFFIX,ftcdn.net,Global
 HOST-SUFFIX,fullstory.com,Global
@@ -383,6 +387,7 @@ HOST-SUFFIX,gamespot.com,Global
 HOST-SUFFIX,gap.com,Global
 HOST-SUFFIX,garmin.com,Global
 HOST-SUFFIX,gate.io,Global
+HOST-SUFFIX,geeksforgeeks.org,Global
 HOST-SUFFIX,gemini.com,Global
 HOST-SUFFIX,genius.com,Global
 HOST-SUFFIX,getdropbox.com,Global
@@ -498,6 +503,7 @@ HOST-SUFFIX,kitsu.io,Global
 HOST-SUFFIX,klarna.com,Global
 HOST-SUFFIX,ko-fi.com,Global
 HOST-SUFFIX,kotaku.com,Global
+HOST-SUFFIX,kotlinlang.org,Global
 HOST-SUFFIX,kraken.com,Global
 HOST-SUFFIX,kubernetes.io,Global
 HOST-SUFFIX,kucoin.com,Global
@@ -549,6 +555,7 @@ HOST-SUFFIX,magento.com,Global
 HOST-SUFFIX,mailchimp.com,Global
 HOST-SUFFIX,mangadex.org,Global
 HOST-SUFFIX,mapbox.com,Global
+HOST-SUFFIX,mariadb.org,Global
 HOST-SUFFIX,marketo.com,Global
 HOST-SUFFIX,marriott.com,Global
 HOST-SUFFIX,masterclass.com,Global
@@ -603,8 +610,10 @@ HOST-SUFFIX,newegg.com,Global
 HOST-SUFFIX,newrelic.com,Global
 HOST-SUFFIX,newyorker.com,Global
 HOST-SUFFIX,nfl.com,Global
+HOST-SUFFIX,nginx.org,Global
 HOST-SUFFIX,nick.com,Global
 HOST-SUFFIX,nike.com,Global
+HOST-SUFFIX,nodejs.org,Global
 HOST-SUFFIX,nodeseek.com,Global
 HOST-SUFFIX,notion-static.com,Global
 HOST-SUFFIX,notion.com,Global
@@ -653,6 +662,7 @@ HOST-SUFFIX,peacocktv.com,Global
 HOST-SUFFIX,perimeterx.net,Global
 HOST-SUFFIX,pexels.com,Global
 HOST-SUFFIX,photoshop.com,Global
+HOST-SUFFIX,php.net,Global
 HOST-SUFFIX,pin.it,Global
 HOST-SUFFIX,pinimg.com,Global
 HOST-SUFFIX,pinterest.at,Global
@@ -697,6 +707,7 @@ HOST-SUFFIX,px-cdn.net,Global
 HOST-SUFFIX,px-cloud.net,Global
 HOST-SUFFIX,pxcdn.net,Global
 HOST-SUFFIX,pypi.org,Global
+HOST-SUFFIX,python.org,Global
 HOST-SUFFIX,pythonhosted.org,Global
 HOST-SUFFIX,qatarairways.com,Global
 HOST-SUFFIX,quad9.net,Global
@@ -728,9 +739,11 @@ HOST-SUFFIX,robinhood.com,Global
 HOST-SUFFIX,rockpapershotgun.com,Global
 HOST-SUFFIX,rosettastone.com,Global
 HOST-SUFFIX,rottentomatoes.com,Global
+HOST-SUFFIX,ruby-lang.org,Global
 HOST-SUFFIX,rubygems.org,Global
 HOST-SUFFIX,rumble.cloud,Global
 HOST-SUFFIX,rumble.com,Global
+HOST-SUFFIX,rust-lang.org,Global
 HOST-SUFFIX,salesforce.com,Global
 HOST-SUFFIX,salesforcecdn.com,Global
 HOST-SUFFIX,samsung.com,Global
@@ -832,6 +845,8 @@ HOST-SUFFIX,substack.com,Global
 HOST-SUFFIX,supabase.co,Global
 HOST-SUFFIX,supabase.com,Global
 HOST-SUFFIX,superuser.com,Global
+HOST-SUFFIX,swagger.io,Global
+HOST-SUFFIX,swift.org,Global
 HOST-SUFFIX,swiggy.com,Global
 HOST-SUFFIX,sync.com,Global
 HOST-SUFFIX,tableau.com,Global
