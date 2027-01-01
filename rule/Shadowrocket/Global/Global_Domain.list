@@ -1,10 +1,10 @@
 # NAME: Global_Domain
 # AUTHOR: QDwbd
 # REPO: https://github.com/QDwbd/rules
-# UPDATED: 2026-12-31
+# UPDATED: 2027-01-01
 # DOMAIN: 10
-# DOMAIN-SUFFIX: 991
-# TOTAL: 1001
+# DOMAIN-SUFFIX: 1011
+# TOTAL: 1021
 DOMAIN,d1k2us671qcoau.cloudfront.net
 DOMAIN,d1v5ir2lpwr8os.cloudfront.net
 DOMAIN,d22qjgkvxw22r6.cloudfront.net
@@ -140,6 +140,7 @@ DOMAIN-SUFFIX,bitmoji.com
 DOMAIN-SUFFIX,bitstamp.net
 DOMAIN-SUFFIX,bitwarden.com
 DOMAIN-SUFFIX,bleacherreport.com
+DOMAIN-SUFFIX,blender.org
 DOMAIN-SUFFIX,blogoverflow.com
 DOMAIN-SUFFIX,bloomberg.com
 DOMAIN-SUFFIX,bluejeans.com
@@ -230,6 +231,7 @@ DOMAIN-SUFFIX,costco.com
 DOMAIN-SUFFIX,coursera.org
 DOMAIN-SUFFIX,crates.io
 DOMAIN-SUFFIX,creativecloud.com
+DOMAIN-SUFFIX,creativecommons.org
 DOMAIN-SUFFIX,creativesdk.com
 DOMAIN-SUFFIX,criterion.com
 DOMAIN-SUFFIX,crunchbase.com
@@ -331,9 +333,11 @@ DOMAIN-SUFFIX,ebayimg.com
 DOMAIN-SUFFIX,ebaystatic.com
 DOMAIN-SUFFIX,echocdn.com
 DOMAIN-SUFFIX,echosign.com
+DOMAIN-SUFFIX,eclipse.org
 DOMAIN-SUFFIX,economist.com
 DOMAIN-SUFFIX,edgefonts.net
 DOMAIN-SUFFIX,edx.org
+DOMAIN-SUFFIX,eff.org
 DOMAIN-SUFFIX,elastic.co
 DOMAIN-SUFFIX,emirates.com
 DOMAIN-SUFFIX,engadget.com
@@ -353,6 +357,7 @@ DOMAIN-SUFFIX,fandom.com
 DOMAIN-SUFFIX,fastly.com
 DOMAIN-SUFFIX,fastly.net
 DOMAIN-SUFFIX,fedex.com
+DOMAIN-SUFFIX,fedoraproject.org
 DOMAIN-SUFFIX,fidelity.com
 DOMAIN-SUFFIX,figma.com
 DOMAIN-SUFFIX,figma.site
@@ -373,6 +378,7 @@ DOMAIN-SUFFIX,fortune.com
 DOMAIN-SUFFIX,fotolia.com
 DOMAIN-SUFFIX,foxnews.com
 DOMAIN-SUFFIX,framer.com
+DOMAIN-SUFFIX,freebsd.org
 DOMAIN-SUFFIX,freecodecamp.org
 DOMAIN-SUFFIX,freelancer.com
 DOMAIN-SUFFIX,friendlycaptcha.com
@@ -390,6 +396,7 @@ DOMAIN-SUFFIX,gate.io
 DOMAIN-SUFFIX,geeksforgeeks.org
 DOMAIN-SUFFIX,gemini.com
 DOMAIN-SUFFIX,genius.com
+DOMAIN-SUFFIX,gentoo.org
 DOMAIN-SUFFIX,getdropbox.com
 DOMAIN-SUFFIX,gettyimages.com
 DOMAIN-SUFFIX,ghost.org
@@ -404,6 +411,7 @@ DOMAIN-SUFFIX,gizmodo.com
 DOMAIN-SUFFIX,glassdoor.com
 DOMAIN-SUFFIX,gnu.org
 DOMAIN-SUFFIX,godaddy.com
+DOMAIN-SUFFIX,godotengine.org
 DOMAIN-SUFFIX,gofundme.com
 DOMAIN-SUFFIX,gojek.com
 DOMAIN-SUFFIX,goodreads.com
@@ -493,6 +501,7 @@ DOMAIN-SUFFIX,kakao.com
 DOMAIN-SUFFIX,kakaocdn.net
 DOMAIN-SUFFIX,kakaocorp.com
 DOMAIN-SUFFIX,kakaotalk.com
+DOMAIN-SUFFIX,kali.org
 DOMAIN-SUFFIX,kasada.io
 DOMAIN-SUFFIX,kayak.com
 DOMAIN-SUFFIX,kernel.org
@@ -536,6 +545,9 @@ DOMAIN-SUFFIX,linecorp.com
 DOMAIN-SUFFIX,linkedin.cn
 DOMAIN-SUFFIX,linkedin.com
 DOMAIN-SUFFIX,linode.com
+DOMAIN-SUFFIX,linux.org
+DOMAIN-SUFFIX,linuxfoundation.org
+DOMAIN-SUFFIX,linuxmint.com
 DOMAIN-SUFFIX,live-video.net
 DOMAIN-SUFFIX,livefilestore.com
 DOMAIN-SUFFIX,lnkd.in
@@ -554,6 +566,7 @@ DOMAIN-SUFFIX,magellantv.com
 DOMAIN-SUFFIX,magento.com
 DOMAIN-SUFFIX,mailchimp.com
 DOMAIN-SUFFIX,mangadex.org
+DOMAIN-SUFFIX,manjaro.org
 DOMAIN-SUFFIX,mapbox.com
 DOMAIN-SUFFIX,mariadb.org
 DOMAIN-SUFFIX,marketo.com
@@ -613,6 +626,7 @@ DOMAIN-SUFFIX,nfl.com
 DOMAIN-SUFFIX,nginx.org
 DOMAIN-SUFFIX,nick.com
 DOMAIN-SUFFIX,nike.com
+DOMAIN-SUFFIX,nixos.org
 DOMAIN-SUFFIX,nodejs.org
 DOMAIN-SUFFIX,nodeseek.com
 DOMAIN-SUFFIX,notion-static.com
@@ -636,8 +650,10 @@ DOMAIN-SUFFIX,one.one.one
 DOMAIN-SUFFIX,onepeloton.com
 DOMAIN-SUFFIX,onlyfans.com
 DOMAIN-SUFFIX,ookla.com
+DOMAIN-SUFFIX,openbsd.org
 DOMAIN-SUFFIX,opendns.com
 DOMAIN-SUFFIX,openstreetmap.org
+DOMAIN-SUFFIX,opensuse.org
 DOMAIN-SUFFIX,opentable.com
 DOMAIN-SUFFIX,openweathermap.org
 DOMAIN-SUFFIX,opera.com
@@ -711,6 +727,7 @@ DOMAIN-SUFFIX,python.org
 DOMAIN-SUFFIX,pythonhosted.org
 DOMAIN-SUFFIX,qatarairways.com
 DOMAIN-SUFFIX,quad9.net
+DOMAIN-SUFFIX,qubes-os.org
 DOMAIN-SUFFIX,quizlet.com
 DOMAIN-SUFFIX,quora.com
 DOMAIN-SUFFIX,r2.dev
@@ -850,6 +867,7 @@ DOMAIN-SUFFIX,swift.org
 DOMAIN-SUFFIX,swiggy.com
 DOMAIN-SUFFIX,sync.com
 DOMAIN-SUFFIX,tableau.com
+DOMAIN-SUFFIX,tails.net
 DOMAIN-SUFFIX,tapas.io
 DOMAIN-SUFFIX,target.com
 DOMAIN-SUFFIX,teamviewer.com
@@ -876,6 +894,7 @@ DOMAIN-SUFFIX,tlc.com
 DOMAIN-SUFFIX,tmblr.co
 DOMAIN-SUFFIX,todoist.com
 DOMAIN-SUFFIX,toptal.com
+DOMAIN-SUFFIX,torproject.org
 DOMAIN-SUFFIX,tradingview.com
 DOMAIN-SUFFIX,trakt.tv
 DOMAIN-SUFFIX,travelchannel.com
@@ -912,6 +931,7 @@ DOMAIN-SUFFIX,udemy.com
 DOMAIN-SUFFIX,underarmour.com
 DOMAIN-SUFFIX,uniqlo.com
 DOMAIN-SUFFIX,united.com
+DOMAIN-SUFFIX,unity.com
 DOMAIN-SUFFIX,unpkg.com
 DOMAIN-SUFFIX,unsplash.com
 DOMAIN-SUFFIX,ups.com
