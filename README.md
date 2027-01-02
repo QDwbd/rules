@@ -25,7 +25,7 @@ rule/
 └── Clash/<App>/<App>.yaml                # Clash rule-providers 用（已去掉 Clash 不支持的 USER-AGENT）
 ```
 
-共 40 个软件、4782 条规则（2027-01-01），覆盖 Apple、Google、YouTube、Netflix、Disney、Spotify、Steam、Telegram、Twitter、TikTok、Facebook、AI、ChinaMax、Global、Lan 等，完整清单见各文件夹。
+共 40 个软件、4818 条规则（2027-01-02），覆盖 Apple、Google、YouTube、Netflix、Disney、Spotify、Steam、Telegram、Twitter、TikTok、Facebook、AI、ChinaMax、Global、Lan 等，完整清单见各文件夹。
 
 ## 🚀 怎么引用
 
